@@ -55,6 +55,8 @@ export interface TeamSeason {
   events?: string[]
   /** títulos internacionais conquistados naquele ano */
   titles?: string[]
+  /** não sabemos quem era o IGL (diferente de saber que o time jogava sem um) */
+  iglUnknown?: boolean
   players: Player[]
 }
 

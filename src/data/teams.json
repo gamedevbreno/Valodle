@@ -17,7 +17,6 @@
     "role": "controller",
     "rating": 88,
     "photo": "img/players/2442.webp",
-    "igl": true,
     "stats": {
      "r": 1.16,
      "acs": 203,
@@ -83,6 +82,7 @@
     "role": "sentinel",
     "rating": 80,
     "photo": "img/players/2670.webp",
+    "igl": true,
     "stats": {
      "r": 0.84,
      "acs": 174,
@@ -151,7 +151,6 @@
     "role": "flex",
     "rating": 85,
     "photo": "img/players/565.webp",
-    "igl": true,
     "stats": {
      "r": 1.02,
      "acs": 190,
@@ -186,6 +185,7 @@
     "role": "controller",
     "rating": 81,
     "photo": "img/players/3672.webp",
+    "igl": true,
     "stats": {
      "r": 0.87,
      "acs": 162,
@@ -332,6 +332,7 @@
     "role": "duelist",
     "rating": 79,
     "photo": "img/players/2489.webp",
+    "igl": true,
     "stats": {
      "r": 0.86,
      "acs": 202,
@@ -502,6 +503,7 @@
   "events": [
    "Masters Berlin 2021"
   ],
+  "iglUnknown": true,
   "players": [
    {
     "id": "5283",
@@ -697,6 +699,7 @@
   "events": [
    "Champions 2021"
   ],
+  "iglUnknown": true,
   "players": [
    {
     "id": "4378",
@@ -797,6 +800,7 @@
     "role": "initiator",
     "rating": 86,
     "photo": "img/players/725.webp",
+    "igl": true,
     "stats": {
      "r": 1.15,
      "acs": 206,
@@ -926,6 +930,7 @@
     "role": "initiator",
     "rating": 84,
     "photo": "img/players/339.webp",
+    "igl": true,
     "stats": {
      "r": 1.02,
      "acs": 179,
@@ -1086,6 +1091,7 @@
   "events": [
    "Masters Berlin 2021"
   ],
+  "iglUnknown": true,
   "players": [
    {
     "id": "8673",
@@ -1188,6 +1194,7 @@
     "role": "flex",
     "rating": 82,
     "photo": "img/players/2610.webp",
+    "igl": true,
     "stats": {
      "r": 0.94,
      "acs": 187,
@@ -1278,6 +1285,7 @@
   "events": [
    "Masters Berlin 2021"
   ],
+  "iglUnknown": true,
   "players": [
    {
     "id": "1221",
@@ -1442,6 +1450,7 @@
     "role": "flex",
     "rating": 78,
     "photo": "img/players/4562.webp",
+    "igl": true,
     "stats": {
      "r": 0.8,
      "acs": 190,
@@ -1465,6 +1474,7 @@
   "events": [
    "Masters Berlin 2021"
   ],
+  "iglUnknown": true,
   "players": [
    {
     "id": "10160",
@@ -1761,6 +1771,7 @@
   "events": [
    "Masters Reykjavík 2021"
   ],
+  "iglUnknown": true,
   "players": [
    {
     "id": "3157",
@@ -1898,6 +1909,7 @@
     "role": "flex",
     "rating": 84,
     "photo": "img/players/9780.webp",
+    "igl": true,
     "stats": {
      "r": 1,
      "acs": 208,
@@ -1955,6 +1967,7 @@
   "events": [
    "Champions 2021"
   ],
+  "iglUnknown": true,
   "players": [
    {
     "id": "2335",
@@ -2199,6 +2212,7 @@
     "role": "controller",
     "rating": 82,
     "photo": "img/players/7870.webp",
+    "igl": true,
     "stats": {
      "r": 0.88,
      "acs": 200,
@@ -2361,6 +2375,7 @@
     "role": "initiator",
     "rating": 84,
     "photo": "img/players/6723.webp",
+    "igl": true,
     "stats": {
      "r": 1.02,
      "acs": 211,
@@ -2435,6 +2450,7 @@
   "events": [
    "Masters Berlin 2021"
   ],
+  "iglUnknown": true,
   "players": [
    {
     "id": "999",
@@ -2571,6 +2587,7 @@
     "role": "flex",
     "rating": 81,
     "photo": "img/players/733.webp",
+    "igl": true,
     "stats": {
      "r": 0.88,
      "acs": 167,
@@ -2652,6 +2669,7 @@
     "role": "flex",
     "rating": 84,
     "photo": "img/players/7045.webp",
+    "igl": true,
     "stats": {
      "r": 1.01,
      "acs": 191,
@@ -2869,6 +2887,7 @@
     "role": "flex",
     "rating": 80,
     "photo": "img/players/4720.webp",
+    "igl": true,
     "stats": {
      "r": 0.82,
      "acs": 174,
@@ -3155,6 +3174,7 @@
     "role": "initiator",
     "rating": 83,
     "photo": "img/players/725.webp",
+    "igl": true,
     "stats": {
      "r": 0.99,
      "acs": 190,
@@ -3268,6 +3288,7 @@
     "role": "duelist",
     "rating": 81,
     "photo": "img/players/3070.webp",
+    "igl": true,
     "stats": {
      "r": 0.9,
      "acs": 211,
@@ -3383,6 +3404,7 @@
     "role": "controller",
     "rating": 84,
     "photo": "img/players/339.webp",
+    "igl": true,
     "stats": {
      "r": 1,
      "acs": 189,
@@ -3467,6 +3489,7 @@
     "role": "initiator",
     "rating": 80,
     "photo": "img/players/2610.webp",
+    "igl": true,
     "stats": {
      "r": 0.85,
      "acs": 171,
@@ -3736,6 +3759,7 @@
     "role": "duelist",
     "rating": 85,
     "photo": "img/players/681.webp",
+    "igl": true,
     "stats": {
      "r": 1.13,
      "acs": 238,
@@ -3827,6 +3851,7 @@
   "events": [
    "Masters Copenhagen 2022"
   ],
+  "iglUnknown": true,
   "players": [
    {
     "id": "13039",
@@ -4386,6 +4411,7 @@
     "role": "initiator",
     "rating": 81,
     "photo": "img/players/6723.webp",
+    "igl": true,
     "stats": {
      "r": 0.91,
      "acs": 193,
@@ -4528,6 +4554,7 @@
    "Masters Reykjavík 2022",
    "Champions 2022"
   ],
+  "iglUnknown": true,
   "players": [
    {
     "id": "6668",
@@ -4668,6 +4695,7 @@
     "role": "sentinel",
     "rating": 84,
     "photo": "img/players/733.webp",
+    "igl": true,
     "stats": {
      "r": 1.01,
      "acs": 196,
@@ -4731,6 +4759,7 @@
     "role": "initiator",
     "rating": 84,
     "photo": "img/players/10486.webp",
+    "igl": true,
     "stats": {
      "r": 1.08,
      "acs": 206,
@@ -4819,6 +4848,7 @@
   "events": [
    "Champions 2023"
   ],
+  "iglUnknown": true,
   "players": [
    {
     "id": "4885",
@@ -4990,6 +5020,7 @@
     "role": "controller",
     "rating": 83,
     "photo": "img/players/7870.webp",
+    "igl": true,
     "stats": {
      "r": 0.96,
      "acs": 168,
@@ -5176,6 +5207,7 @@
     "role": "controller",
     "rating": 83,
     "photo": "img/players/4720.webp",
+    "igl": true,
     "stats": {
      "r": 0.93,
      "acs": 178,
@@ -5500,6 +5532,7 @@
     "role": "controller",
     "rating": 79,
     "photo": "img/players/7857.webp",
+    "igl": true,
     "stats": {
      "r": 0.68,
      "acs": 155,
@@ -5601,6 +5634,7 @@
     "role": "flex",
     "rating": 86,
     "photo": "img/players/8044.webp",
+    "igl": true,
     "stats": {
      "r": 1.07,
      "acs": 196,
@@ -5698,6 +5732,7 @@
     "role": "flex",
     "rating": 82,
     "photo": "img/players/10.webp",
+    "igl": true,
     "stats": {
      "r": 0.94,
      "acs": 174,
@@ -5776,6 +5811,7 @@
     "role": "initiator",
     "rating": 79,
     "photo": "img/players/2610.webp",
+    "igl": true,
     "stats": {
      "r": 0.74,
      "acs": 156,
@@ -6297,6 +6333,7 @@
     "role": "controller",
     "rating": 82,
     "photo": "img/players/474.webp",
+    "igl": true,
     "stats": {
      "r": 0.9,
      "acs": 170,
@@ -6398,6 +6435,7 @@
     "role": "controller",
     "rating": 79,
     "photo": "img/players/1427.webp",
+    "igl": true,
     "stats": {
      "r": 0.75,
      "acs": 149,
@@ -6463,6 +6501,7 @@
     "role": "sentinel",
     "rating": 79,
     "photo": "img/players/999.webp",
+    "igl": true,
     "stats": {
      "r": 0.66,
      "acs": 147,
@@ -6673,6 +6712,7 @@
     "role": "initiator",
     "rating": 80,
     "photo": "img/players/10698.webp",
+    "igl": true,
     "stats": {
      "r": 0.77,
      "acs": 168,
@@ -6713,6 +6753,7 @@
   "events": [
    "Masters Shanghai 2024"
   ],
+  "iglUnknown": true,
   "players": [
    {
     "id": "3741",
@@ -6834,6 +6875,7 @@
     "role": "controller",
     "rating": 85,
     "photo": "img/players/4462.webp",
+    "igl": true,
     "stats": {
      "r": 1.02,
      "acs": 194,
@@ -7174,6 +7216,7 @@
     "role": "controller",
     "rating": 69,
     "photo": "img/players/7857.webp",
+    "igl": true,
     "stats": {
      "r": 0.42,
      "acs": 191,
@@ -7274,6 +7317,7 @@
     "role": "initiator",
     "rating": 68,
     "photo": "img/players/8044.webp",
+    "igl": true,
     "stats": {
      "r": 0.17,
      "acs": 175,
@@ -7428,6 +7472,7 @@
     "role": "controller",
     "rating": 72,
     "photo": "img/players/2489.webp",
+    "igl": true,
     "stats": {
      "r": 0.57,
      "acs": 185,
@@ -7494,7 +7539,6 @@
     "role": "initiator",
     "rating": 68,
     "photo": "img/players/773.webp",
-    "igl": true,
     "stats": {
      "r": 0.41,
      "acs": 163,
@@ -7542,6 +7586,7 @@
     "role": "sentinel",
     "rating": 84,
     "photo": "img/players/2173.webp",
+    "igl": true,
     "stats": {
      "r": 1.04,
      "acs": 195,
@@ -7675,6 +7720,7 @@
     "role": "controller",
     "rating": 82,
     "photo": "img/players/1311.webp",
+    "igl": true,
     "stats": {
      "r": 0.91,
      "acs": 173,
@@ -7873,6 +7919,7 @@
     "role": "initiator",
     "rating": 84,
     "photo": "img/players/727.webp",
+    "igl": true,
     "stats": {
      "r": 1.01,
      "acs": 194,
@@ -8120,6 +8167,7 @@
   "events": [
    "Masters Shanghai 2024"
   ],
+  "iglUnknown": true,
   "players": [
    {
     "id": "1129",
@@ -8292,6 +8340,7 @@
     "role": "initiator",
     "rating": 76,
     "photo": "img/players/3977.webp",
+    "igl": true,
     "stats": {
      "r": 0.51,
      "acs": 134,
@@ -8325,7 +8374,6 @@
     "role": "initiator",
     "rating": 73,
     "photo": "img/players/10971.webp",
-    "igl": true,
     "stats": {
      "r": 0.67,
      "acs": 214,
@@ -8360,6 +8408,7 @@
     "role": "controller",
     "rating": 71,
     "photo": "img/players/1144.webp",
+    "igl": true,
     "stats": {
      "r": 0.56,
      "acs": 177,
@@ -8492,6 +8541,7 @@
     "role": "controller",
     "rating": 82,
     "photo": "img/players/4321.webp",
+    "igl": true,
     "stats": {
      "r": 0.88,
      "acs": 169,
@@ -8590,6 +8640,7 @@
     "role": "initiator",
     "rating": 79,
     "photo": "img/players/3021.webp",
+    "igl": true,
     "stats": {
      "r": 0.82,
      "acs": 167,
@@ -8656,6 +8707,7 @@
     "role": "flex",
     "rating": 82,
     "photo": "img/players/10698.webp",
+    "igl": true,
     "stats": {
      "r": 0.93,
      "acs": 177,
@@ -8713,6 +8765,7 @@
   "events": [
    "Champions 2025"
   ],
+  "iglUnknown": true,
   "players": [
    {
     "id": "31753",
@@ -8863,6 +8916,7 @@
     "role": "controller",
     "rating": 85,
     "photo": "img/players/4462.webp",
+    "igl": true,
     "stats": {
      "r": 0.99,
      "acs": 172,
@@ -8963,6 +9017,7 @@
     "role": "initiator",
     "rating": 82,
     "photo": "img/players/3017.webp",
+    "igl": true,
     "stats": {
      "r": 0.95,
      "acs": 178,
@@ -9261,6 +9316,7 @@
     "role": "controller",
     "rating": 84,
     "photo": "img/players/2489.webp",
+    "igl": true,
     "stats": {
      "r": 0.99,
      "acs": 206,
@@ -9308,6 +9364,7 @@
     "role": "initiator",
     "rating": 85,
     "photo": "img/players/4181.webp",
+    "igl": true,
     "stats": {
      "r": 1.07,
      "acs": 203,
@@ -9406,6 +9463,7 @@
     "role": "initiator",
     "rating": 86,
     "photo": "img/players/21668.webp",
+    "igl": true,
     "stats": {
      "r": 1.07,
      "acs": 202,
@@ -9610,6 +9668,7 @@
     "role": "controller",
     "rating": 87,
     "photo": "img/players/9801.webp",
+    "igl": true,
     "stats": {
      "r": 1.08,
      "acs": 210,
@@ -9644,7 +9703,6 @@
     "role": "sentinel",
     "rating": 85,
     "photo": "img/players/9803.webp",
-    "igl": true,
     "stats": {
      "r": 1.04,
      "acs": 190,
@@ -9779,6 +9837,7 @@
     "role": "initiator",
     "rating": 79,
     "photo": "img/players/1430.webp",
+    "igl": true,
     "stats": {
      "r": 0.79,
      "acs": 149,
@@ -10034,7 +10093,6 @@
     "role": "initiator",
     "rating": 86,
     "photo": "img/players/10971.webp",
-    "igl": true,
     "stats": {
      "r": 1.09,
      "acs": 218,
@@ -10069,6 +10127,7 @@
     "role": "controller",
     "rating": 81,
     "photo": "img/players/1144.webp",
+    "igl": true,
     "stats": {
      "r": 0.85,
      "acs": 145,
@@ -10170,6 +10229,7 @@
     "role": "flex",
     "rating": 86,
     "photo": "img/players/457.webp",
+    "igl": true,
     "stats": {
      "r": 1.05,
      "acs": 210,
@@ -10286,6 +10346,7 @@
     "role": "flex",
     "rating": 77,
     "photo": "img/players/312.webp",
+    "igl": true,
     "stats": {
      "r": 0.75,
      "acs": 155,
@@ -10333,6 +10394,7 @@
     "role": "initiator",
     "rating": 81,
     "photo": "img/players/3021.webp",
+    "igl": true,
     "stats": {
      "r": 0.85,
      "acs": 170,
@@ -10447,6 +10509,7 @@
     "role": "initiator",
     "rating": 81,
     "photo": "img/players/7849.webp",
+    "igl": true,
     "stats": {
      "r": 0.91,
      "acs": 151,
@@ -10505,6 +10568,7 @@
    "Masters Toronto 2025",
    "Champions 2025"
   ],
+  "iglUnknown": true,
   "players": [
    {
     "id": "37927",
@@ -10676,6 +10740,7 @@
     "role": "initiator",
     "rating": 83,
     "photo": "img/players/20140.webp",
+    "igl": true,
     "stats": {
      "r": 0.98,
      "acs": 175,
@@ -10700,6 +10765,7 @@
   "events": [
    "Masters Santiago 2026"
   ],
+  "iglUnknown": true,
   "players": [
    {
     "id": "21216",
@@ -10868,6 +10934,7 @@
     "role": "initiator",
     "rating": 78,
     "photo": "img/players/5565.webp",
+    "igl": true,
     "stats": {
      "r": 0.74,
      "acs": 157,
@@ -10914,6 +10981,7 @@
     "role": "initiator",
     "rating": 84,
     "photo": "img/players/11524.webp",
+    "igl": true,
     "stats": {
      "r": 1.08,
      "acs": 191,
@@ -11048,6 +11116,7 @@
     "role": "initiator",
     "rating": 80,
     "photo": "img/players/3017.webp",
+    "igl": true,
     "stats": {
      "r": 0.85,
      "acs": 176,
@@ -11111,6 +11180,7 @@
     "role": "controller",
     "rating": 81,
     "photo": "img/players/3977.webp",
+    "igl": true,
     "stats": {
      "r": 0.82,
      "acs": 161,
@@ -11224,6 +11294,7 @@
     "role": "controller",
     "rating": 82,
     "photo": "img/players/5957.webp",
+    "igl": true,
     "stats": {
      "r": 0.89,
      "acs": 186,
@@ -11338,6 +11409,7 @@
     "role": "controller",
     "rating": 84,
     "photo": "img/players/5568.webp",
+    "igl": true,
     "stats": {
      "r": 0.99,
      "acs": 182,
@@ -11504,6 +11576,7 @@
     "role": "initiator",
     "rating": 85,
     "photo": "img/players/565.webp",
+    "igl": true,
     "stats": {
      "r": 1.06,
      "acs": 186,
@@ -11634,6 +11707,7 @@
     "role": "flex",
     "rating": 82,
     "photo": "img/players/7754.webp",
+    "igl": true,
     "stats": {
      "r": 0.94,
      "acs": 174,
@@ -11674,6 +11748,7 @@
   "events": [
    "Champions 2026"
   ],
+  "iglUnknown": true,
   "players": [
    {
     "id": "64969",
@@ -11809,6 +11884,7 @@
     "role": "initiator",
     "rating": 83,
     "photo": "img/players/5654.webp",
+    "igl": true,
     "stats": {
      "r": 1,
      "acs": 199,
@@ -11992,6 +12068,7 @@
     "role": "flex",
     "rating": 90,
     "photo": "img/players/29242.webp",
+    "igl": true,
     "stats": {
      "r": 1.21,
      "acs": 224,
@@ -12140,6 +12217,7 @@
     "role": "controller",
     "rating": 83,
     "photo": "img/players/488.webp",
+    "igl": true,
     "stats": {
      "r": 0.93,
      "acs": 165,
@@ -12275,7 +12353,6 @@
     "role": "flex",
     "rating": 86,
     "photo": "img/players/9803.webp",
-    "igl": true,
     "stats": {
      "r": 1.04,
      "acs": 196,
@@ -12344,6 +12421,7 @@
     "role": "controller",
     "rating": 83,
     "photo": "img/players/9801.webp",
+    "igl": true,
     "stats": {
      "r": 0.94,
      "acs": 196,
@@ -12507,7 +12585,6 @@
     "role": "initiator",
     "rating": 81,
     "photo": "img/players/10971.webp",
-    "igl": true,
     "stats": {
      "r": 0.84,
      "acs": 178,
@@ -12524,6 +12601,7 @@
     "role": "controller",
     "rating": 79,
     "photo": "img/players/1144.webp",
+    "igl": true,
     "stats": {
      "r": 0.71,
      "acs": 136,
@@ -12573,6 +12651,7 @@
     "role": "controller",
     "rating": 82,
     "photo": "img/players/457.webp",
+    "igl": true,
     "stats": {
      "r": 0.91,
      "acs": 185,
@@ -12738,6 +12817,7 @@
     "role": "flex",
     "rating": 82,
     "photo": "img/players/9780.webp",
+    "igl": true,
     "stats": {
      "r": 0.95,
      "acs": 193,
@@ -12799,6 +12879,7 @@
     "role": "initiator",
     "rating": 80,
     "photo": "img/players/7849.webp",
+    "igl": true,
     "stats": {
      "r": 0.78,
      "acs": 125,
@@ -12931,6 +13012,7 @@
     "role": "initiator",
     "rating": 78,
     "photo": "img/players/24308.webp",
+    "igl": true,
     "stats": {
      "r": 0.82,
      "acs": 163,

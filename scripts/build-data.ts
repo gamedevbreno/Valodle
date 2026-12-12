@@ -10,7 +10,7 @@
  *
  * O que vem do vlr.gg: elencos, agentes, rounds, rating e ACS.
  * O que é calculado aqui: função (pelos agentes) e rating 0–100.
- * O que é manual (scripts/data/overrides.json): IGLs, cores, nomes curtos.
+ * O que é manual: cores e nomes curtos (scripts/data/overrides.json) e IGLs com fonte (scripts/data/igls.json).
  */
 import { mkdirSync, readFileSync, writeFileSync, existsSync } from 'node:fs'
 import { dirname, join } from 'node:path'
@@ -21,6 +21,7 @@ const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..')
 const CACHE = join(ROOT, 'scripts', '.cache')
 const OUT = join(ROOT, 'src', 'data', 'teams.json')
 const OVERRIDES = join(ROOT, 'scripts', 'data', 'overrides.json')
+const IGLS = join(ROOT, 'scripts', 'data', 'igls.json')
 const REFRESH = process.argv.includes('--refresh')
 const NO_IMAGES = process.argv.includes('--no-images')
 const DELAY_MS = 1500
@@ -214,8 +215,10 @@ const initials = (name: string) =>
 
 // ───────────────────────── montagem ─────────────────────────
 
+/** player null = o time jogava sem IGL fixo; time ausente do arquivo = não sabemos */
+interface IglEntry { player: string | null; confidence: 'alta' | 'media'; source?: string; note?: string }
+
 interface Overrides {
-  igl: Record<string, string>
   teams: Record<string, { short?: string; tag?: string; color?: string; region?: Region; rename?: string }>
   tagNames: Record<string, string>
 }
@@ -251,6 +254,7 @@ function hashColor(s: string): string {
 
 async function main() {
   const ov: Overrides = JSON.parse(readFileSync(OVERRIDES, 'utf8'))
+  const igls: Record<string, IglEntry> = JSON.parse(readFileSync(IGLS, 'utf8'))
   const teamYears = new Map<string, TeamYear>()
   const latestLogo = new Map<string, string>()
   const warnings: string[] = []
@@ -450,9 +454,10 @@ async function main() {
       regionVotes.set(reg, (regionVotes.get(reg) ?? 0) + 1)
     }
     const region = meta.region ?? [...regionVotes].sort((a, b) => b[1] - a[1])[0][0]
-    const iglName = ov.igl[`${ty.name}|${ty.year}`]
-    if (!iglName) warnings.push(`sem IGL definido: "${ty.name}|${ty.year}" (${players.map((p) => p.agg.name).join(', ')})`)
-    else if (!players.some((p) => p.agg.name.toLowerCase() === iglName.toLowerCase()))
+    const iglEntry = igls[`${ty.name}|${ty.year}`]
+    const iglName = iglEntry?.player
+    if (!iglEntry) warnings.push(`sem IGL definido: "${ty.name}|${ty.year}" (${players.map((p) => p.agg.name).join(', ')})`)
+    else if (iglName && !players.some((p) => p.agg.name.toLowerCase() === iglName.toLowerCase()))
       warnings.push(`IGL "${iglName}" não está no elenco de ${ty.name} ${ty.year}`)
 
     return {
@@ -465,6 +470,7 @@ async function main() {
       ...(logoOf.has(ty.key) ? { logo: logoOf.get(ty.key) } : {}),
       events: [...ty.events],
       ...(ty.titles.length ? { titles: ty.titles } : {}),
+      ...(iglEntry ? {} : { iglUnknown: true }),
       players: players.map((p) => {
         const { m, sd } = roleStats.get(p.role)!
         const z = (shrunkOf.get(p)! - m) / sd

@@ -6,12 +6,15 @@ export interface StrengthBreakdown {
   star: number
   weakLink: number
   igl: number
+  /** nenhum IGL marcado, mas alguém veio de um time cujo IGL não conhecemos */
+  iglUnknown: boolean
   chemistry: number
 }
 
 interface Member {
   rating: number
   igl?: boolean
+  iglUnknown?: boolean
   fromTeam: string
 }
 
@@ -32,7 +35,9 @@ function evaluate(members: Member[], realTeam = false): StrengthBreakdown {
 
   // Sem IGL o time se perde; IGL demais vira bagunça.
   const igls = members.filter((m) => m.igl).length
-  const igl = realTeam || igls === 1 ? 1 : igls === 0 ? -1.5 : 1 - (igls - 1) * 1.5
+  // Só cobra a falta de IGL quando temos certeza de que ninguém ali era um.
+  const iglUnknown = !realTeam && igls === 0 && members.some((m) => m.iglUnknown)
+  const igl = realTeam || igls === 1 ? 1 : iglUnknown ? 0 : igls === 0 ? -1.5 : 1 - (igls - 1) * 1.5
 
   // Entrosamento: jogadores do mesmo time no mesmo ano.
   const counts = new Map<string, number>()
@@ -41,12 +46,12 @@ function evaluate(members: Member[], realTeam = false): StrengthBreakdown {
   const chemistry = (biggest - 1) * 0.3
 
   const total = base + star + weakLink + igl + chemistry
-  return { total, base, star, weakLink, igl, chemistry }
+  return { total, base, star, weakLink, igl, iglUnknown, chemistry }
 }
 
 export function lineupStrength(picks: Pick[]): StrengthBreakdown {
   return evaluate(
-    picks.map((p) => ({ rating: p.player.rating, igl: p.player.igl, fromTeam: p.team.id })),
+    picks.map((p) => ({ rating: p.player.rating, igl: p.player.igl, iglUnknown: p.team.iglUnknown, fromTeam: p.team.id })),
   )
 }
 

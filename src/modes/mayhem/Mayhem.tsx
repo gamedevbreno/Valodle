@@ -208,7 +208,7 @@ export default function Mayhem() {
                     <TeamBadge team={chosen} />
                     <div>
                       <div className="team-name">{chosen.team}</div>
-                      <div className="team-meta"><span className="year">{chosen.year}</span> · {chosen.region}</div>
+                      <div className="team-meta"><span className="year">{chosen.year}</span> · {chosen.region}{chosen.iglUnknown && ' · IGL desconhecido'}</div>
                     </div>
                   </div>
                   <div className="player-list">
@@ -252,7 +252,7 @@ export default function Mayhem() {
                 <Row label="Média dos jogadores" value={strength.base} plain />
                 <Row label="Estrela do time" value={strength.star} />
                 <Row label="Elo mais fraco" value={strength.weakLink} />
-                <Row label="IGL" value={strength.igl} />
+                <Row label={strength.iglUnknown ? 'IGL desconhecido' : 'IGL'} value={strength.igl} />
                 <Row label="Entrosamento" value={strength.chemistry} />
               </ul>
               <button className="btn primary big" onClick={startTournament}><span>Jogar o Champions</span></button>

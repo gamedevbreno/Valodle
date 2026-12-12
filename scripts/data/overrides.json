@@ -1,5 +1,5 @@
 {
-  "_comment": "Dados manuais usados por scripts/build-data.ts. tagNames: 'SIGLA|idDoEvento' ou 'SIGLA|ano' -> nome do time no vlr.gg. teams: chave = nome no vlr.gg. igl: 'Nome do time|ano' -> jogador (nome após o rename). IGLs são de memória e precisam de revisão.",
+  "_comment": "Dados manuais usados por scripts/build-data.ts. tagNames: 'SIGLA|idDoEvento' ou 'SIGLA|ano' -> nome do time no vlr.gg. teams: chave = nome no vlr.gg. Os IGLs ficam em igls.json.",
   "tagNames": {
     "VKS|466": "Keyd Stars",
     "SUP|466": "Papara SuperMassive",
@@ -72,60 +72,5 @@
     "TYLOO": { "tag": "TYL", "color": "#d23c2f" },
     "BBL Esports": { "tag": "BBL", "color": "#3aa0d8" },
     "All Gamers": { "tag": "AG", "color": "#3fb5a0" }
-  },
-  "igl": {
-    "Acend|2021": "starxo",
-    "Gambit Esports|2021": "Redgar",
-    "Sentinels|2021": "ShahZaM",
-    "ENVY|2021": "FiNESSE",
-    "Vision Strikers|2021": "stax",
-    "Team Vikings|2021": "saadhak",
-    "100 Thieves|2021": "nitr0",
-    "Fnatic|2021": "Boaster",
-    "Cloud9|2021": "vanity",
-    "Paper Rex|2021": "Benkai",
-
-    "LOUD|2022": "saadhak",
-    "OpTic Gaming|2022": "FiNESSE",
-    "DRX|2022": "stax",
-    "FunPlus Phoenix|2022": "ANGE1",
-    "XSET|2022": "dephh",
-    "Fnatic|2022": "Boaster",
-    "Paper Rex|2022": "Benkai",
-    "Leviatán|2022": "kiNgg",
-    "The Guard|2022": "valyn",
-
-    "Evil Geniuses|2023": "Boostio",
-    "LOUD|2023": "saadhak",
-    "Fnatic|2023": "Boaster",
-    "Paper Rex|2023": "d4v41",
-    "DRX|2023": "stax",
-    "Natus Vincere|2023": "ANGE1",
-    "NRG|2023": "FiNESSE",
-
-    "EDward Gaming|2024": "nobody",
-    "Team Heretics|2024": "RieNs",
-    "Sentinels|2024": "johnqt",
-    "G2 Esports|2024": "valyn",
-    "Leviatán|2024": "kiNgg",
-    "Gen.G|2024": "Lakia",
-    "Paper Rex|2024": "d4v41",
-    "Fnatic|2024": "Boaster",
-    "100 Thieves|2024": "Boostio",
-
-    "NRG|2025": "Ethan",
-    "Fnatic|2025": "Boaster",
-    "Paper Rex|2025": "d4v41",
-    "T1|2025": "stax",
-    "Team Heretics|2025": "RieNs",
-    "G2 Esports|2025": "valyn",
-    "Sentinels|2025": "johnqt",
-
-    "Leviatán|2026": "kiNgg",
-    "Paper Rex|2026": "d4v41",
-    "G2 Esports|2026": "valyn",
-    "Team Heretics|2026": "RieNs",
-    "T1|2026": "stax",
-    "NRG|2026": "Ethan"
   }
 }
