@@ -221,7 +221,7 @@ export const TEAMS: TeamSeason[] = [
     ],
   },
   {
-    id: 'edg-2023', team: 'EDward Gaming', tag: 'EDG', year: 2023, region: 'China', color: '#1d1d1d',
+    id: 'edg-2023', team: 'EDward Gaming', tag: 'EDG', year: 2023, region: 'China', color: '#6b6f75',
     players: [
       { name: 'ZmjjKK', role: 'duelist', rating: 87 },
       { name: 'CHICHOO', role: 'flex', rating: 81 },
@@ -233,7 +233,7 @@ export const TEAMS: TeamSeason[] = [
 
   // ───────────── 2024 ─────────────
   {
-    id: 'edg-2024', team: 'EDward Gaming', tag: 'EDG', year: 2024, region: 'China', color: '#1d1d1d',
+    id: 'edg-2024', team: 'EDward Gaming', tag: 'EDG', year: 2024, region: 'China', color: '#6b6f75',
     titles: ['Champions 2024'],
     players: [
       { name: 'ZmjjKK', role: 'duelist', rating: 92 },
