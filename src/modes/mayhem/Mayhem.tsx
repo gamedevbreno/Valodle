@@ -4,10 +4,11 @@ import { TEAMS } from '../../data/teams'
 import { ROLES, ROLE_LABEL } from '../../game/types'
 import type { Pick, Player, Role, TeamSeason } from '../../game/types'
 import { lineupStrength } from '../../game/strength'
-import { PLACEMENT_LABEL, runTournament, shuffle } from '../../game/simulate'
+import { runTournament, shuffle } from '../../game/simulate'
 import type { Placement, TournamentResult } from '../../game/simulate'
 import RoleIcon from '../../components/RoleIcon'
 import { Avatar, TeamBadge } from '../../components/Media'
+import Tournament from './Tournament'
 
 const MAX_REROLLS = 3
 const ROLL_MS = 650
@@ -46,20 +47,6 @@ const agentName = (a: string) => AGENT_NAMES[a] ?? a[0].toUpperCase() + a.slice(
 
 const teamVar = (color: string) => ({ ['--team' as string]: color }) as CSSProperties
 
-const STAGES: { key: string; label: string }[] = [
-  { key: 'groups', label: 'Grupos' },
-  { key: 'quarters', label: 'Quartas' },
-  { key: 'semis', label: 'Semi' },
-  { key: 'final', label: 'Final' },
-]
-
-function stageIndex(stage: string): number {
-  if (stage.startsWith('Grupos')) return 0
-  if (stage.startsWith('Quartas')) return 1
-  if (stage.startsWith('Semi')) return 2
-  return 3
-}
-
 export default function Mayhem() {
   const [picks, setPicks] = useState<Pick[]>([])
   const [offer, setOffer] = useState<TeamSeason[] | null>(null)
@@ -67,7 +54,6 @@ export default function Mayhem() {
   const [chosen, setChosen] = useState<TeamSeason | null>(null)
   const [rerolls, setRerolls] = useState(MAX_REROLLS)
   const [result, setResult] = useState<TournamentResult | null>(null)
-  const [revealed, setRevealed] = useState(0)
   const [stats, setStats] = useState<Stats>(loadStats)
   const [lastSlot, setLastSlot] = useState<Role | null>(null)
   const timer = useRef<number | undefined>(undefined)
@@ -114,14 +100,15 @@ export default function Mayhem() {
   }
 
   function startTournament() {
-    if (!strength) return
-    const r = runTournament(strength.total, TEAMS)
-    setResult(r)
-    setRevealed(1)
+    if (strength) setResult(runTournament(strength.total, TEAMS))
+  }
+
+  /** Só conta quando a campanha termina na tela, pra não entregar o resultado antes. */
+  function recordResult(placement: Placement) {
     const next: Stats = {
       played: stats.played + 1,
-      titles: stats.titles + (r.placement === 'champion' ? 1 : 0),
-      finals: stats.finals + (r.placement === 'champion' || r.placement === 'final' ? 1 : 0),
+      titles: stats.titles + (placement === 'champion' ? 1 : 0),
+      finals: stats.finals + (placement === 'champion' || placement === 'final' ? 1 : 0),
     }
     setStats(next)
     localStorage.setItem(STATS_KEY, JSON.stringify(next))
@@ -133,12 +120,8 @@ export default function Mayhem() {
     setChosen(null)
     setRerolls(MAX_REROLLS)
     setResult(null)
-    setRevealed(0)
     setLastSlot(null)
   }
-
-  const finished = result !== null && revealed >= result.matches.length
-  const currentStage = result ? stageIndex(result.matches[Math.max(0, revealed - 1)].stage) : -1
 
   return (
     <div className="mayhem">
@@ -153,7 +136,7 @@ export default function Mayhem() {
         </div>
       </div>
 
-      <div className="mayhem-body">
+      <div className={`mayhem-body ${result ? 'in-tournament' : ''}`}>
         <section className="panel main-panel">
           {!done && (
             <>
@@ -277,63 +260,7 @@ export default function Mayhem() {
           )}
 
           {result && (
-            <div className="tournament">
-              <div className="panel-title">
-                <small>Champions</small>
-                <h2>Campanha</h2>
-              </div>
-              <div className="path">
-                {STAGES.map((s, i) => {
-                  const reached = i <= currentStage
-                  const lostHere = finished && result.placement !== 'champion' && i === currentStage
-                  const won = finished && (result.placement === 'champion' || i < currentStage)
-                  return (
-                    <div key={s.key} className={`path-step ${reached ? 'reached' : ''} ${lostHere ? 'lost' : ''} ${won && reached ? 'won' : ''}`}>
-                      <span className="dot" />
-                      <span>{s.label}</span>
-                    </div>
-                  )
-                })}
-              </div>
-              <div className="matches">
-                {result.matches.slice(0, revealed).map((m, i) => {
-                  const w = m.maps.filter((x) => x.us > x.them).length
-                  const l = m.maps.length - w
-                  const latest = i === revealed - 1
-                  return (
-                    <div key={i} className={`match ${m.won ? 'win' : 'loss'} ${latest ? 'latest' : ''}`} style={teamVar(m.opponent.color)}>
-                      <div className="match-head">
-                        <span className="stage">{m.stage} · MD{m.bestOf}</span>
-                        <span className={`result-tag ${m.won ? 'win' : 'loss'}`}>{m.won ? 'Vitória' : 'Derrota'}</span>
-                      </div>
-                      <div className="match-line">
-                        <span className="side us">Seu time</span>
-                        <span className="score">{w}<i>:</i>{l}</span>
-                        <span className="side them">
-                          <TeamBadge team={m.opponent} small />
-                          {m.opponent.team} <span className="year">{m.opponent.year}</span>
-                        </span>
-                      </div>
-                      <div className="maps">
-                        {m.maps.map((x, k) => (
-                          <span key={x.map} className={x.us > x.them ? 'mw' : 'ml'} style={{ animationDelay: latest ? `${200 + k * 250}ms` : '0ms' }}>
-                            <small>{x.map}</small>
-                            <b>{x.us}–{x.them}</b>
-                          </span>
-                        ))}
-                      </div>
-                    </div>
-                  )
-                })}
-              </div>
-              {!finished && (
-                <div className="tournament-actions">
-                  <button className="btn primary big" onClick={() => setRevealed(revealed + 1)}><span>Próxima partida</span></button>
-                  <button className="btn ghost" onClick={() => setRevealed(result.matches.length)}>Ver tudo</button>
-                </div>
-              )}
-              {finished && <Finale placement={result.placement} picks={picks} result={result} onReset={reset} />}
-            </div>
+            <Tournament result={result} picks={picks} onUserDone={recordResult} onReset={reset} />
           )}
         </section>
 
@@ -413,57 +340,4 @@ function Gauge({ value }: { value: number }) {
       <div className="gauge-tier">{tier}</div>
     </div>
   )
-}
-
-function Finale({ placement, picks, result, onReset }: {
-  placement: Placement; picks: Pick[]; result: TournamentResult; onReset: () => void
-}) {
-  const champion = placement === 'champion'
-  const confetti = useMemo(
-    () => Array.from({ length: champion ? 60 : 0 }, () => ({
-      left: Math.random() * 100,
-      delay: Math.random() * 0.8,
-      dur: 1.8 + Math.random() * 1.4,
-      color: ['#ff4655', '#f5c542', '#ece8e1', '#3ddc97'][Math.floor(Math.random() * 4)],
-      rot: Math.random() * 360,
-    })),
-    [champion],
-  )
-  return (
-    <div className={`placement ${placement}`}>
-      {champion && (
-        <div className="confetti" aria-hidden>
-          {confetti.map((c, i) => (
-            <i key={i} style={{ left: `${c.left}%`, background: c.color, animationDelay: `${c.delay}s`, animationDuration: `${c.dur}s`, transform: `rotate(${c.rot}deg)` }} />
-          ))}
-        </div>
-      )}
-      {champion && <div className="trophy">🏆</div>}
-      <div className="placement-label">{PLACEMENT_LABEL[placement]}</div>
-      <div className="tournament-actions">
-        <button className="btn primary big" onClick={onReset}><span>Jogar de novo</span></button>
-        <ShareButton picks={picks} result={result} />
-      </div>
-    </div>
-  )
-}
-
-function ShareButton({ picks, result }: { picks: Pick[]; result: TournamentResult }) {
-  const [copied, setCopied] = useState(false)
-  function share() {
-    const lines = [
-      `Valodle · Champions Mayhem`,
-      `${result.placement === 'champion' ? '🏆' : '❌'} ${PLACEMENT_LABEL[result.placement]}`,
-      result.matches.map((m) => (m.won ? '🟩' : '🟥')).join(''),
-      ...ROLES.map((r) => {
-        const p = picks.find((x) => x.slot === r)!
-        return `${ROLE_LABEL[r]}: ${p.player.name} (${p.team.tag} ${p.team.year})`
-      }),
-    ]
-    navigator.clipboard.writeText(lines.join('\n')).then(() => {
-      setCopied(true)
-      setTimeout(() => setCopied(false), 1500)
-    })
-  }
-  return <button className="btn ghost" onClick={share}>{copied ? 'Copiado!' : 'Compartilhar'}</button>
 }

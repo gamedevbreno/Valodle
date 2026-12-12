@@ -7,7 +7,7 @@ Jogos diários de adivinhação de Valorant, no estilo dos "-dle".
 - **Champions Mayhem** ✅ — monte o time dos sonhos com pro-players de todas as eras e tente ganhar o Champions.
   - 5 rodadas: são sorteados 3 times históricos (time + ano); escolha um e pegue um jogador dele.
   - Vagas: Duelista, Iniciador, Controlador, Sentinela e Flex. 3 rerolls por partida.
-  - Depois o time disputa um Champions simulado (grupos MD3, quartas/semi MD3, final MD5), mapa a mapa, round a round.
+  - Depois o time disputa um Champions simulado com 16 times: 4 grupos (GSL, MD3), chaveamento com quartas/semi em MD3 e final em MD5. Todas as partidas são simuladas round a round, inclusive as dos outros times.
 - Clássico, Habilidade, Falas, Emoji — em breve.
 
 ## Rodando
