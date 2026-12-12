@@ -15,12 +15,14 @@
 import { mkdirSync, readFileSync, writeFileSync, existsSync } from 'node:fs'
 import { dirname, join } from 'node:path'
 import { fileURLToPath } from 'node:url'
+import sharp from 'sharp'
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..')
 const CACHE = join(ROOT, 'scripts', '.cache')
 const OUT = join(ROOT, 'src', 'data', 'teams.json')
 const OVERRIDES = join(ROOT, 'scripts', 'data', 'overrides.json')
 const REFRESH = process.argv.includes('--refresh')
+const NO_IMAGES = process.argv.includes('--no-images')
 const DELAY_MS = 1500
 const UA = 'valodle-data-script/0.1'
 
@@ -133,13 +135,49 @@ function parseStats(html: string): StatRow[] {
   return rows
 }
 
-interface EventTeam { name: string; players: Set<string> }
+interface EventTeam { name: string; players: Set<string>; logo?: string }
 
 function parseEventTeams(html: string): EventTeam[] {
   return html.split('class="wf-card event-team"').slice(1).map((block) => ({
     name: decode(block.match(/event-team-name"[^>]*>([^<]+)</)?.[1] ?? ''),
     players: new Set([...block.matchAll(/href="\/player\/(\d+)\//g)].map((m) => m[1])),
+    logo: block.match(/<img src="(\/\/owcdn\.net\/[^"]+)" class="event-team-players-mask-team"/)?.[1],
   })).filter((t) => t.name)
+}
+
+/** Foto do jogador na página dele (só imagens do CDN; o placeholder é ignorado). */
+function parsePlayerPhoto(html: string): string | undefined {
+  const i = html.indexOf('wf-avatar mod-player')
+  if (i < 0) return undefined
+  return html.slice(i, i + 600).match(/<img src="(\/\/owcdn\.net\/[^"]+)"/)?.[1]
+}
+
+// ───────────────────────── imagens ─────────────────────────
+
+let lastImg = 0
+async function saveThumb(src: string, out: string, kind: 'photo' | 'logo'): Promise<boolean> {
+  if (existsSync(out) && !REFRESH) return true
+  const url = src.startsWith('//') ? `https:${src}` : src
+  const raw = join(CACHE, 'img', url.replace(/^https?:\/\//, '').replace(/[^a-z0-9.]+/gi, '_'))
+  let buf: Buffer
+  if (existsSync(raw)) {
+    buf = readFileSync(raw)
+  } else {
+    const wait = lastImg + 400 - Date.now()
+    if (wait > 0) await sleep(wait)
+    lastImg = Date.now()
+    const res = await fetch(url, { headers: { 'User-Agent': UA } })
+    if (!res.ok) return false
+    buf = Buffer.from(await res.arrayBuffer())
+    mkdirSync(dirname(raw), { recursive: true })
+    writeFileSync(raw, buf)
+  }
+  mkdirSync(dirname(out), { recursive: true })
+  const img = sharp(buf)
+  if (kind === 'photo') img.resize(96, 96, { fit: 'cover', position: 'top' })
+  else img.resize(64, 64, { fit: 'contain', background: { r: 0, g: 0, b: 0, alpha: 0 } })
+  await img.webp({ quality: 80 }).toFile(out)
+  return true
 }
 
 interface MatchInfo { teams: [string, string]; scores: [number, number]; label: string }
@@ -199,6 +237,7 @@ interface TeamYear {
   tags: Map<string, number>
   events: Set<string>
   titles: string[]
+  logo?: string
   players: Map<string, Agg>
 }
 
@@ -213,6 +252,7 @@ function hashColor(s: string): string {
 async function main() {
   const ov: Overrides = JSON.parse(readFileSync(OVERRIDES, 'utf8'))
   const teamYears = new Map<string, TeamYear>()
+  const latestLogo = new Map<string, string>()
   const warnings: string[] = []
 
   for (const ev of EVENTS) {
@@ -305,6 +345,15 @@ async function main() {
       p.acsSum += row.acs * row.rounds
       for (const [a, f] of Object.entries(row.agents)) p.agentRounds[a] = (p.agentRounds[a] ?? 0) + f * row.rounds
     }
+
+    // Logos (só os times listados na página do evento têm)
+    for (const et of eventTeams) {
+      if (!et.logo) continue
+      const name = ov.teams[et.name]?.rename ?? et.name
+      latestLogo.set(name, et.logo)
+      const ty = teamYears.get(`${slug(name)}-${ev.year}`)
+      if (ty) ty.logo = et.logo
+    }
   }
 
   // ── Elencos: os 5 com mais rounds; descarta times sem 5 jogadores ──
@@ -358,6 +407,40 @@ async function main() {
     [...roleMean.keys()].map((role) => [role, stat(all.filter((p) => p.role === role).map((p) => shrunkOf.get(p)!))]),
   )
 
+  // ── Fotos e logos: miniaturas em public/img (caminhos relativos à base do site) ──
+  const photoOf = new Map<string, string>()
+  const logoOf = new Map<string, string>()
+  {
+    const ids = [...new Set(built.flatMap((b) => b.players.map((p) => p.agg.playerId)))]
+    console.log(`\n▸ Fotos de ${ids.length} jogadores`)
+    let n = 0
+    for (const id of ids) {
+      if (++n % 50 === 0) console.log(`  ${n}/${ids.length}`)
+      const rel = `img/players/${id}.webp`
+      try {
+        if (existsSync(join(ROOT, 'public', rel)) && !REFRESH) { photoOf.set(id, rel); continue }
+        if (NO_IMAGES) continue
+        const src = parsePlayerPhoto(await get(`https://www.vlr.gg/player/${id}`))
+        if (src && (await saveThumb(src, join(ROOT, 'public', rel), 'photo'))) photoOf.set(id, rel)
+      } catch (e) {
+        warnings.push(`foto do jogador ${id}: ${(e as Error).message}`)
+      }
+    }
+    console.log(`  ${photoOf.size} fotos`)
+    for (const { ty } of built) {
+      const src = ty.logo ?? latestLogo.get(ty.name)
+      if (!src) continue
+      const rel = `img/teams/${src.split('/').pop()!.replace(/\.\w+$/, '')}.webp`
+      if (NO_IMAGES) { if (existsSync(join(ROOT, 'public', rel))) logoOf.set(ty.key, rel); continue }
+      try {
+        if (await saveThumb(src, join(ROOT, 'public', rel), 'logo')) logoOf.set(ty.key, rel)
+      } catch (e) {
+        warnings.push(`logo de ${ty.name}: ${(e as Error).message}`)
+      }
+    }
+    console.log(`  ${logoOf.size} de ${built.length} times com logo`)
+  }
+
   const teams = built.map(({ ty, players }) => {
     const meta = ov.teams[ty.name] ?? {}
     const tag = meta.tag ?? [...ty.tags].sort((a, b) => b[1] - a[1])[0][0]
@@ -379,6 +462,7 @@ async function main() {
       year: ty.year,
       region,
       color: meta.color ?? hashColor(ty.name),
+      ...(logoOf.has(ty.key) ? { logo: logoOf.get(ty.key) } : {}),
       events: [...ty.events],
       ...(ty.titles.length ? { titles: ty.titles } : {}),
       players: players.map((p) => {
@@ -386,9 +470,11 @@ async function main() {
         const z = (shrunkOf.get(p)! - m) / sd
         const rating = Math.round(Math.max(68, Math.min(98, 82 + z * 5)))
         return {
+          id: p.agg.playerId,
           name: p.agg.name,
           role: p.role,
           rating,
+          ...(photoOf.has(p.agg.playerId) ? { photo: photoOf.get(p.agg.playerId) } : {}),
           ...(iglName && p.agg.name.toLowerCase() === iglName.toLowerCase() ? { igl: true } : {}),
           stats: { r: Number(p.r.toFixed(2)), acs: Math.round(p.acs), rounds: p.agg.rounds, agents: p.agents },
         }

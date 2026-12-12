@@ -7,6 +7,7 @@ import { lineupStrength } from '../../game/strength'
 import { PLACEMENT_LABEL, runTournament, shuffle } from '../../game/simulate'
 import type { Placement, TournamentResult } from '../../game/simulate'
 import RoleIcon from '../../components/RoleIcon'
+import { Avatar, TeamBadge } from '../../components/Media'
 
 const MAX_REROLLS = 3
 const ROLL_MS = 650
@@ -187,7 +188,7 @@ export default function Mayhem() {
                         disabled={!!rolling}
                       >
                         <div className="team-card-head">
-                          <span className="tag">{t.tag}</span>
+                          <TeamBadge team={t} />
                           <div className="team-id">
                             <div className="team-name">{t.team}</div>
                             <div className="team-meta">
@@ -221,7 +222,7 @@ export default function Mayhem() {
                 <>
                   <div className="chosen-head" style={teamVar(chosen.color)}>
                     <button className="back" onClick={() => setChosen(null)} title="Voltar aos times">←</button>
-                    <span className="tag">{chosen.tag}</span>
+                    <TeamBadge team={chosen} />
                     <div>
                       <div className="team-name">{chosen.team}</div>
                       <div className="team-meta"><span className="year">{chosen.year}</span> · {chosen.region}</div>
@@ -239,7 +240,7 @@ export default function Mayhem() {
                           disabled={!slot}
                           onClick={() => pickPlayer(p)}
                         >
-                          <span className="avatar">{p.name[0].toUpperCase()}</span>
+                          <Avatar player={p} color={chosen.color} />
                           <span className="player-name">
                             {p.name} {p.igl && <em className="igl">IGL</em>}
                             {p.stats && <small className="agents">{p.stats.agents.map(agentName).join(' · ')}</small>}
@@ -309,7 +310,7 @@ export default function Mayhem() {
                         <span className="side us">Seu time</span>
                         <span className="score">{w}<i>:</i>{l}</span>
                         <span className="side them">
-                          <span className="tag small">{m.opponent.tag}</span>
+                          <TeamBadge team={m.opponent} small />
                           {m.opponent.team} <span className="year">{m.opponent.year}</span>
                         </span>
                       </div>
@@ -350,7 +351,7 @@ export default function Mayhem() {
                   className={`slot ${p ? 'filled' : ''} ${p && role === lastSlot ? 'just-filled' : ''}`}
                   style={p ? teamVar(p.team.color) : undefined}
                 >
-                  <span className="slot-icon"><RoleIcon role={role} size={20} /></span>
+                  {p ? <Avatar player={p.player} color={p.team.color} size="sm" /> : <span className="slot-icon"><RoleIcon role={role} size={20} /></span>}
                   {p ? (
                     <span className="slot-player">
                       <span className="slot-name">

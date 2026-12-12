@@ -32,6 +32,7 @@ npm run data:refresh   # baixa as páginas de novo (~1,5 s entre requisições)
 - **Função**: pelos agentes jogados (≥ 60% numa função; senão vira Flex).
 - **Rating 0–100**: rating do vlr ajustado pelo tamanho da amostra e normalizado dentro da função.
 - **Títulos**: vencedor da Grande Final de cada evento.
+- **Fotos e logos**: miniaturas WebP em `public/img` (96 px fotos, 64 px logos). Foto é a atual do jogador no vlr.gg; logos só existem para times que aparecem na página do evento. Use `--no-images` para pular os downloads.
 - **Manual** (`scripts/data/overrides.json`): IGLs (nenhuma fonte informa), cores, siglas ambíguas e nomes.
 
 Para adicionar um evento novo, inclua o id/slug dele na lista `EVENTS` de `scripts/build-data.ts`.

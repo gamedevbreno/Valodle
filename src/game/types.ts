@@ -30,7 +30,11 @@ export interface PlayerStats {
 }
 
 export interface Player {
+  /** id do jogador no vlr.gg */
+  id?: string
   name: string
+  /** miniatura em public/ (caminho relativo à base do site) */
+  photo?: string
   role: Role
   /** 0–100, escondido durante o draft */
   rating: number
@@ -45,6 +49,8 @@ export interface TeamSeason {
   year: number
   region: Region
   color: string
+  /** logo em public/ (caminho relativo à base do site) */
+  logo?: string
   /** eventos internacionais disputados naquele ano */
   events?: string[]
   /** títulos internacionais conquistados naquele ano */

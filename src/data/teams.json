@@ -6,14 +6,17 @@
   "year": 2021,
   "region": "Americas",
   "color": "#c8102e",
+  "logo": "img/teams/603c00d5c5a08.webp",
   "events": [
    "Masters Berlin 2021"
   ],
   "players": [
    {
+    "id": "2442",
     "name": "nitr0",
     "role": "controller",
     "rating": 88,
+    "photo": "img/players/2442.webp",
     "igl": true,
     "stats": {
      "r": 1.16,
@@ -27,9 +30,11 @@
     }
    },
    {
+    "id": "57",
     "name": "Hiko",
     "role": "initiator",
     "rating": 85,
+    "photo": "img/players/57.webp",
     "stats": {
      "r": 1.09,
      "acs": 188,
@@ -41,9 +46,11 @@
     }
    },
    {
+    "id": "601",
     "name": "Asuna",
     "role": "duelist",
     "rating": 83,
+    "photo": "img/players/601.webp",
     "stats": {
      "r": 1.04,
      "acs": 249,
@@ -55,9 +62,11 @@
     }
    },
    {
+    "id": "11225",
     "name": "Ethan",
     "role": "initiator",
     "rating": 83,
+    "photo": "img/players/11225.webp",
     "stats": {
      "r": 0.98,
      "acs": 209,
@@ -69,9 +78,11 @@
     }
    },
    {
+    "id": "2670",
     "name": "steel",
     "role": "sentinel",
     "rating": 80,
+    "photo": "img/players/2670.webp",
     "stats": {
      "r": 0.84,
      "acs": 174,
@@ -92,6 +103,7 @@
   "year": 2021,
   "region": "EMEA",
   "color": "#e0313b",
+  "logo": "img/teams/62a4157412b4f.webp",
   "events": [
    "Masters Berlin 2021",
    "Champions 2021"
@@ -101,9 +113,11 @@
   ],
   "players": [
    {
+    "id": "573",
     "name": "cNed",
     "role": "duelist",
     "rating": 88,
+    "photo": "img/players/573.webp",
     "stats": {
      "r": 1.19,
      "acs": 244,
@@ -115,9 +129,11 @@
     }
    },
    {
+    "id": "562",
     "name": "zeek",
     "role": "duelist",
     "rating": 87,
+    "photo": "img/players/562.webp",
     "stats": {
      "r": 1.13,
      "acs": 224,
@@ -130,9 +146,11 @@
     }
    },
    {
+    "id": "565",
     "name": "starxo",
     "role": "flex",
     "rating": 85,
+    "photo": "img/players/565.webp",
     "igl": true,
     "stats": {
      "r": 1.02,
@@ -146,9 +164,11 @@
     }
    },
    {
+    "id": "2894",
     "name": "Kiles",
     "role": "sentinel",
     "rating": 80,
+    "photo": "img/players/2894.webp",
     "stats": {
      "r": 0.84,
      "acs": 159,
@@ -161,9 +181,11 @@
     }
    },
    {
+    "id": "3672",
     "name": "BONECOLD",
     "role": "controller",
     "rating": 81,
+    "photo": "img/players/3672.webp",
     "stats": {
      "r": 0.87,
      "acs": 162,
@@ -184,14 +206,17 @@
   "year": 2021,
   "region": "Americas",
   "color": "#1aa3e1",
+  "logo": "img/teams/628addcbd509e.webp",
   "events": [
    "Champions 2021"
   ],
   "players": [
    {
+    "id": "7873",
     "name": "leaf",
     "role": "flex",
     "rating": 89,
+    "photo": "img/players/7873.webp",
     "stats": {
      "r": 1.19,
      "acs": 262,
@@ -203,9 +228,11 @@
     }
    },
    {
+    "id": "474",
     "name": "xeta",
     "role": "initiator",
     "rating": 85,
+    "photo": "img/players/474.webp",
     "stats": {
      "r": 1.07,
      "acs": 181,
@@ -217,9 +244,11 @@
     }
    },
    {
+    "id": "612",
     "name": "mitch",
     "role": "sentinel",
     "rating": 83,
+    "photo": "img/players/612.webp",
     "stats": {
      "r": 0.96,
      "acs": 183,
@@ -232,9 +261,11 @@
     }
    },
    {
+    "id": "7871",
     "name": "Xeppaa",
     "role": "duelist",
     "rating": 80,
+    "photo": "img/players/7871.webp",
     "stats": {
      "r": 0.91,
      "acs": 195,
@@ -246,9 +277,11 @@
     }
    },
    {
+    "id": "7870",
     "name": "vanity",
     "role": "controller",
     "rating": 82,
+    "photo": "img/players/7870.webp",
     "igl": true,
     "stats": {
      "r": 0.89,
@@ -269,6 +302,7 @@
   "year": 2021,
   "region": "Pacific",
   "color": "#b8862b",
+  "logo": "img/teams/654cc95339f53.webp",
   "events": [
    "Masters Reykjavík 2021",
    "Masters Berlin 2021",
@@ -276,9 +310,11 @@
   ],
   "players": [
    {
+    "id": "1970",
     "name": "neth",
     "role": "flex",
     "rating": 82,
+    "photo": "img/players/1970.webp",
     "stats": {
      "r": 0.94,
      "acs": 185,
@@ -291,9 +327,11 @@
     }
    },
    {
+    "id": "2489",
     "name": "Munchkin",
     "role": "duelist",
     "rating": 79,
+    "photo": "img/players/2489.webp",
     "stats": {
      "r": 0.86,
      "acs": 202,
@@ -306,9 +344,11 @@
     }
    },
    {
+    "id": "1026",
     "name": "ade",
     "role": "controller",
     "rating": 79,
+    "photo": "img/players/1026.webp",
     "stats": {
      "r": 0.75,
      "acs": 137,
@@ -321,9 +361,11 @@
     }
    },
    {
+    "id": "1046",
     "name": "Fisker",
     "role": "flex",
     "rating": 78,
+    "photo": "img/players/1046.webp",
     "stats": {
      "r": 0.75,
      "acs": 180,
@@ -335,9 +377,11 @@
     }
    },
    {
+    "id": "993",
     "name": "Medusa",
     "role": "flex",
     "rating": 80,
+    "photo": "img/players/993.webp",
     "stats": {
      "r": 0.86,
      "acs": 196,
@@ -358,15 +402,18 @@
   "year": 2021,
   "region": "Americas",
   "color": "#4b2a85",
+  "logo": "img/teams/5f3ca822464a3.webp",
   "events": [
    "Masters Berlin 2021",
    "Champions 2021"
   ],
   "players": [
    {
+    "id": "881",
     "name": "yay",
     "role": "duelist",
     "rating": 91,
+    "photo": "img/players/881.webp",
     "stats": {
      "r": 1.28,
      "acs": 262,
@@ -377,9 +424,11 @@
     }
    },
    {
+    "id": "4",
     "name": "crashies",
     "role": "initiator",
     "rating": 87,
+    "photo": "img/players/4.webp",
     "stats": {
      "r": 1.12,
      "acs": 214,
@@ -391,9 +440,11 @@
     }
    },
    {
+    "id": "261",
     "name": "Victor",
     "role": "initiator",
     "rating": 82,
+    "photo": "img/players/261.webp",
     "stats": {
      "r": 0.94,
      "acs": 186,
@@ -406,9 +457,11 @@
     }
    },
    {
+    "id": "263",
     "name": "Marved",
     "role": "controller",
     "rating": 85,
+    "photo": "img/players/263.webp",
     "stats": {
      "r": 1.02,
      "acs": 197,
@@ -420,9 +473,11 @@
     }
    },
    {
+    "id": "817",
     "name": "FiNESSE",
     "role": "sentinel",
     "rating": 78,
+    "photo": "img/players/817.webp",
     "igl": true,
     "stats": {
      "r": 0.78,
@@ -449,9 +504,11 @@
   ],
   "players": [
    {
+    "id": "5283",
     "name": "Bunny",
     "role": "duelist",
     "rating": 83,
+    "photo": "img/players/5283.webp",
     "stats": {
      "r": 1.01,
      "acs": 231,
@@ -463,9 +520,11 @@
     }
    },
    {
+    "id": "1952",
     "name": "Esperanza",
     "role": "initiator",
     "rating": 81,
+    "photo": "img/players/1952.webp",
     "stats": {
      "r": 0.91,
      "acs": 195,
@@ -478,9 +537,11 @@
     }
    },
    {
+    "id": "473",
     "name": "zunba",
     "role": "controller",
     "rating": 82,
+    "photo": "img/players/473.webp",
     "stats": {
      "r": 0.87,
      "acs": 178,
@@ -493,9 +554,11 @@
     }
    },
    {
+    "id": "985",
     "name": "Efina",
     "role": "sentinel",
     "rating": 79,
+    "photo": "img/players/985.webp",
     "stats": {
      "r": 0.75,
      "acs": 155,
@@ -506,9 +569,11 @@
     }
    },
    {
+    "id": "471",
     "name": "fiveK",
     "role": "initiator",
     "rating": 77,
+    "photo": "img/players/471.webp",
     "stats": {
      "r": 0.71,
      "acs": 164,
@@ -528,15 +593,18 @@
   "year": 2021,
   "region": "EMEA",
   "color": "#ff5900",
+  "logo": "img/teams/62a40cc2b5e29.webp",
   "events": [
    "Masters Reykjavík 2021",
    "Champions 2021"
   ],
   "players": [
    {
+    "id": "1457",
     "name": "Mistic",
     "role": "controller",
     "rating": 86,
+    "photo": "img/players/1457.webp",
     "stats": {
      "r": 1.03,
      "acs": 174,
@@ -549,9 +617,11 @@
     }
    },
    {
+    "id": "5022",
     "name": "Derke",
     "role": "duelist",
     "rating": 87,
+    "photo": "img/players/5022.webp",
     "stats": {
      "r": 1.14,
      "acs": 262,
@@ -564,9 +634,11 @@
     }
    },
    {
+    "id": "2173",
     "name": "MAGNUM",
     "role": "sentinel",
     "rating": 85,
+    "photo": "img/players/2173.webp",
     "stats": {
      "r": 1.04,
      "acs": 206,
@@ -579,9 +651,11 @@
     }
    },
    {
+    "id": "1369",
     "name": "doma",
     "role": "flex",
     "rating": 85,
+    "photo": "img/players/1369.webp",
     "stats": {
      "r": 1.04,
      "acs": 202,
@@ -594,9 +668,11 @@
     }
    },
    {
+    "id": "438",
     "name": "Boaster",
     "role": "flex",
     "rating": 82,
+    "photo": "img/players/438.webp",
     "igl": true,
     "stats": {
      "r": 0.94,
@@ -623,9 +699,11 @@
   ],
   "players": [
    {
+    "id": "4378",
     "name": "LAMMYSNAX",
     "role": "initiator",
     "rating": 83,
+    "photo": "img/players/4378.webp",
     "stats": {
      "r": 0.99,
      "acs": 217,
@@ -638,6 +716,7 @@
     }
    },
    {
+    "id": "4375",
     "name": "SuperBusS",
     "role": "controller",
     "rating": 82,
@@ -652,9 +731,11 @@
     }
    },
    {
+    "id": "3401",
     "name": "PTC",
     "role": "initiator",
     "rating": 81,
+    "photo": "img/players/3401.webp",
     "stats": {
      "r": 0.83,
      "acs": 174,
@@ -667,9 +748,11 @@
     }
    },
    {
+    "id": "4377",
     "name": "JohnOlsen",
     "role": "duelist",
     "rating": 80,
+    "photo": "img/players/4377.webp",
     "stats": {
      "r": 0.82,
      "acs": 189,
@@ -681,6 +764,7 @@
     }
    },
    {
+    "id": "4376",
     "name": "SantaGolf",
     "role": "sentinel",
     "rating": 80,
@@ -702,14 +786,17 @@
   "year": 2021,
   "region": "Americas",
   "color": "#8a8f98",
+  "logo": "img/teams/632be843b7d51.webp",
   "events": [
    "Champions 2021"
   ],
   "players": [
    {
+    "id": "725",
     "name": "nzr",
     "role": "initiator",
     "rating": 86,
+    "photo": "img/players/725.webp",
     "stats": {
      "r": 1.15,
      "acs": 206,
@@ -721,9 +808,11 @@
     }
    },
    {
+    "id": "681",
     "name": "xand",
     "role": "duelist",
     "rating": 82,
+    "photo": "img/players/681.webp",
     "stats": {
      "r": 0.99,
      "acs": 231,
@@ -734,9 +823,11 @@
     }
    },
    {
+    "id": "1575",
     "name": "qck",
     "role": "flex",
     "rating": 83,
+    "photo": "img/players/1575.webp",
     "stats": {
      "r": 0.97,
      "acs": 190,
@@ -749,9 +840,11 @@
     }
    },
    {
+    "id": "1711",
     "name": "Khalil",
     "role": "sentinel",
     "rating": 81,
+    "photo": "img/players/1711.webp",
     "stats": {
      "r": 0.89,
      "acs": 197,
@@ -763,9 +856,11 @@
     }
    },
    {
+    "id": "8872",
     "name": "mazin",
     "role": "controller",
     "rating": 81,
+    "photo": "img/players/8872.webp",
     "stats": {
      "r": 0.82,
      "acs": 161,
@@ -786,14 +881,17 @@
   "year": 2021,
   "region": "EMEA",
   "color": "#e5322d",
+  "logo": "img/teams/633822848a741.webp",
   "events": [
    "Masters Berlin 2021"
   ],
   "players": [
    {
+    "id": "3582",
     "name": "keloqz",
     "role": "duelist",
     "rating": 87,
+    "photo": "img/players/3582.webp",
     "stats": {
      "r": 1.18,
      "acs": 258,
@@ -806,9 +904,11 @@
     }
    },
    {
+    "id": "3070",
     "name": "nukkye",
     "role": "duelist",
     "rating": 86,
+    "photo": "img/players/3070.webp",
     "stats": {
      "r": 1.15,
      "acs": 235,
@@ -821,9 +921,11 @@
     }
    },
    {
+    "id": "339",
     "name": "koldamenta",
     "role": "initiator",
     "rating": 84,
+    "photo": "img/players/339.webp",
     "stats": {
      "r": 1.02,
      "acs": 179,
@@ -836,9 +938,11 @@
     }
    },
    {
+    "id": "1507",
     "name": "AvovA",
     "role": "controller",
     "rating": 85,
+    "photo": "img/players/1507.webp",
     "stats": {
      "r": 1.01,
      "acs": 180,
@@ -851,9 +955,11 @@
     }
    },
    {
+    "id": "93",
     "name": "Mixwell",
     "role": "flex",
     "rating": 82,
+    "photo": "img/players/93.webp",
     "stats": {
      "r": 0.95,
      "acs": 181,
@@ -874,6 +980,7 @@
   "year": 2021,
   "region": "EMEA",
   "color": "#d6262f",
+  "logo": "img/teams/5f5e971577783.webp",
   "events": [
    "Masters Berlin 2021",
    "Champions 2021"
@@ -883,9 +990,11 @@
   ],
   "players": [
    {
+    "id": "457",
     "name": "nAts",
     "role": "controller",
     "rating": 90,
+    "photo": "img/players/457.webp",
     "stats": {
      "r": 1.18,
      "acs": 232,
@@ -897,9 +1006,11 @@
     }
    },
    {
+    "id": "458",
     "name": "Chronicle",
     "role": "initiator",
     "rating": 91,
+    "photo": "img/players/458.webp",
     "stats": {
      "r": 1.22,
      "acs": 232,
@@ -912,9 +1023,11 @@
     }
    },
    {
+    "id": "1428",
     "name": "sheydos",
     "role": "flex",
     "rating": 86,
+    "photo": "img/players/1428.webp",
     "stats": {
      "r": 1.04,
      "acs": 198,
@@ -927,9 +1040,11 @@
     }
    },
    {
+    "id": "252",
     "name": "d3ffo",
     "role": "duelist",
     "rating": 85,
+    "photo": "img/players/252.webp",
     "stats": {
      "r": 1.07,
      "acs": 222,
@@ -942,9 +1057,11 @@
     }
    },
    {
+    "id": "1427",
     "name": "Redgar",
     "role": "flex",
     "rating": 83,
+    "photo": "img/players/1427.webp",
     "igl": true,
     "stats": {
      "r": 0.97,
@@ -971,9 +1088,11 @@
   ],
   "players": [
    {
+    "id": "8673",
     "name": "heat",
     "role": "duelist",
     "rating": 87,
+    "photo": "img/players/8673.webp",
     "stats": {
      "r": 1.23,
      "acs": 268,
@@ -984,9 +1103,11 @@
     }
    },
    {
+    "id": "783",
     "name": "murizzz",
     "role": "duelist",
     "rating": 85,
+    "photo": "img/players/783.webp",
     "stats": {
      "r": 1.11,
      "acs": 236,
@@ -999,9 +1120,11 @@
     }
    },
    {
+    "id": "1219",
     "name": "v1xen",
     "role": "controller",
     "rating": 85,
+    "photo": "img/players/1219.webp",
     "stats": {
      "r": 1.07,
      "acs": 171,
@@ -1013,9 +1136,11 @@
     }
    },
    {
+    "id": "937",
     "name": "JhoW",
     "role": "sentinel",
     "rating": 82,
+    "photo": "img/players/937.webp",
     "stats": {
      "r": 0.91,
      "acs": 164,
@@ -1027,6 +1152,7 @@
     }
    },
    {
+    "id": "1607",
     "name": "ntk",
     "role": "initiator",
     "rating": 80,
@@ -1049,6 +1175,7 @@
   "year": 2021,
   "region": "Americas",
   "color": "#e6007e",
+  "logo": "img/teams/63976677069e1.webp",
   "events": [
    "Masters Reykjavík 2021",
    "Masters Berlin 2021",
@@ -1056,9 +1183,11 @@
   ],
   "players": [
    {
+    "id": "2610",
     "name": "Klaus",
     "role": "flex",
     "rating": 82,
+    "photo": "img/players/2610.webp",
     "stats": {
      "r": 0.94,
      "acs": 187,
@@ -1071,9 +1200,11 @@
     }
    },
    {
+    "id": "7603",
     "name": "Mazino",
     "role": "flex",
     "rating": 82,
+    "photo": "img/players/7603.webp",
     "stats": {
      "r": 0.96,
      "acs": 198,
@@ -1086,9 +1217,11 @@
     }
    },
    {
+    "id": "2468",
     "name": "delz1k",
     "role": "controller",
     "rating": 81,
+    "photo": "img/players/2468.webp",
     "stats": {
      "r": 0.86,
      "acs": 169,
@@ -1101,9 +1234,11 @@
     }
    },
    {
+    "id": "1294",
     "name": "NagZ",
     "role": "duelist",
     "rating": 81,
+    "photo": "img/players/1294.webp",
     "stats": {
      "r": 0.95,
      "acs": 192,
@@ -1115,9 +1250,11 @@
     }
    },
    {
+    "id": "2462",
     "name": "keznit",
     "role": "duelist",
     "rating": 84,
+    "photo": "img/players/2462.webp",
     "stats": {
      "r": 1.06,
      "acs": 242,
@@ -1143,9 +1280,11 @@
   ],
   "players": [
    {
+    "id": "1221",
     "name": "krain",
     "role": "initiator",
     "rating": 82,
+    "photo": "img/players/1221.webp",
     "stats": {
      "r": 0.93,
      "acs": 202,
@@ -1158,9 +1297,11 @@
     }
    },
    {
+    "id": "2567",
     "name": "liazzi",
     "role": "duelist",
     "rating": 80,
+    "photo": "img/players/2567.webp",
     "stats": {
      "r": 0.84,
      "acs": 182,
@@ -1172,9 +1313,11 @@
     }
    },
    {
+    "id": "1578",
     "name": "shion",
     "role": "initiator",
     "rating": 81,
+    "photo": "img/players/1578.webp",
     "stats": {
      "r": 0.82,
      "acs": 199,
@@ -1187,9 +1330,11 @@
     }
    },
    {
+    "id": "1576",
     "name": "pleets",
     "role": "controller",
     "rating": 81,
+    "photo": "img/players/1576.webp",
     "stats": {
      "r": 0.81,
      "acs": 183,
@@ -1201,6 +1346,7 @@
     }
    },
    {
+    "id": "1595",
     "name": "Myssen",
     "role": "flex",
     "rating": 79,
@@ -1224,14 +1370,17 @@
   "year": 2021,
   "region": "Pacific",
   "color": "hsl(252 55% 45%)",
+  "logo": "img/teams/615425fac2c84.webp",
   "events": [
    "Masters Reykjavík 2021"
   ],
   "players": [
    {
+    "id": "773",
     "name": "Lakia",
     "role": "initiator",
     "rating": 87,
+    "photo": "img/players/773.webp",
     "stats": {
      "r": 1.15,
      "acs": 232,
@@ -1243,6 +1392,7 @@
     }
    },
    {
+    "id": "4560",
     "name": "peri",
     "role": "controller",
     "rating": 84,
@@ -1257,6 +1407,7 @@
     }
    },
    {
+    "id": "4558",
     "name": "allow",
     "role": "duelist",
     "rating": 79,
@@ -1270,6 +1421,7 @@
     }
    },
    {
+    "id": "4559",
     "name": "Suggest",
     "role": "duelist",
     "rating": 79,
@@ -1285,9 +1437,11 @@
     }
    },
    {
+    "id": "4562",
     "name": "solo",
     "role": "flex",
     "rating": 78,
+    "photo": "img/players/4562.webp",
     "stats": {
      "r": 0.8,
      "acs": 190,
@@ -1313,9 +1467,11 @@
   ],
   "players": [
    {
+    "id": "10160",
     "name": "Izzy",
     "role": "duelist",
     "rating": 84,
+    "photo": "img/players/10160.webp",
     "stats": {
      "r": 1.06,
      "acs": 220,
@@ -1327,9 +1483,11 @@
     }
    },
    {
+    "id": "568",
     "name": "Turko",
     "role": "sentinel",
     "rating": 84,
+    "photo": "img/players/568.webp",
     "stats": {
      "r": 1.02,
      "acs": 165,
@@ -1341,9 +1499,11 @@
     }
    },
    {
+    "id": "2107",
     "name": "russ",
     "role": "initiator",
     "rating": 84,
+    "photo": "img/players/2107.webp",
     "stats": {
      "r": 1.02,
      "acs": 209,
@@ -1355,9 +1515,11 @@
     }
    },
    {
+    "id": "8041",
     "name": "Brave",
     "role": "controller",
     "rating": 84,
+    "photo": "img/players/8041.webp",
     "stats": {
      "r": 0.98,
      "acs": 207,
@@ -1370,9 +1532,11 @@
     }
    },
    {
+    "id": "569",
     "name": "pAura",
     "role": "sentinel",
     "rating": 83,
+    "photo": "img/players/569.webp",
     "stats": {
      "r": 0.97,
      "acs": 188,
@@ -1393,14 +1557,17 @@
   "year": 2021,
   "region": "Pacific",
   "color": "#a24bd6",
+  "logo": "img/teams/62bbeba74d5cb.webp",
   "events": [
    "Masters Berlin 2021"
   ],
   "players": [
    {
+    "id": "9801",
     "name": "f0rsakeN",
     "role": "duelist",
     "rating": 81,
+    "photo": "img/players/9801.webp",
     "stats": {
      "r": 0.93,
      "acs": 232,
@@ -1412,9 +1579,11 @@
     }
    },
    {
+    "id": "9803",
     "name": "d4v41",
     "role": "initiator",
     "rating": 82,
+    "photo": "img/players/9803.webp",
     "stats": {
      "r": 0.92,
      "acs": 194,
@@ -1427,9 +1596,11 @@
     }
    },
    {
+    "id": "9802",
     "name": "Benkai",
     "role": "sentinel",
     "rating": 81,
+    "photo": "img/players/9802.webp",
     "igl": true,
     "stats": {
      "r": 0.88,
@@ -1442,9 +1613,11 @@
     }
    },
    {
+    "id": "10703",
     "name": "shiba",
     "role": "initiator",
     "rating": 79,
+    "photo": "img/players/10703.webp",
     "stats": {
      "r": 0.76,
      "acs": 138,
@@ -1456,9 +1629,11 @@
     }
    },
    {
+    "id": "9800",
     "name": "mindfreak",
     "role": "controller",
     "rating": 80,
+    "photo": "img/players/9800.webp",
     "stats": {
      "r": 0.75,
      "acs": 152,
@@ -1478,6 +1653,7 @@
   "year": 2021,
   "region": "Americas",
   "color": "#ce0037",
+  "logo": "img/teams/62875027c8e06.webp",
   "events": [
    "Masters Reykjavík 2021",
    "Masters Berlin 2021",
@@ -1488,9 +1664,11 @@
   ],
   "players": [
    {
+    "id": "9",
     "name": "TenZ",
     "role": "duelist",
     "rating": 90,
+    "photo": "img/players/9.webp",
     "stats": {
      "r": 1.22,
      "acs": 258,
@@ -1503,9 +1681,11 @@
     }
    },
    {
+    "id": "46",
     "name": "ShahZaM",
     "role": "initiator",
     "rating": 88,
+    "photo": "img/players/46.webp",
     "igl": true,
     "stats": {
      "r": 1.13,
@@ -1519,9 +1699,11 @@
     }
    },
    {
+    "id": "45",
     "name": "SicK",
     "role": "flex",
     "rating": 86,
+    "photo": "img/players/45.webp",
     "stats": {
      "r": 1.07,
      "acs": 214,
@@ -1534,9 +1716,11 @@
     }
    },
    {
+    "id": "454",
     "name": "dapr",
     "role": "sentinel",
     "rating": 82,
+    "photo": "img/players/454.webp",
     "stats": {
      "r": 0.92,
      "acs": 180,
@@ -1549,9 +1733,11 @@
     }
    },
    {
+    "id": "47",
     "name": "zombs",
     "role": "controller",
     "rating": 82,
+    "photo": "img/players/47.webp",
     "stats": {
      "r": 0.9,
      "acs": 161,
@@ -1571,14 +1757,17 @@
   "year": 2021,
   "region": "Americas",
   "color": "hsl(18 55% 45%)",
+  "logo": "img/teams/60443f8490b7f.webp",
   "events": [
    "Masters Reykjavík 2021"
   ],
   "players": [
    {
+    "id": "3157",
     "name": "gaabxx",
     "role": "flex",
     "rating": 83,
+    "photo": "img/players/3157.webp",
     "stats": {
      "r": 1.02,
      "acs": 199,
@@ -1591,9 +1780,11 @@
     }
    },
    {
+    "id": "1566",
     "name": "prozin",
     "role": "duelist",
     "rating": 81,
+    "photo": "img/players/1566.webp",
     "stats": {
      "r": 0.92,
      "acs": 238,
@@ -1605,9 +1796,11 @@
     }
    },
    {
+    "id": "1684",
     "name": "deNaro",
     "role": "initiator",
     "rating": 80,
+    "photo": "img/players/1684.webp",
     "stats": {
      "r": 0.77,
      "acs": 161,
@@ -1618,9 +1811,11 @@
     }
    },
    {
+    "id": "1565",
     "name": "light",
     "role": "controller",
     "rating": 79,
+    "photo": "img/players/1565.webp",
     "stats": {
      "r": 0.69,
      "acs": 126,
@@ -1632,9 +1827,11 @@
     }
    },
    {
+    "id": "950",
     "name": "fra",
     "role": "sentinel",
     "rating": 78,
+    "photo": "img/players/950.webp",
     "stats": {
      "r": 0.6,
      "acs": 122,
@@ -1655,15 +1852,18 @@
   "year": 2021,
   "region": "EMEA",
   "color": "#1e4f8a",
+  "logo": "img/teams/640c381f0603f.webp",
   "events": [
    "Masters Reykjavík 2021",
    "Champions 2021"
   ],
   "players": [
    {
+    "id": "92",
     "name": "ScreaM",
     "role": "duelist",
     "rating": 88,
+    "photo": "img/players/92.webp",
     "stats": {
      "r": 1.2,
      "acs": 257,
@@ -1676,9 +1876,11 @@
     }
    },
    {
+    "id": "99",
     "name": "L1NK",
     "role": "controller",
     "rating": 87,
+    "photo": "img/players/99.webp",
     "stats": {
      "r": 1.07,
      "acs": 200,
@@ -1691,9 +1893,11 @@
     }
    },
    {
+    "id": "9780",
     "name": "Jamppi",
     "role": "flex",
     "rating": 84,
+    "photo": "img/players/9780.webp",
     "stats": {
      "r": 1,
      "acs": 208,
@@ -1706,9 +1910,11 @@
     }
    },
    {
+    "id": "101",
     "name": "soulcas",
     "role": "initiator",
     "rating": 83,
+    "photo": "img/players/101.webp",
     "stats": {
      "r": 0.96,
      "acs": 189,
@@ -1721,9 +1927,11 @@
     }
    },
    {
+    "id": "97",
     "name": "Kryptix",
     "role": "flex",
     "rating": 81,
+    "photo": "img/players/97.webp",
     "stats": {
      "r": 0.91,
      "acs": 165,
@@ -1743,14 +1951,17 @@
   "year": 2021,
   "region": "Pacific",
   "color": "#6d6d6d",
+  "logo": "img/teams/629f13085ead6.webp",
   "events": [
    "Champions 2021"
   ],
   "players": [
    {
+    "id": "2335",
     "name": "dispenser",
     "role": "sentinel",
     "rating": 86,
+    "photo": "img/players/2335.webp",
     "stats": {
      "r": 1.14,
      "acs": 214,
@@ -1763,9 +1974,11 @@
     }
    },
    {
+    "id": "2679",
     "name": "DubsteP",
     "role": "duelist",
     "rating": 84,
+    "photo": "img/players/2679.webp",
     "stats": {
      "r": 1.09,
      "acs": 242,
@@ -1776,9 +1989,11 @@
     }
    },
    {
+    "id": "10782",
     "name": "Witz",
     "role": "initiator",
     "rating": 83,
+    "photo": "img/players/10782.webp",
     "stats": {
      "r": 1.01,
      "acs": 207,
@@ -1791,9 +2006,11 @@
     }
    },
    {
+    "id": "2333",
     "name": "BORKUM",
     "role": "controller",
     "rating": 83,
+    "photo": "img/players/2333.webp",
     "stats": {
      "r": 0.94,
      "acs": 170,
@@ -1806,9 +2023,11 @@
     }
    },
    {
+    "id": "2334",
     "name": "JessieVash",
     "role": "initiator",
     "rating": 82,
+    "photo": "img/players/2334.webp",
     "stats": {
      "r": 0.94,
      "acs": 198,
@@ -1828,14 +2047,17 @@
   "year": 2021,
   "region": "Americas",
   "color": "#1f8a4c",
+  "logo": "img/teams/609c8ce618abd.webp",
   "events": [
    "Masters Reykjavík 2021"
   ],
   "players": [
    {
+    "id": "659",
     "name": "Sacy",
     "role": "initiator",
     "rating": 86,
+    "photo": "img/players/659.webp",
     "stats": {
      "r": 1.15,
      "acs": 231,
@@ -1846,9 +2068,11 @@
     }
    },
    {
+    "id": "727",
     "name": "saadhak",
     "role": "sentinel",
     "rating": 82,
+    "photo": "img/players/727.webp",
     "igl": true,
     "stats": {
      "r": 0.9,
@@ -1861,9 +2085,11 @@
     }
    },
    {
+    "id": "5244",
     "name": "sutecas",
     "role": "controller",
     "rating": 81,
+    "photo": "img/players/5244.webp",
     "stats": {
      "r": 0.81,
      "acs": 182,
@@ -1875,9 +2101,11 @@
     }
    },
    {
+    "id": "1585",
     "name": "gtn",
     "role": "duelist",
     "rating": 78,
+    "photo": "img/players/1585.webp",
     "stats": {
      "r": 0.76,
      "acs": 163,
@@ -1889,9 +2117,11 @@
     }
    },
    {
+    "id": "651",
     "name": "frz",
     "role": "duelist",
     "rating": 77,
+    "photo": "img/players/651.webp",
     "stats": {
      "r": 0.69,
      "acs": 155,
@@ -1911,14 +2141,17 @@
   "year": 2021,
   "region": "Americas",
   "color": "hsl(129 55% 45%)",
+  "logo": "img/teams/62bc0b2763a8a.webp",
   "events": [
    "Masters Reykjavík 2021"
   ],
   "players": [
    {
+    "id": "729",
     "name": "Zellsis",
     "role": "sentinel",
     "rating": 85,
+    "photo": "img/players/729.webp",
     "stats": {
      "r": 1.09,
      "acs": 224,
@@ -1930,9 +2163,11 @@
     }
    },
    {
+    "id": "65",
     "name": "effys",
     "role": "initiator",
     "rating": 85,
+    "photo": "img/players/65.webp",
     "stats": {
      "r": 1.06,
      "acs": 190,
@@ -1944,9 +2179,11 @@
     }
    },
    {
+    "id": "7716",
     "name": "penny",
     "role": "duelist",
     "rating": 83,
+    "photo": "img/players/7716.webp",
     "stats": {
      "r": 1.03,
      "acs": 225,
@@ -1957,9 +2194,11 @@
     }
    },
    {
+    "id": "7870",
     "name": "vanity",
     "role": "controller",
     "rating": 82,
+    "photo": "img/players/7870.webp",
     "stats": {
      "r": 0.88,
      "acs": 200,
@@ -1971,6 +2210,7 @@
     }
    },
    {
+    "id": "19",
     "name": "jammyz",
     "role": "controller",
     "rating": 81,
@@ -1993,15 +2233,18 @@
   "year": 2021,
   "region": "Pacific",
   "color": "#2c6fd1",
+  "logo": "img/teams/6217116c87b89.webp",
   "events": [
    "Masters Berlin 2021",
    "Champions 2021"
   ],
   "players": [
    {
+    "id": "4462",
     "name": "MaKo",
     "role": "controller",
     "rating": 87,
+    "photo": "img/players/4462.webp",
     "stats": {
      "r": 1.11,
      "acs": 196,
@@ -2013,9 +2256,11 @@
     }
    },
    {
+    "id": "485",
     "name": "stax",
     "role": "initiator",
     "rating": 85,
+    "photo": "img/players/485.webp",
     "igl": true,
     "stats": {
      "r": 1.04,
@@ -2029,9 +2274,11 @@
     }
    },
    {
+    "id": "804",
     "name": "BuZz",
     "role": "duelist",
     "rating": 84,
+    "photo": "img/players/804.webp",
     "stats": {
      "r": 1.06,
      "acs": 237,
@@ -2043,9 +2290,11 @@
     }
    },
    {
+    "id": "488",
     "name": "Rb",
     "role": "initiator",
     "rating": 84,
+    "photo": "img/players/488.webp",
     "stats": {
      "r": 1.01,
      "acs": 182,
@@ -2058,9 +2307,11 @@
     }
    },
    {
+    "id": "771",
     "name": "k1Ng",
     "role": "sentinel",
     "rating": 81,
+    "photo": "img/players/771.webp",
     "stats": {
      "r": 0.91,
      "acs": 181,
@@ -2081,15 +2332,18 @@
   "year": 2021,
   "region": "Pacific",
   "color": "#d44b8a",
+  "logo": "img/teams/62bd90e55f45a.webp",
   "events": [
    "Masters Reykjavík 2021",
    "Champions 2021"
   ],
   "players": [
    {
+    "id": "2452",
     "name": "Patiphan",
     "role": "duelist",
     "rating": 86,
+    "photo": "img/players/2452.webp",
     "stats": {
      "r": 1.11,
      "acs": 242,
@@ -2102,9 +2356,11 @@
     }
    },
    {
+    "id": "6723",
     "name": "foxz",
     "role": "initiator",
     "rating": 84,
+    "photo": "img/players/6723.webp",
     "stats": {
      "r": 1.02,
      "acs": 211,
@@ -2117,9 +2373,11 @@
     }
    },
    {
+    "id": "4382",
     "name": "sScary",
     "role": "controller",
     "rating": 82,
+    "photo": "img/players/4382.webp",
     "stats": {
      "r": 0.92,
      "acs": 168,
@@ -2131,9 +2389,11 @@
     }
    },
    {
+    "id": "3342",
     "name": "Sushiboys",
     "role": "sentinel",
     "rating": 84,
+    "photo": "img/players/3342.webp",
     "stats": {
      "r": 1.03,
      "acs": 207,
@@ -2146,9 +2406,11 @@
     }
    },
    {
+    "id": "3977",
     "name": "Crws",
     "role": "initiator",
     "rating": 80,
+    "photo": "img/players/3977.webp",
     "stats": {
      "r": 0.88,
      "acs": 177,
@@ -2169,14 +2431,17 @@
   "year": 2021,
   "region": "Pacific",
   "color": "#8a8f98",
+  "logo": "img/teams/62a411783d94d.webp",
   "events": [
    "Masters Berlin 2021"
   ],
   "players": [
    {
+    "id": "999",
     "name": "Laz",
     "role": "initiator",
     "rating": 86,
+    "photo": "img/players/999.webp",
     "stats": {
      "r": 1.18,
      "acs": 250,
@@ -2189,9 +2454,11 @@
     }
    },
    {
+    "id": "1002",
     "name": "takej",
     "role": "flex",
     "rating": 84,
+    "photo": "img/players/1002.webp",
     "stats": {
      "r": 1.04,
      "acs": 212,
@@ -2204,9 +2471,11 @@
     }
    },
    {
+    "id": "1000",
     "name": "crow",
     "role": "initiator",
     "rating": 82,
+    "photo": "img/players/1000.webp",
     "stats": {
      "r": 0.9,
      "acs": 166,
@@ -2219,9 +2488,11 @@
     }
    },
    {
+    "id": "1003",
     "name": "Reita",
     "role": "duelist",
     "rating": 76,
+    "photo": "img/players/1003.webp",
     "stats": {
      "r": 0.57,
      "acs": 152,
@@ -2232,9 +2503,11 @@
     }
    },
    {
+    "id": "6674",
     "name": "makiba",
     "role": "controller",
     "rating": 78,
+    "photo": "img/players/6674.webp",
     "stats": {
      "r": 0.51,
      "acs": 111,
@@ -2254,11 +2527,13 @@
   "year": 2022,
   "region": "Americas",
   "color": "#c8102e",
+  "logo": "img/teams/603c00d5c5a08.webp",
   "events": [
    "Champions 2022"
   ],
   "players": [
    {
+    "id": "1411",
     "name": "Will",
     "role": "flex",
     "rating": 86,
@@ -2274,9 +2549,11 @@
     }
    },
    {
+    "id": "3880",
     "name": "bang",
     "role": "controller",
     "rating": 86,
+    "photo": "img/players/3880.webp",
     "stats": {
      "r": 1.11,
      "acs": 201,
@@ -2289,9 +2566,11 @@
     }
    },
    {
+    "id": "733",
     "name": "stellar",
     "role": "flex",
     "rating": 81,
+    "photo": "img/players/733.webp",
     "stats": {
      "r": 0.88,
      "acs": 167,
@@ -2304,9 +2583,11 @@
     }
    },
    {
+    "id": "1533",
     "name": "Derrek",
     "role": "initiator",
     "rating": 81,
+    "photo": "img/players/1533.webp",
     "stats": {
      "r": 0.86,
      "acs": 169,
@@ -2319,9 +2600,11 @@
     }
    },
    {
+    "id": "601",
     "name": "Asuna",
     "role": "initiator",
     "rating": 79,
+    "photo": "img/players/601.webp",
     "stats": {
      "r": 0.77,
      "acs": 182,
@@ -2347,9 +2630,11 @@
   ],
   "players": [
    {
+    "id": "4871",
     "name": "xffero",
     "role": "flex",
     "rating": 85,
+    "photo": "img/players/4871.webp",
     "stats": {
      "r": 1.06,
      "acs": 215,
@@ -2362,9 +2647,11 @@
     }
    },
    {
+    "id": "7045",
     "name": "fl1pzjder",
     "role": "flex",
     "rating": 84,
+    "photo": "img/players/7045.webp",
     "stats": {
      "r": 1.01,
      "acs": 191,
@@ -2377,9 +2664,11 @@
     }
    },
    {
+    "id": "1743",
     "name": "blaZek1ng",
     "role": "initiator",
     "rating": 82,
+    "photo": "img/players/1743.webp",
     "stats": {
      "r": 0.91,
      "acs": 172,
@@ -2392,9 +2681,11 @@
     }
    },
    {
+    "id": "2348",
     "name": "Famouz",
     "role": "flex",
     "rating": 79,
+    "photo": "img/players/2348.webp",
     "stats": {
      "r": 0.8,
      "acs": 173,
@@ -2407,9 +2698,11 @@
     }
    },
    {
+    "id": "4874",
     "name": "BerserX",
     "role": "duelist",
     "rating": 76,
+    "photo": "img/players/4874.webp",
     "stats": {
      "r": 0.66,
      "acs": 163,
@@ -2430,6 +2723,7 @@
   "year": 2022,
   "region": "Pacific",
   "color": "#2c6fd1",
+  "logo": "img/teams/6a353ee73ab25.webp",
   "events": [
    "Masters Reykjavík 2022",
    "Masters Copenhagen 2022",
@@ -2437,9 +2731,11 @@
   ],
   "players": [
    {
+    "id": "4462",
     "name": "MaKo",
     "role": "controller",
     "rating": 91,
+    "photo": "img/players/4462.webp",
     "stats": {
      "r": 1.18,
      "acs": 219,
@@ -2452,9 +2748,11 @@
     }
    },
    {
+    "id": "485",
     "name": "stax",
     "role": "initiator",
     "rating": 85,
+    "photo": "img/players/485.webp",
     "igl": true,
     "stats": {
      "r": 1.04,
@@ -2468,9 +2766,11 @@
     }
    },
    {
+    "id": "772",
     "name": "Zest",
     "role": "initiator",
     "rating": 83,
+    "photo": "img/players/772.webp",
     "stats": {
      "r": 0.98,
      "acs": 188,
@@ -2483,9 +2783,11 @@
     }
    },
    {
+    "id": "804",
     "name": "BuZz",
     "role": "flex",
     "rating": 85,
+    "photo": "img/players/804.webp",
     "stats": {
      "r": 1.03,
      "acs": 220,
@@ -2498,9 +2800,11 @@
     }
    },
    {
+    "id": "488",
     "name": "Rb",
     "role": "flex",
     "rating": 80,
+    "photo": "img/players/488.webp",
     "stats": {
      "r": 0.9,
      "acs": 197,
@@ -2521,14 +2825,17 @@
   "year": 2022,
   "region": "China",
   "color": "#6b6f75",
+  "logo": "img/teams/62c82049253b2.webp",
   "events": [
    "Champions 2022"
   ],
   "players": [
    {
+    "id": "3520",
     "name": "ZmjjKK",
     "role": "sentinel",
     "rating": 84,
+    "photo": "img/players/3520.webp",
     "stats": {
      "r": 1.06,
      "acs": 245,
@@ -2540,9 +2847,11 @@
     }
    },
    {
+    "id": "15559",
     "name": "CHICHOO",
     "role": "controller",
     "rating": 85,
+    "photo": "img/players/15559.webp",
     "stats": {
      "r": 1.06,
      "acs": 177,
@@ -2555,9 +2864,11 @@
     }
    },
    {
+    "id": "4720",
     "name": "Haodong",
     "role": "flex",
     "rating": 80,
+    "photo": "img/players/4720.webp",
     "stats": {
      "r": 0.82,
      "acs": 174,
@@ -2570,9 +2881,11 @@
     }
    },
    {
+    "id": "3017",
     "name": "nobody",
     "role": "initiator",
     "rating": 80,
+    "photo": "img/players/3017.webp",
     "stats": {
      "r": 0.79,
      "acs": 165,
@@ -2584,9 +2897,11 @@
     }
    },
    {
+    "id": "4742",
     "name": "Smoggy",
     "role": "duelist",
     "rating": 83,
+    "photo": "img/players/4742.webp",
     "stats": {
      "r": 1.02,
      "acs": 222,
@@ -2606,6 +2921,7 @@
   "year": 2022,
   "region": "EMEA",
   "color": "#ff5900",
+  "logo": "img/teams/62a40cc2b5e29.webp",
   "events": [
    "Masters Reykjavík 2022",
    "Masters Copenhagen 2022",
@@ -2613,9 +2929,11 @@
   ],
   "players": [
    {
+    "id": "114",
     "name": "Enzo",
     "role": "initiator",
     "rating": 84,
+    "photo": "img/players/114.webp",
     "stats": {
      "r": 0.99,
      "acs": 173,
@@ -2628,9 +2946,11 @@
     }
    },
    {
+    "id": "1457",
     "name": "Mistic",
     "role": "initiator",
     "rating": 83,
+    "photo": "img/players/1457.webp",
     "stats": {
      "r": 0.96,
      "acs": 178,
@@ -2643,9 +2963,11 @@
     }
    },
    {
+    "id": "438",
     "name": "Boaster",
     "role": "controller",
     "rating": 83,
+    "photo": "img/players/438.webp",
     "igl": true,
     "stats": {
      "r": 0.92,
@@ -2659,9 +2981,11 @@
     }
    },
    {
+    "id": "9810",
     "name": "Alfajer",
     "role": "duelist",
     "rating": 86,
+    "photo": "img/players/9810.webp",
     "stats": {
      "r": 1.11,
      "acs": 237,
@@ -2674,9 +2998,11 @@
     }
    },
    {
+    "id": "5022",
     "name": "Derke",
     "role": "sentinel",
     "rating": 88,
+    "photo": "img/players/5022.webp",
     "stats": {
      "r": 1.16,
      "acs": 245,
@@ -2697,6 +3023,7 @@
   "year": 2022,
   "region": "EMEA",
   "color": "#e8382f",
+  "logo": "img/teams/5feab33100c1d.webp",
   "events": [
    "Masters Copenhagen 2022",
    "Champions 2022"
@@ -2706,9 +3033,11 @@
   ],
   "players": [
    {
+    "id": "384",
     "name": "Shao",
     "role": "initiator",
     "rating": 90,
+    "photo": "img/players/384.webp",
     "stats": {
      "r": 1.18,
      "acs": 209,
@@ -2721,9 +3050,11 @@
     }
    },
    {
+    "id": "98",
     "name": "ardiis",
     "role": "sentinel",
     "rating": 87,
+    "photo": "img/players/98.webp",
     "stats": {
      "r": 1.11,
      "acs": 232,
@@ -2736,9 +3067,11 @@
     }
    },
    {
+    "id": "11",
     "name": "Zyppan",
     "role": "flex",
     "rating": 86,
+    "photo": "img/players/11.webp",
     "stats": {
      "r": 1.04,
      "acs": 223,
@@ -2751,9 +3084,11 @@
     }
    },
    {
+    "id": "109",
     "name": "ANGE1",
     "role": "controller",
     "rating": 78,
+    "photo": "img/players/109.webp",
     "igl": true,
     "stats": {
      "r": 0.76,
@@ -2767,9 +3102,11 @@
     }
    },
    {
+    "id": "2858",
     "name": "SUYGETSU",
     "role": "controller",
     "rating": 89,
+    "photo": "img/players/2858.webp",
     "stats": {
      "r": 1.13,
      "acs": 214,
@@ -2790,14 +3127,17 @@
   "year": 2022,
   "region": "Americas",
   "color": "#8a8f98",
+  "logo": "img/teams/632be843b7d51.webp",
   "events": [
    "Champions 2022"
   ],
   "players": [
    {
+    "id": "8873",
     "name": "dgzin",
     "role": "sentinel",
     "rating": 83,
+    "photo": "img/players/8873.webp",
     "stats": {
      "r": 1.02,
      "acs": 225,
@@ -2810,9 +3150,11 @@
     }
    },
    {
+    "id": "725",
     "name": "nzr",
     "role": "initiator",
     "rating": 83,
+    "photo": "img/players/725.webp",
     "stats": {
      "r": 0.99,
      "acs": 190,
@@ -2824,9 +3166,11 @@
     }
    },
    {
+    "id": "1575",
     "name": "qck",
     "role": "sentinel",
     "rating": 83,
+    "photo": "img/players/1575.webp",
     "stats": {
      "r": 0.98,
      "acs": 196,
@@ -2839,9 +3183,11 @@
     }
    },
    {
+    "id": "1711",
     "name": "Khalil",
     "role": "controller",
     "rating": 80,
+    "photo": "img/players/1711.webp",
     "stats": {
      "r": 0.77,
      "acs": 160,
@@ -2853,9 +3199,11 @@
     }
    },
    {
+    "id": "8872",
     "name": "mazin",
     "role": "initiator",
     "rating": 78,
+    "photo": "img/players/8872.webp",
     "stats": {
      "r": 0.7,
      "acs": 159,
@@ -2876,14 +3224,17 @@
   "year": 2022,
   "region": "EMEA",
   "color": "#e5322d",
+  "logo": "img/teams/633822848a741.webp",
   "events": [
    "Masters Reykjavík 2022"
   ],
   "players": [
    {
+    "id": "2690",
     "name": "hoody",
     "role": "flex",
     "rating": 86,
+    "photo": "img/players/2690.webp",
     "stats": {
      "r": 1.15,
      "acs": 241,
@@ -2896,9 +3247,11 @@
     }
    },
    {
+    "id": "93",
     "name": "Mixwell",
     "role": "sentinel",
     "rating": 84,
+    "photo": "img/players/93.webp",
     "stats": {
      "r": 1.05,
      "acs": 220,
@@ -2910,9 +3263,11 @@
     }
    },
    {
+    "id": "3070",
     "name": "nukkye",
     "role": "duelist",
     "rating": 81,
+    "photo": "img/players/3070.webp",
     "stats": {
      "r": 0.9,
      "acs": 211,
@@ -2925,9 +3280,11 @@
     }
    },
    {
+    "id": "1507",
     "name": "AvovA",
     "role": "controller",
     "rating": 81,
+    "photo": "img/players/1507.webp",
     "stats": {
      "r": 0.83,
      "acs": 168,
@@ -2939,9 +3296,11 @@
     }
    },
    {
+    "id": "448",
     "name": "Meddo",
     "role": "flex",
     "rating": 78,
+    "photo": "img/players/448.webp",
     "stats": {
      "r": 0.73,
      "acs": 150,
@@ -2962,14 +3321,17 @@
   "year": 2022,
   "region": "EMEA",
   "color": "hsl(223 55% 45%)",
+  "logo": "img/teams/6279315a0b968.webp",
   "events": [
    "Masters Copenhagen 2022"
   ],
   "players": [
    {
+    "id": "312",
     "name": "Sayf",
     "role": "sentinel",
     "rating": 88,
+    "photo": "img/players/312.webp",
     "stats": {
      "r": 1.22,
      "acs": 253,
@@ -2982,9 +3344,11 @@
     }
    },
    {
+    "id": "1380",
     "name": "Leo",
     "role": "initiator",
     "rating": 87,
+    "photo": "img/players/1380.webp",
     "stats": {
      "r": 1.16,
      "acs": 217,
@@ -2997,9 +3361,11 @@
     }
    },
    {
+    "id": "2168",
     "name": "trexx",
     "role": "duelist",
     "rating": 86,
+    "photo": "img/players/2168.webp",
     "stats": {
      "r": 1.16,
      "acs": 240,
@@ -3012,9 +3378,11 @@
     }
    },
    {
+    "id": "339",
     "name": "koldamenta",
     "role": "controller",
     "rating": 84,
+    "photo": "img/players/339.webp",
     "stats": {
      "r": 1,
      "acs": 189,
@@ -3027,9 +3395,11 @@
     }
    },
    {
+    "id": "1162",
     "name": "Russ",
     "role": "flex",
     "rating": 75,
+    "photo": "img/players/1162.webp",
     "stats": {
      "r": 0.66,
      "acs": 147,
@@ -3050,6 +3420,7 @@
   "year": 2022,
   "region": "Americas",
   "color": "#e6007e",
+  "logo": "img/teams/63976677069e1.webp",
   "events": [
    "Masters Reykjavík 2022",
    "Masters Copenhagen 2022",
@@ -3057,9 +3428,11 @@
   ],
   "players": [
    {
+    "id": "1294",
     "name": "NagZ",
     "role": "sentinel",
     "rating": 83,
+    "photo": "img/players/1294.webp",
     "stats": {
      "r": 0.98,
      "acs": 195,
@@ -3072,9 +3445,11 @@
     }
    },
    {
+    "id": "2462",
     "name": "keznit",
     "role": "duelist",
     "rating": 84,
+    "photo": "img/players/2462.webp",
     "stats": {
      "r": 1.06,
      "acs": 230,
@@ -3087,9 +3462,11 @@
     }
    },
    {
+    "id": "2610",
     "name": "Klaus",
     "role": "initiator",
     "rating": 80,
+    "photo": "img/players/2610.webp",
     "stats": {
      "r": 0.85,
      "acs": 171,
@@ -3102,9 +3479,11 @@
     }
    },
    {
+    "id": "2468",
     "name": "delz1k",
     "role": "controller",
     "rating": 81,
+    "photo": "img/players/2468.webp",
     "stats": {
      "r": 0.86,
      "acs": 165,
@@ -3117,9 +3496,11 @@
     }
    },
    {
+    "id": "7603",
     "name": "Mazino",
     "role": "flex",
     "rating": 83,
+    "photo": "img/players/7603.webp",
     "stats": {
      "r": 0.96,
      "acs": 206,
@@ -3140,15 +3521,18 @@
   "year": 2022,
   "region": "Americas",
   "color": "#2a9fd6",
+  "logo": "img/teams/61b8888cc3860.webp",
   "events": [
    "Masters Copenhagen 2022",
    "Champions 2022"
   ],
   "players": [
    {
+    "id": "3828",
     "name": "Tacolilla",
     "role": "sentinel",
     "rating": 85,
+    "photo": "img/players/3828.webp",
     "stats": {
      "r": 1.04,
      "acs": 198,
@@ -3160,9 +3544,11 @@
     }
    },
    {
+    "id": "1311",
     "name": "Melser",
     "role": "controller",
     "rating": 85,
+    "photo": "img/players/1311.webp",
     "stats": {
      "r": 1.02,
      "acs": 189,
@@ -3175,9 +3561,11 @@
     }
    },
    {
+    "id": "3826",
     "name": "adverso",
     "role": "initiator",
     "rating": 82,
+    "photo": "img/players/3826.webp",
     "stats": {
      "r": 0.94,
      "acs": 200,
@@ -3190,9 +3578,11 @@
     }
    },
    {
+    "id": "24007",
     "name": "Shyy",
     "role": "initiator",
     "rating": 83,
+    "photo": "img/players/24007.webp",
     "stats": {
      "r": 0.97,
      "acs": 178,
@@ -3205,9 +3595,11 @@
     }
    },
    {
+    "id": "8549",
     "name": "kiNgg",
     "role": "flex",
     "rating": 85,
+    "photo": "img/players/8549.webp",
     "igl": true,
     "stats": {
      "r": 1.04,
@@ -3229,6 +3621,7 @@
   "year": 2022,
   "region": "Americas",
   "color": "#13d34e",
+  "logo": "img/teams/62bbec8dc1b9f.webp",
   "events": [
    "Masters Reykjavík 2022",
    "Masters Copenhagen 2022",
@@ -3239,9 +3632,11 @@
   ],
   "players": [
    {
+    "id": "8480",
     "name": "aspas",
     "role": "duelist",
     "rating": 85,
+    "photo": "img/players/8480.webp",
     "stats": {
      "r": 1.06,
      "acs": 229,
@@ -3254,9 +3649,11 @@
     }
    },
    {
+    "id": "659",
     "name": "Sacy",
     "role": "initiator",
     "rating": 86,
+    "photo": "img/players/659.webp",
     "stats": {
      "r": 1.07,
      "acs": 190,
@@ -3269,9 +3666,11 @@
     }
    },
    {
+    "id": "8447",
     "name": "Less",
     "role": "flex",
     "rating": 86,
+    "photo": "img/players/8447.webp",
     "stats": {
      "r": 1.05,
      "acs": 208,
@@ -3284,9 +3683,11 @@
     }
    },
    {
+    "id": "683",
     "name": "pANcada",
     "role": "controller",
     "rating": 88,
+    "photo": "img/players/683.webp",
     "stats": {
      "r": 1.08,
      "acs": 199,
@@ -3299,9 +3700,11 @@
     }
    },
    {
+    "id": "727",
     "name": "saadhak",
     "role": "initiator",
     "rating": 83,
+    "photo": "img/players/727.webp",
     "igl": true,
     "stats": {
      "r": 0.98,
@@ -3328,9 +3731,11 @@
   ],
   "players": [
    {
+    "id": "681",
     "name": "xand",
     "role": "duelist",
     "rating": 85,
+    "photo": "img/players/681.webp",
     "stats": {
      "r": 1.13,
      "acs": 238,
@@ -3343,9 +3748,11 @@
     }
    },
    {
+    "id": "6193",
     "name": "cauanzin",
     "role": "initiator",
     "rating": 84,
+    "photo": "img/players/6193.webp",
     "stats": {
      "r": 1.04,
      "acs": 209,
@@ -3358,9 +3765,11 @@
     }
    },
    {
+    "id": "1291",
     "name": "bnj",
     "role": "controller",
     "rating": 83,
+    "photo": "img/players/1291.webp",
     "stats": {
      "r": 0.96,
      "acs": 161,
@@ -3373,9 +3782,11 @@
     }
    },
    {
+    "id": "1567",
     "name": "bezn1",
     "role": "sentinel",
     "rating": 81,
+    "photo": "img/players/1567.webp",
     "stats": {
      "r": 0.89,
      "acs": 195,
@@ -3388,9 +3799,11 @@
     }
    },
    {
+    "id": "938",
     "name": "Jonn",
     "role": "duelist",
     "rating": 79,
+    "photo": "img/players/938.webp",
     "stats": {
      "r": 0.83,
      "acs": 181,
@@ -3416,9 +3829,11 @@
   ],
   "players": [
    {
+    "id": "13039",
     "name": "Meteor",
     "role": "flex",
     "rating": 86,
+    "photo": "img/players/13039.webp",
     "stats": {
      "r": 1.11,
      "acs": 235,
@@ -3431,9 +3846,11 @@
     }
    },
    {
+    "id": "4663",
     "name": "JoxJo",
     "role": "initiator",
     "rating": 83,
+    "photo": "img/players/4663.webp",
     "stats": {
      "r": 1,
      "acs": 191,
@@ -3446,6 +3863,7 @@
     }
    },
    {
+    "id": "7718",
     "name": "xnfri",
     "role": "flex",
     "rating": 80,
@@ -3461,6 +3879,7 @@
     }
    },
    {
+    "id": "2134",
     "name": "Derialy",
     "role": "sentinel",
     "rating": 80,
@@ -3476,9 +3895,11 @@
     }
    },
    {
+    "id": "7888",
     "name": "BlackWiz",
     "role": "controller",
     "rating": 79,
+    "photo": "img/players/7888.webp",
     "stats": {
      "r": 0.72,
      "acs": 158,
@@ -3499,6 +3920,7 @@
   "year": 2022,
   "region": "Americas",
   "color": "#5ab031",
+  "logo": "img/teams/62058299eef09.webp",
   "events": [
    "Masters Reykjavík 2022",
    "Masters Copenhagen 2022",
@@ -3509,9 +3931,11 @@
   ],
   "players": [
    {
+    "id": "881",
     "name": "yay",
     "role": "sentinel",
     "rating": 91,
+    "photo": "img/players/881.webp",
     "stats": {
      "r": 1.22,
      "acs": 249,
@@ -3523,9 +3947,11 @@
     }
    },
    {
+    "id": "263",
     "name": "Marved",
     "role": "controller",
     "rating": 87,
+    "photo": "img/players/263.webp",
     "stats": {
      "r": 1.06,
      "acs": 210,
@@ -3538,9 +3964,11 @@
     }
    },
    {
+    "id": "4",
     "name": "crashies",
     "role": "initiator",
     "rating": 85,
+    "photo": "img/players/4.webp",
     "stats": {
      "r": 1.02,
      "acs": 191,
@@ -3553,9 +3981,11 @@
     }
    },
    {
+    "id": "261",
     "name": "Victor",
     "role": "duelist",
     "rating": 81,
+    "photo": "img/players/261.webp",
     "stats": {
      "r": 0.97,
      "acs": 207,
@@ -3568,9 +3998,11 @@
     }
    },
    {
+    "id": "817",
     "name": "FiNESSE",
     "role": "flex",
     "rating": 78,
+    "photo": "img/players/817.webp",
     "igl": true,
     "stats": {
      "r": 0.84,
@@ -3592,6 +4024,7 @@
   "year": 2022,
   "region": "Pacific",
   "color": "#a24bd6",
+  "logo": "img/teams/62bbeba74d5cb.webp",
   "events": [
    "Masters Reykjavík 2022",
    "Masters Copenhagen 2022",
@@ -3599,9 +4032,11 @@
   ],
   "players": [
    {
+    "id": "9801",
     "name": "f0rsakeN",
     "role": "duelist",
     "rating": 83,
+    "photo": "img/players/9801.webp",
     "stats": {
      "r": 1.01,
      "acs": 232,
@@ -3614,9 +4049,11 @@
     }
    },
    {
+    "id": "7378",
     "name": "Jinggg",
     "role": "duelist",
     "rating": 83,
+    "photo": "img/players/7378.webp",
     "stats": {
      "r": 1.02,
      "acs": 251,
@@ -3629,9 +4066,11 @@
     }
    },
    {
+    "id": "9802",
     "name": "Benkai",
     "role": "initiator",
     "rating": 83,
+    "photo": "img/players/9802.webp",
     "igl": true,
     "stats": {
      "r": 0.97,
@@ -3645,9 +4084,11 @@
     }
    },
    {
+    "id": "9803",
     "name": "d4v41",
     "role": "initiator",
     "rating": 84,
+    "photo": "img/players/9803.webp",
     "stats": {
      "r": 1.02,
      "acs": 189,
@@ -3660,9 +4101,11 @@
     }
    },
    {
+    "id": "9800",
     "name": "mindfreak",
     "role": "controller",
     "rating": 84,
+    "photo": "img/players/9800.webp",
     "stats": {
      "r": 0.97,
      "acs": 176,
@@ -3683,15 +4126,18 @@
   "year": 2022,
   "region": "EMEA",
   "color": "#1e4f8a",
+  "logo": "img/teams/640c381f0603f.webp",
   "events": [
    "Masters Reykjavík 2022",
    "Champions 2022"
   ],
   "players": [
    {
+    "id": "92",
     "name": "ScreaM",
     "role": "duelist",
     "rating": 87,
+    "photo": "img/players/92.webp",
     "stats": {
      "r": 1.15,
      "acs": 239,
@@ -3704,9 +4150,11 @@
     }
    },
    {
+    "id": "9780",
     "name": "Jamppi",
     "role": "flex",
     "rating": 87,
+    "photo": "img/players/9780.webp",
     "stats": {
      "r": 1.08,
      "acs": 228,
@@ -3719,9 +4167,11 @@
     }
    },
    {
+    "id": "14669",
     "name": "Nivera",
     "role": "flex",
     "rating": 83,
+    "photo": "img/players/14669.webp",
     "stats": {
      "r": 0.98,
      "acs": 188,
@@ -3734,9 +4184,11 @@
     }
    },
    {
+    "id": "101",
     "name": "soulcas",
     "role": "initiator",
     "rating": 81,
+    "photo": "img/players/101.webp",
     "stats": {
      "r": 0.89,
      "acs": 185,
@@ -3749,9 +4201,11 @@
     }
    },
    {
+    "id": "320",
     "name": "dimasick",
     "role": "controller",
     "rating": 82,
+    "photo": "img/players/320.webp",
     "stats": {
      "r": 0.9,
      "acs": 166,
@@ -3772,14 +4226,17 @@
   "year": 2022,
   "region": "Americas",
   "color": "hsl(358 55% 45%)",
+  "logo": "img/teams/649d272e6ef32.webp",
   "events": [
    "Masters Reykjavík 2022"
   ],
   "players": [
    {
+    "id": "4545",
     "name": "Sayaplayer",
     "role": "duelist",
     "rating": 85,
+    "photo": "img/players/4545.webp",
     "stats": {
      "r": 1.17,
      "acs": 251,
@@ -3791,9 +4248,11 @@
     }
    },
    {
+    "id": "3885",
     "name": "valyn",
     "role": "controller",
     "rating": 83,
+    "photo": "img/players/3885.webp",
     "igl": true,
     "stats": {
      "r": 0.95,
@@ -3807,9 +4266,11 @@
     }
    },
    {
+    "id": "4581",
     "name": "JonahP",
     "role": "flex",
     "rating": 82,
+    "photo": "img/players/4581.webp",
     "stats": {
      "r": 0.94,
      "acs": 200,
@@ -3822,9 +4283,11 @@
     }
    },
    {
+    "id": "6582",
     "name": "neT",
     "role": "sentinel",
     "rating": 81,
+    "photo": "img/players/6582.webp",
     "stats": {
      "r": 0.86,
      "acs": 179,
@@ -3837,9 +4300,11 @@
     }
    },
    {
+    "id": "15500",
     "name": "trent",
     "role": "initiator",
     "rating": 81,
+    "photo": "img/players/15500.webp",
     "stats": {
      "r": 0.84,
      "acs": 162,
@@ -3867,9 +4332,11 @@
   ],
   "players": [
    {
+    "id": "4382",
     "name": "sScary",
     "role": "controller",
     "rating": 87,
+    "photo": "img/players/4382.webp",
     "stats": {
      "r": 1.08,
      "acs": 205,
@@ -3882,9 +4349,11 @@
     }
    },
    {
+    "id": "3342",
     "name": "Sushiboys",
     "role": "sentinel",
     "rating": 80,
+    "photo": "img/players/3342.webp",
     "stats": {
      "r": 0.86,
      "acs": 182,
@@ -3897,6 +4366,7 @@
     }
    },
    {
+    "id": "23062",
     "name": "Surf",
     "role": "duelist",
     "rating": 80,
@@ -3911,9 +4381,11 @@
     }
    },
    {
+    "id": "6723",
     "name": "foxz",
     "role": "initiator",
     "rating": 81,
+    "photo": "img/players/6723.webp",
     "stats": {
      "r": 0.91,
      "acs": 193,
@@ -3926,9 +4398,11 @@
     }
    },
    {
+    "id": "3977",
     "name": "Crws",
     "role": "flex",
     "rating": 80,
+    "photo": "img/players/3977.webp",
     "stats": {
      "r": 0.89,
      "acs": 182,
@@ -3949,15 +4423,18 @@
   "year": 2022,
   "region": "Americas",
   "color": "#8a8f98",
+  "logo": "img/teams/62874ec8a2b0c.webp",
   "events": [
    "Masters Copenhagen 2022",
    "Champions 2022"
   ],
   "players": [
    {
+    "id": "4147",
     "name": "Cryocells",
     "role": "sentinel",
     "rating": 88,
+    "photo": "img/players/4147.webp",
     "stats": {
      "r": 1.19,
      "acs": 237,
@@ -3969,9 +4446,11 @@
     }
    },
    {
+    "id": "4004",
     "name": "zekken",
     "role": "duelist",
     "rating": 83,
+    "photo": "img/players/4004.webp",
     "stats": {
      "r": 1.03,
      "acs": 229,
@@ -3984,9 +4463,11 @@
     }
    },
    {
+    "id": "864",
     "name": "BcJ",
     "role": "flex",
     "rating": 83,
+    "photo": "img/players/864.webp",
     "stats": {
      "r": 0.98,
      "acs": 194,
@@ -3999,9 +4480,11 @@
     }
    },
    {
+    "id": "882",
     "name": "dephh",
     "role": "initiator",
     "rating": 80,
+    "photo": "img/players/882.webp",
     "igl": true,
     "stats": {
      "r": 0.86,
@@ -4015,9 +4498,11 @@
     }
    },
    {
+    "id": "824",
     "name": "AYRIN",
     "role": "controller",
     "rating": 81,
+    "photo": "img/players/824.webp",
     "stats": {
      "r": 0.87,
      "acs": 166,
@@ -4038,15 +4523,18 @@
   "year": 2022,
   "region": "Pacific",
   "color": "#8a8f98",
+  "logo": "img/teams/62a411783d94d.webp",
   "events": [
    "Masters Reykjavík 2022",
    "Champions 2022"
   ],
   "players": [
    {
+    "id": "6668",
     "name": "SugarZ3ro",
     "role": "controller",
     "rating": 88,
+    "photo": "img/players/6668.webp",
     "stats": {
      "r": 1.09,
      "acs": 215,
@@ -4059,9 +4547,11 @@
     }
    },
    {
+    "id": "999",
     "name": "Laz",
     "role": "sentinel",
     "rating": 86,
+    "photo": "img/players/999.webp",
     "stats": {
      "r": 1.08,
      "acs": 223,
@@ -4074,9 +4564,11 @@
     }
    },
    {
+    "id": "1395",
     "name": "TENNN",
     "role": "flex",
     "rating": 82,
+    "photo": "img/players/1395.webp",
     "stats": {
      "r": 0.94,
      "acs": 214,
@@ -4089,9 +4581,11 @@
     }
    },
    {
+    "id": "424",
     "name": "Dep",
     "role": "flex",
     "rating": 82,
+    "photo": "img/players/424.webp",
     "stats": {
      "r": 0.94,
      "acs": 203,
@@ -4104,9 +4598,11 @@
     }
    },
    {
+    "id": "1000",
     "name": "crow",
     "role": "initiator",
     "rating": 78,
+    "photo": "img/players/1000.webp",
     "stats": {
      "r": 0.82,
      "acs": 157,
@@ -4127,14 +4623,17 @@
   "year": 2023,
   "region": "Americas",
   "color": "#c8102e",
+  "logo": "img/teams/603c00d5c5a08.webp",
   "events": [
    "LOCK//IN São Paulo 2023"
   ],
   "players": [
    {
+    "id": "3880",
     "name": "bang",
     "role": "controller",
     "rating": 85,
+    "photo": "img/players/3880.webp",
     "stats": {
      "r": 1.04,
      "acs": 205,
@@ -4147,9 +4646,11 @@
     }
    },
    {
+    "id": "4147",
     "name": "Cryocells",
     "role": "duelist",
     "rating": 83,
+    "photo": "img/players/4147.webp",
     "stats": {
      "r": 1.03,
      "acs": 221,
@@ -4162,9 +4663,11 @@
     }
    },
    {
+    "id": "733",
     "name": "stellar",
     "role": "sentinel",
     "rating": 84,
+    "photo": "img/players/733.webp",
     "stats": {
      "r": 1.01,
      "acs": 196,
@@ -4176,9 +4679,11 @@
     }
    },
    {
+    "id": "601",
     "name": "Asuna",
     "role": "initiator",
     "rating": 83,
+    "photo": "img/players/601.webp",
     "stats": {
      "r": 1,
      "acs": 202,
@@ -4191,9 +4696,11 @@
     }
    },
    {
+    "id": "1533",
     "name": "Derrek",
     "role": "initiator",
     "rating": 82,
+    "photo": "img/players/1533.webp",
     "stats": {
      "r": 0.95,
      "acs": 188,
@@ -4219,9 +4726,11 @@
   ],
   "players": [
    {
+    "id": "10486",
     "name": "YHchen",
     "role": "initiator",
     "rating": 84,
+    "photo": "img/players/10486.webp",
     "stats": {
      "r": 1.08,
      "acs": 206,
@@ -4233,9 +4742,11 @@
     }
    },
    {
+    "id": "14431",
     "name": "monk",
     "role": "sentinel",
     "rating": 83,
+    "photo": "img/players/14431.webp",
     "stats": {
      "r": 1,
      "acs": 218,
@@ -4247,9 +4758,11 @@
     }
    },
    {
+    "id": "3028",
     "name": "Life",
     "role": "duelist",
     "rating": 82,
+    "photo": "img/players/3028.webp",
     "stats": {
      "r": 0.98,
      "acs": 222,
@@ -4260,9 +4773,11 @@
     }
    },
    {
+    "id": "25949",
     "name": "bunt",
     "role": "controller",
     "rating": 81,
+    "photo": "img/players/25949.webp",
     "stats": {
      "r": 0.83,
      "acs": 180,
@@ -4275,9 +4790,11 @@
     }
    },
    {
+    "id": "7135",
     "name": "zjc",
     "role": "initiator",
     "rating": 79,
+    "photo": "img/players/7135.webp",
     "stats": {
      "r": 0.73,
      "acs": 154,
@@ -4298,14 +4815,17 @@
   "year": 2023,
   "region": "China",
   "color": "#3fa9e0",
+  "logo": "img/teams/63f25d72216c1.webp",
   "events": [
    "Champions 2023"
   ],
   "players": [
    {
+    "id": "4885",
     "name": "whzy",
     "role": "duelist",
     "rating": 86,
+    "photo": "img/players/4885.webp",
     "stats": {
      "r": 1.13,
      "acs": 256,
@@ -4317,9 +4837,11 @@
     }
    },
    {
+    "id": "6022",
     "name": "yosemite",
     "role": "controller",
     "rating": 85,
+    "photo": "img/players/6022.webp",
     "stats": {
      "r": 1.05,
      "acs": 209,
@@ -4331,9 +4853,11 @@
     }
    },
    {
+    "id": "3021",
     "name": "Biank",
     "role": "initiator",
     "rating": 82,
+    "photo": "img/players/3021.webp",
     "stats": {
      "r": 0.95,
      "acs": 195,
@@ -4346,9 +4870,11 @@
     }
    },
    {
+    "id": "4774",
     "name": "Knight",
     "role": "flex",
     "rating": 81,
+    "photo": "img/players/4774.webp",
     "stats": {
      "r": 0.9,
      "acs": 188,
@@ -4361,9 +4887,11 @@
     }
    },
    {
+    "id": "3024",
     "name": "DK",
     "role": "controller",
     "rating": 80,
+    "photo": "img/players/3024.webp",
     "stats": {
      "r": 0.79,
      "acs": 147,
@@ -4384,14 +4912,17 @@
   "year": 2023,
   "region": "Americas",
   "color": "#1aa3e1",
+  "logo": "img/teams/628addcbd509e.webp",
   "events": [
    "LOCK//IN São Paulo 2023"
   ],
   "players": [
    {
+    "id": "7873",
     "name": "leaf",
     "role": "sentinel",
     "rating": 85,
+    "photo": "img/players/7873.webp",
     "stats": {
      "r": 1.19,
      "acs": 232,
@@ -4404,9 +4935,11 @@
     }
    },
    {
+    "id": "7871",
     "name": "Xeppaa",
     "role": "initiator",
     "rating": 85,
+    "photo": "img/players/7871.webp",
     "stats": {
      "r": 1.15,
      "acs": 228,
@@ -4418,9 +4951,11 @@
     }
    },
    {
+    "id": "881",
     "name": "yay",
     "role": "sentinel",
     "rating": 85,
+    "photo": "img/players/881.webp",
     "stats": {
      "r": 1.12,
      "acs": 205,
@@ -4433,9 +4968,11 @@
     }
    },
    {
+    "id": "729",
     "name": "Zellsis",
     "role": "duelist",
     "rating": 82,
+    "photo": "img/players/729.webp",
     "stats": {
      "r": 0.98,
      "acs": 200,
@@ -4448,9 +4985,11 @@
     }
    },
    {
+    "id": "7870",
     "name": "vanity",
     "role": "controller",
     "rating": 83,
+    "photo": "img/players/7870.webp",
     "stats": {
      "r": 0.96,
      "acs": 168,
@@ -4471,6 +5010,7 @@
   "year": 2023,
   "region": "Pacific",
   "color": "#2c6fd1",
+  "logo": "img/teams/6a353ee73ab25.webp",
   "events": [
    "LOCK//IN São Paulo 2023",
    "Masters Tokyo 2023",
@@ -4478,9 +5018,11 @@
   ],
   "players": [
    {
+    "id": "4462",
     "name": "MaKo",
     "role": "controller",
     "rating": 90,
+    "photo": "img/players/4462.webp",
     "stats": {
      "r": 1.15,
      "acs": 208,
@@ -4493,9 +5035,11 @@
     }
    },
    {
+    "id": "804",
     "name": "BuZz",
     "role": "duelist",
     "rating": 83,
+    "photo": "img/players/804.webp",
     "stats": {
      "r": 1.01,
      "acs": 229,
@@ -4508,9 +5052,11 @@
     }
    },
    {
+    "id": "488",
     "name": "Rb",
     "role": "sentinel",
     "rating": 84,
+    "photo": "img/players/488.webp",
     "stats": {
      "r": 1.01,
      "acs": 195,
@@ -4523,9 +5069,11 @@
     }
    },
    {
+    "id": "485",
     "name": "stax",
     "role": "initiator",
     "rating": 82,
+    "photo": "img/players/485.webp",
     "igl": true,
     "stats": {
      "r": 0.93,
@@ -4539,9 +5087,11 @@
     }
    },
    {
+    "id": "772",
     "name": "Zest",
     "role": "flex",
     "rating": 82,
+    "photo": "img/players/772.webp",
     "stats": {
      "r": 0.95,
      "acs": 181,
@@ -4562,6 +5112,7 @@
   "year": 2023,
   "region": "China",
   "color": "#6b6f75",
+  "logo": "img/teams/62c82049253b2.webp",
   "events": [
    "LOCK//IN São Paulo 2023",
    "Masters Tokyo 2023",
@@ -4569,9 +5120,11 @@
   ],
   "players": [
    {
+    "id": "15559",
     "name": "CHICHOO",
     "role": "flex",
     "rating": 87,
+    "photo": "img/players/15559.webp",
     "stats": {
      "r": 1.07,
      "acs": 198,
@@ -4584,9 +5137,11 @@
     }
    },
    {
+    "id": "3520",
     "name": "ZmjjKK",
     "role": "duelist",
     "rating": 85,
+    "photo": "img/players/3520.webp",
     "stats": {
      "r": 1.08,
      "acs": 248,
@@ -4599,9 +5154,11 @@
     }
    },
    {
+    "id": "4742",
     "name": "Smoggy",
     "role": "flex",
     "rating": 85,
+    "photo": "img/players/4742.webp",
     "stats": {
      "r": 1.02,
      "acs": 200,
@@ -4614,9 +5171,11 @@
     }
    },
    {
+    "id": "4720",
     "name": "Haodong",
     "role": "controller",
     "rating": 83,
+    "photo": "img/players/4720.webp",
     "stats": {
      "r": 0.93,
      "acs": 178,
@@ -4629,9 +5188,11 @@
     }
    },
    {
+    "id": "3017",
     "name": "nobody",
     "role": "initiator",
     "rating": 83,
+    "photo": "img/players/3017.webp",
     "stats": {
      "r": 0.97,
      "acs": 195,
@@ -4652,6 +5213,7 @@
   "year": 2023,
   "region": "Americas",
   "color": "#1a73c9",
+  "logo": "img/teams/667462f046618.webp",
   "events": [
    "LOCK//IN São Paulo 2023",
    "Masters Tokyo 2023",
@@ -4662,9 +5224,11 @@
   ],
   "players": [
    {
+    "id": "11225",
     "name": "Ethan",
     "role": "initiator",
     "rating": 87,
+    "photo": "img/players/11225.webp",
     "stats": {
      "r": 1.09,
      "acs": 196,
@@ -4677,9 +5241,11 @@
     }
    },
    {
+    "id": "3993",
     "name": "jawgemo",
     "role": "flex",
     "rating": 86,
+    "photo": "img/players/3993.webp",
     "stats": {
      "r": 1.05,
      "acs": 218,
@@ -4692,9 +5258,11 @@
     }
    },
    {
+    "id": "604",
     "name": "Boostio",
     "role": "sentinel",
     "rating": 82,
+    "photo": "img/players/604.webp",
     "igl": true,
     "stats": {
      "r": 0.95,
@@ -4708,6 +5276,7 @@
     }
    },
    {
+    "id": "26171",
     "name": "Demon1",
     "role": "duelist",
     "rating": 89,
@@ -4723,9 +5292,11 @@
     }
    },
    {
+    "id": "619",
     "name": "C0M",
     "role": "flex",
     "rating": 86,
+    "photo": "img/players/619.webp",
     "stats": {
      "r": 1.04,
      "acs": 189,
@@ -4746,6 +5317,7 @@
   "year": 2023,
   "region": "EMEA",
   "color": "#ff5900",
+  "logo": "img/teams/62a40cc2b5e29.webp",
   "events": [
    "LOCK//IN São Paulo 2023",
    "Masters Tokyo 2023",
@@ -4757,9 +5329,11 @@
   ],
   "players": [
    {
+    "id": "1380",
     "name": "Leo",
     "role": "initiator",
     "rating": 93,
+    "photo": "img/players/1380.webp",
     "stats": {
      "r": 1.28,
      "acs": 213,
@@ -4772,9 +5346,11 @@
     }
    },
    {
+    "id": "5022",
     "name": "Derke",
     "role": "duelist",
     "rating": 85,
+    "photo": "img/players/5022.webp",
     "stats": {
      "r": 1.09,
      "acs": 239,
@@ -4786,9 +5362,11 @@
     }
    },
    {
+    "id": "458",
     "name": "Chronicle",
     "role": "initiator",
     "rating": 86,
+    "photo": "img/players/458.webp",
     "stats": {
      "r": 1.07,
      "acs": 199,
@@ -4801,9 +5379,11 @@
     }
    },
    {
+    "id": "9810",
     "name": "Alfajer",
     "role": "sentinel",
     "rating": 90,
+    "photo": "img/players/9810.webp",
     "stats": {
      "r": 1.2,
      "acs": 219,
@@ -4816,9 +5396,11 @@
     }
    },
    {
+    "id": "438",
     "name": "Boaster",
     "role": "controller",
     "rating": 84,
+    "photo": "img/players/438.webp",
     "igl": true,
     "stats": {
      "r": 0.98,
@@ -4840,15 +5422,18 @@
   "year": 2023,
   "region": "China",
   "color": "#e8382f",
+  "logo": "img/teams/5feab33100c1d.webp",
   "events": [
    "LOCK//IN São Paulo 2023",
    "Champions 2023"
   ],
   "players": [
    {
+    "id": "11218",
     "name": "Yuicaw",
     "role": "duelist",
     "rating": 82,
+    "photo": "img/players/11218.webp",
     "stats": {
      "r": 0.96,
      "acs": 200,
@@ -4861,9 +5446,11 @@
     }
    },
    {
+    "id": "19530",
     "name": "AAAAY",
     "role": "initiator",
     "rating": 86,
+    "photo": "img/players/19530.webp",
     "stats": {
      "r": 1.22,
      "acs": 230,
@@ -4875,9 +5462,11 @@
     }
    },
    {
+    "id": "37489",
     "name": "Lysoar",
     "role": "sentinel",
     "rating": 82,
+    "photo": "img/players/37489.webp",
     "stats": {
      "r": 0.94,
      "acs": 208,
@@ -4889,9 +5478,11 @@
     }
    },
    {
+    "id": "4880",
     "name": "nizhaoTZH",
     "role": "controller",
     "rating": 80,
+    "photo": "img/players/4880.webp",
     "stats": {
      "r": 0.75,
      "acs": 138,
@@ -4904,9 +5495,11 @@
     }
    },
    {
+    "id": "7857",
     "name": "BerLIN",
     "role": "controller",
     "rating": 79,
+    "photo": "img/players/7857.webp",
     "stats": {
      "r": 0.68,
      "acs": 155,
@@ -4927,6 +5520,7 @@
   "year": 2023,
   "region": "EMEA",
   "color": "#c62f3a",
+  "logo": "img/teams/632be9976b8fe.webp",
   "events": [
    "LOCK//IN São Paulo 2023",
    "Masters Tokyo 2023",
@@ -4934,9 +5528,11 @@
   ],
   "players": [
    {
+    "id": "1139",
     "name": "qRaxs",
     "role": "initiator",
     "rating": 84,
+    "photo": "img/players/1139.webp",
     "stats": {
      "r": 1.01,
      "acs": 204,
@@ -4949,9 +5545,11 @@
     }
    },
    {
+    "id": "10125",
     "name": "qw1",
     "role": "duelist",
     "rating": 82,
+    "photo": "img/players/10125.webp",
     "stats": {
      "r": 0.98,
      "acs": 218,
@@ -4964,9 +5562,11 @@
     }
    },
    {
+    "id": "3604",
     "name": "MOJJ",
     "role": "flex",
     "rating": 83,
+    "photo": "img/players/3604.webp",
     "stats": {
      "r": 0.97,
      "acs": 192,
@@ -4979,9 +5579,11 @@
     }
    },
    {
+    "id": "6510",
     "name": "AtaKaptan",
     "role": "controller",
     "rating": 85,
+    "photo": "img/players/6510.webp",
     "stats": {
      "r": 1,
      "acs": 191,
@@ -4994,9 +5596,11 @@
     }
    },
    {
+    "id": "8044",
     "name": "MrFaliN",
     "role": "flex",
     "rating": 86,
+    "photo": "img/players/8044.webp",
     "stats": {
      "r": 1.07,
      "acs": 196,
@@ -5023,9 +5627,11 @@
   ],
   "players": [
    {
+    "id": "4181",
     "name": "Cloud",
     "role": "initiator",
     "rating": 88,
+    "photo": "img/players/4181.webp",
     "stats": {
      "r": 1.17,
      "acs": 215,
@@ -5037,9 +5643,11 @@
     }
    },
    {
+    "id": "3070",
     "name": "nukkye",
     "role": "sentinel",
     "rating": 84,
+    "photo": "img/players/3070.webp",
     "stats": {
      "r": 1.01,
      "acs": 193,
@@ -5052,9 +5660,11 @@
     }
    },
    {
+    "id": "292",
     "name": "Fit1nho",
     "role": "duelist",
     "rating": 84,
+    "photo": "img/players/292.webp",
     "stats": {
      "r": 1.04,
      "acs": 227,
@@ -5066,9 +5676,11 @@
     }
    },
    {
+    "id": "2690",
     "name": "hoody",
     "role": "flex",
     "rating": 84,
+    "photo": "img/players/2690.webp",
     "stats": {
      "r": 1.03,
      "acs": 200,
@@ -5081,9 +5693,11 @@
     }
    },
    {
+    "id": "10",
     "name": "rhyme",
     "role": "flex",
     "rating": 82,
+    "photo": "img/players/10.webp",
     "stats": {
      "r": 0.94,
      "acs": 174,
@@ -5104,14 +5718,17 @@
   "year": 2023,
   "region": "Americas",
   "color": "#e6007e",
+  "logo": "img/teams/63976677069e1.webp",
   "events": [
    "Champions 2023"
   ],
   "players": [
    {
+    "id": "2462",
     "name": "keznit",
     "role": "duelist",
     "rating": 86,
+    "photo": "img/players/2462.webp",
     "stats": {
      "r": 1.21,
      "acs": 268,
@@ -5123,9 +5740,11 @@
     }
    },
    {
+    "id": "2764",
     "name": "DaveeyS",
     "role": "sentinel",
     "rating": 84,
+    "photo": "img/players/2764.webp",
     "stats": {
      "r": 1.06,
      "acs": 184,
@@ -5137,9 +5756,11 @@
     }
    },
    {
+    "id": "1294",
     "name": "NagZ",
     "role": "controller",
     "rating": 81,
+    "photo": "img/players/1294.webp",
     "stats": {
      "r": 0.79,
      "acs": 150,
@@ -5150,9 +5771,11 @@
     }
    },
    {
+    "id": "2610",
     "name": "Klaus",
     "role": "initiator",
     "rating": 79,
+    "photo": "img/players/2610.webp",
     "stats": {
      "r": 0.74,
      "acs": 156,
@@ -5163,9 +5786,11 @@
     }
    },
    {
+    "id": "1311",
     "name": "Melser",
     "role": "controller",
     "rating": 79,
+    "photo": "img/players/1311.webp",
     "stats": {
      "r": 0.69,
      "acs": 143,
@@ -5186,6 +5811,7 @@
   "year": 2023,
   "region": "Americas",
   "color": "#13d34e",
+  "logo": "img/teams/62bbec8dc1b9f.webp",
   "events": [
    "LOCK//IN São Paulo 2023",
    "Masters Tokyo 2023",
@@ -5193,9 +5819,11 @@
   ],
   "players": [
    {
+    "id": "8447",
     "name": "Less",
     "role": "sentinel",
     "rating": 88,
+    "photo": "img/players/8447.webp",
     "stats": {
      "r": 1.15,
      "acs": 224,
@@ -5207,9 +5835,11 @@
     }
    },
    {
+    "id": "8480",
     "name": "aspas",
     "role": "duelist",
     "rating": 87,
+    "photo": "img/players/8480.webp",
     "stats": {
      "r": 1.13,
      "acs": 233,
@@ -5222,9 +5852,11 @@
     }
    },
    {
+    "id": "6193",
     "name": "cauanzin",
     "role": "initiator",
     "rating": 86,
+    "photo": "img/players/6193.webp",
     "stats": {
      "r": 1.06,
      "acs": 209,
@@ -5237,9 +5869,11 @@
     }
    },
    {
+    "id": "2408",
     "name": "tuyz",
     "role": "controller",
     "rating": 84,
+    "photo": "img/players/2408.webp",
     "stats": {
      "r": 0.97,
      "acs": 166,
@@ -5252,9 +5886,11 @@
     }
    },
    {
+    "id": "727",
     "name": "saadhak",
     "role": "initiator",
     "rating": 81,
+    "photo": "img/players/727.webp",
     "igl": true,
     "stats": {
      "r": 0.9,
@@ -5276,6 +5912,7 @@
   "year": 2023,
   "region": "EMEA",
   "color": "#d7b52b",
+  "logo": "img/teams/62a4109ddbd7f.webp",
   "events": [
    "LOCK//IN São Paulo 2023",
    "Masters Tokyo 2023",
@@ -5283,9 +5920,11 @@
   ],
   "players": [
    {
+    "id": "573",
     "name": "cNed",
     "role": "duelist",
     "rating": 85,
+    "photo": "img/players/573.webp",
     "stats": {
      "r": 1.08,
      "acs": 232,
@@ -5298,9 +5937,11 @@
     }
    },
    {
+    "id": "2858",
     "name": "SUYGETSU",
     "role": "flex",
     "rating": 87,
+    "photo": "img/players/2858.webp",
     "stats": {
      "r": 1.08,
      "acs": 198,
@@ -5313,9 +5954,11 @@
     }
    },
    {
+    "id": "384",
     "name": "Shao",
     "role": "initiator",
     "rating": 88,
+    "photo": "img/players/384.webp",
     "stats": {
      "r": 1.15,
      "acs": 189,
@@ -5328,9 +5971,11 @@
     }
    },
    {
+    "id": "11",
     "name": "Zyppan",
     "role": "initiator",
     "rating": 83,
+    "photo": "img/players/11.webp",
     "stats": {
      "r": 0.98,
      "acs": 191,
@@ -5343,9 +5988,11 @@
     }
    },
    {
+    "id": "109",
     "name": "ANGE1",
     "role": "controller",
     "rating": 81,
+    "photo": "img/players/109.webp",
     "igl": true,
     "stats": {
      "r": 0.86,
@@ -5367,6 +6014,7 @@
   "year": 2023,
   "region": "Americas",
   "color": "#ff6a13",
+  "logo": "img/teams/6610f026c1a9e.webp",
   "events": [
    "LOCK//IN São Paulo 2023",
    "Masters Tokyo 2023",
@@ -5374,9 +6022,11 @@
   ],
   "players": [
    {
+    "id": "4",
     "name": "crashies",
     "role": "initiator",
     "rating": 85,
+    "photo": "img/players/4.webp",
     "stats": {
      "r": 1.03,
      "acs": 189,
@@ -5389,9 +6039,11 @@
     }
    },
    {
+    "id": "4164",
     "name": "s0m",
     "role": "controller",
     "rating": 88,
+    "photo": "img/players/4164.webp",
     "stats": {
      "r": 1.11,
      "acs": 205,
@@ -5404,9 +6056,11 @@
     }
    },
    {
+    "id": "98",
     "name": "ardiis",
     "role": "flex",
     "rating": 86,
+    "photo": "img/players/98.webp",
     "stats": {
      "r": 1.04,
      "acs": 218,
@@ -5419,9 +6073,11 @@
     }
    },
    {
+    "id": "261",
     "name": "Victor",
     "role": "flex",
     "rating": 86,
+    "photo": "img/players/261.webp",
     "stats": {
      "r": 1.07,
      "acs": 219,
@@ -5434,9 +6090,11 @@
     }
    },
    {
+    "id": "817",
     "name": "FiNESSE",
     "role": "controller",
     "rating": 82,
+    "photo": "img/players/817.webp",
     "igl": true,
     "stats": {
      "r": 0.9,
@@ -5458,6 +6116,7 @@
   "year": 2023,
   "region": "Pacific",
   "color": "#a24bd6",
+  "logo": "img/teams/62bbeba74d5cb.webp",
   "events": [
    "LOCK//IN São Paulo 2023",
    "Masters Tokyo 2023",
@@ -5465,9 +6124,11 @@
   ],
   "players": [
    {
+    "id": "7378",
     "name": "Jinggg",
     "role": "duelist",
     "rating": 84,
+    "photo": "img/players/7378.webp",
     "stats": {
      "r": 1.04,
      "acs": 244,
@@ -5480,9 +6141,11 @@
     }
    },
    {
+    "id": "9803",
     "name": "d4v41",
     "role": "initiator",
     "rating": 86,
+    "photo": "img/players/9803.webp",
     "igl": true,
     "stats": {
      "r": 1.08,
@@ -5496,9 +6159,11 @@
     }
    },
    {
+    "id": "9800",
     "name": "mindfreak",
     "role": "controller",
     "rating": 85,
+    "photo": "img/players/9800.webp",
     "stats": {
      "r": 0.99,
      "acs": 171,
@@ -5511,9 +6176,11 @@
     }
    },
    {
+    "id": "9801",
     "name": "f0rsakeN",
     "role": "flex",
     "rating": 84,
+    "photo": "img/players/9801.webp",
     "stats": {
      "r": 0.99,
      "acs": 213,
@@ -5526,9 +6193,11 @@
     }
    },
    {
+    "id": "17086",
     "name": "something",
     "role": "duelist",
     "rating": 85,
+    "photo": "img/players/17086.webp",
     "stats": {
      "r": 1.07,
      "acs": 212,
@@ -5549,15 +6218,18 @@
   "year": 2023,
   "region": "Pacific",
   "color": "#e2012d",
+  "logo": "img/teams/62fe0b8f6b084.webp",
   "events": [
    "Masters Tokyo 2023",
    "Champions 2023"
   ],
   "players": [
    {
+    "id": "2489",
     "name": "Munchkin",
     "role": "sentinel",
     "rating": 84,
+    "photo": "img/players/2489.webp",
     "stats": {
      "r": 1.01,
      "acs": 210,
@@ -5570,9 +6242,11 @@
     }
    },
    {
+    "id": "4545",
     "name": "Sayaplayer",
     "role": "duelist",
     "rating": 83,
+    "photo": "img/players/4545.webp",
     "stats": {
      "r": 1.01,
      "acs": 223,
@@ -5584,9 +6258,11 @@
     }
    },
    {
+    "id": "31207",
     "name": "carpe",
     "role": "initiator",
     "rating": 79,
+    "photo": "img/players/31207.webp",
     "stats": {
      "r": 0.82,
      "acs": 166,
@@ -5599,9 +6275,11 @@
     }
    },
    {
+    "id": "5129",
     "name": "ban",
     "role": "controller",
     "rating": 81,
+    "photo": "img/players/5129.webp",
     "stats": {
      "r": 0.85,
      "acs": 183,
@@ -5614,9 +6292,11 @@
     }
    },
    {
+    "id": "474",
     "name": "xeta",
     "role": "controller",
     "rating": 82,
+    "photo": "img/players/474.webp",
     "stats": {
      "r": 0.9,
      "acs": 170,
@@ -5637,6 +6317,7 @@
   "year": 2023,
   "region": "EMEA",
   "color": "#1e4f8a",
+  "logo": "img/teams/640c381f0603f.webp",
   "events": [
    "LOCK//IN São Paulo 2023",
    "Masters Tokyo 2023",
@@ -5644,9 +6325,11 @@
   ],
   "players": [
    {
+    "id": "457",
     "name": "nAts",
     "role": "sentinel",
     "rating": 85,
+    "photo": "img/players/457.webp",
     "stats": {
      "r": 1.07,
      "acs": 223,
@@ -5659,9 +6342,11 @@
     }
    },
    {
+    "id": "9780",
     "name": "Jamppi",
     "role": "flex",
     "rating": 80,
+    "photo": "img/players/9780.webp",
     "stats": {
      "r": 0.87,
      "acs": 185,
@@ -5674,9 +6359,11 @@
     }
    },
    {
+    "id": "312",
     "name": "Sayf",
     "role": "duelist",
     "rating": 85,
+    "photo": "img/players/312.webp",
     "stats": {
      "r": 1.1,
      "acs": 239,
@@ -5689,9 +6376,11 @@
     }
    },
    {
+    "id": "101",
     "name": "soulcas",
     "role": "initiator",
     "rating": 81,
+    "photo": "img/players/101.webp",
     "stats": {
      "r": 0.91,
      "acs": 162,
@@ -5704,9 +6393,11 @@
     }
    },
    {
+    "id": "1427",
     "name": "Redgar",
     "role": "controller",
     "rating": 79,
+    "photo": "img/players/1427.webp",
     "stats": {
      "r": 0.75,
      "acs": 149,
@@ -5727,15 +6418,18 @@
   "year": 2023,
   "region": "Pacific",
   "color": "#8a8f98",
+  "logo": "img/teams/62a411783d94d.webp",
   "events": [
    "LOCK//IN São Paulo 2023",
    "Champions 2023"
   ],
   "players": [
    {
+    "id": "6668",
     "name": "SugarZ3ro",
     "role": "controller",
     "rating": 80,
+    "photo": "img/players/6668.webp",
     "stats": {
      "r": 0.74,
      "acs": 145,
@@ -5748,9 +6442,11 @@
     }
    },
    {
+    "id": "424",
     "name": "Dep",
     "role": "flex",
     "rating": 83,
+    "photo": "img/players/424.webp",
     "stats": {
      "r": 0.96,
      "acs": 248,
@@ -5762,9 +6458,11 @@
     }
    },
    {
+    "id": "999",
     "name": "Laz",
     "role": "sentinel",
     "rating": 79,
+    "photo": "img/players/999.webp",
     "stats": {
      "r": 0.66,
      "acs": 147,
@@ -5776,9 +6474,11 @@
     }
    },
    {
+    "id": "1395",
     "name": "TENNN",
     "role": "duelist",
     "rating": 78,
+    "photo": "img/players/1395.webp",
     "stats": {
      "r": 0.66,
      "acs": 165,
@@ -5789,9 +6489,11 @@
     }
    },
    {
+    "id": "1000",
     "name": "crow",
     "role": "initiator",
     "rating": 76,
+    "photo": "img/players/1000.webp",
     "stats": {
      "r": 0.47,
      "acs": 107,
@@ -5811,14 +6513,17 @@
   "year": 2024,
   "region": "Americas",
   "color": "#c8102e",
+  "logo": "img/teams/603c00d5c5a08.webp",
   "events": [
    "Masters Shanghai 2024"
   ],
   "players": [
    {
+    "id": "601",
     "name": "Asuna",
     "role": "flex",
     "rating": 68,
+    "photo": "img/players/601.webp",
     "stats": {
      "r": 0,
      "acs": 206,
@@ -5831,9 +6536,11 @@
     }
    },
    {
+    "id": "604",
     "name": "Boostio",
     "role": "sentinel",
     "rating": 68,
+    "photo": "img/players/604.webp",
     "igl": true,
     "stats": {
      "r": 0,
@@ -5847,9 +6554,11 @@
     }
    },
    {
+    "id": "796",
     "name": "eeiu",
     "role": "initiator",
     "rating": 68,
+    "photo": "img/players/796.webp",
     "stats": {
      "r": 0,
      "acs": 184,
@@ -5861,9 +6570,11 @@
     }
    },
    {
+    "id": "3880",
     "name": "bang",
     "role": "controller",
     "rating": 68,
+    "photo": "img/players/3880.webp",
     "stats": {
      "r": 0,
      "acs": 202,
@@ -5875,9 +6586,11 @@
     }
    },
    {
+    "id": "4147",
     "name": "Cryocells",
     "role": "flex",
     "rating": 68,
+    "photo": "img/players/4147.webp",
     "stats": {
      "r": 0,
      "acs": 218,
@@ -5898,14 +6611,17 @@
   "year": 2024,
   "region": "China",
   "color": "#3fa9e0",
+  "logo": "img/teams/63f25d72216c1.webp",
   "events": [
    "Champions 2024"
   ],
   "players": [
    {
+    "id": "4705",
     "name": "Flex1n",
     "role": "controller",
     "rating": 83,
+    "photo": "img/players/4705.webp",
     "stats": {
      "r": 0.93,
      "acs": 184,
@@ -5918,9 +6634,11 @@
     }
    },
    {
+    "id": "4885",
     "name": "whzy",
     "role": "duelist",
     "rating": 81,
+    "photo": "img/players/4885.webp",
     "stats": {
      "r": 0.92,
      "acs": 249,
@@ -5933,9 +6651,11 @@
     }
    },
    {
+    "id": "4774",
     "name": "Knight",
     "role": "flex",
     "rating": 80,
+    "photo": "img/players/4774.webp",
     "stats": {
      "r": 0.8,
      "acs": 150,
@@ -5948,9 +6668,11 @@
     }
    },
    {
+    "id": "10698",
     "name": "nephh",
     "role": "initiator",
     "rating": 80,
+    "photo": "img/players/10698.webp",
     "stats": {
      "r": 0.77,
      "acs": 168,
@@ -5963,9 +6685,11 @@
     }
    },
    {
+    "id": "6022",
     "name": "yosemite",
     "role": "flex",
     "rating": 77,
+    "photo": "img/players/6022.webp",
     "stats": {
      "r": 0.61,
      "acs": 123,
@@ -5991,9 +6715,11 @@
   ],
   "players": [
    {
+    "id": "3741",
     "name": "vo0kashu",
     "role": "sentinel",
     "rating": 71,
+    "photo": "img/players/3741.webp",
     "stats": {
      "r": 0,
      "acs": 225,
@@ -6005,9 +6731,11 @@
     }
    },
    {
+    "id": "4880",
     "name": "nizhaoTZH",
     "role": "controller",
     "rating": 70,
+    "photo": "img/players/4880.webp",
     "stats": {
      "r": 0,
      "acs": 218,
@@ -6020,9 +6748,11 @@
     }
    },
    {
+    "id": "7841",
     "name": "TvirusLuke",
     "role": "duelist",
     "rating": 68,
+    "photo": "img/players/7841.webp",
     "stats": {
      "r": 0,
      "acs": 211,
@@ -6034,9 +6764,11 @@
     }
    },
    {
+    "id": "11524",
     "name": "Nicc",
     "role": "initiator",
     "rating": 69,
+    "photo": "img/players/11524.webp",
     "stats": {
      "r": 0,
      "acs": 176,
@@ -6049,9 +6781,11 @@
     }
    },
    {
+    "id": "41774",
     "name": "Shion7",
     "role": "flex",
     "rating": 68,
+    "photo": "img/players/41774.webp",
     "stats": {
      "r": 0,
      "acs": 126,
@@ -6072,14 +6806,17 @@
   "year": 2024,
   "region": "Pacific",
   "color": "#2c6fd1",
+  "logo": "img/teams/6a353ee73ab25.webp",
   "events": [
    "Champions 2024"
   ],
   "players": [
    {
+    "id": "35013",
     "name": "Flashback",
     "role": "sentinel",
     "rating": 84,
+    "photo": "img/players/35013.webp",
     "stats": {
      "r": 1.04,
      "acs": 202,
@@ -6092,9 +6829,11 @@
     }
    },
    {
+    "id": "4462",
     "name": "MaKo",
     "role": "controller",
     "rating": 85,
+    "photo": "img/players/4462.webp",
     "stats": {
      "r": 1.02,
      "acs": 194,
@@ -6107,9 +6846,11 @@
     }
    },
    {
+    "id": "804",
     "name": "BuZz",
     "role": "duelist",
     "rating": 83,
+    "photo": "img/players/804.webp",
     "stats": {
      "r": 1.01,
      "acs": 240,
@@ -6122,9 +6863,11 @@
     }
    },
    {
+    "id": "4678",
     "name": "BeYN",
     "role": "initiator",
     "rating": 82,
+    "photo": "img/players/4678.webp",
     "stats": {
      "r": 0.95,
      "acs": 175,
@@ -6136,9 +6879,11 @@
     }
    },
    {
+    "id": "11600",
     "name": "Foxy9",
     "role": "initiator",
     "rating": 82,
+    "photo": "img/players/11600.webp",
     "stats": {
      "r": 0.93,
      "acs": 181,
@@ -6159,6 +6904,7 @@
   "year": 2024,
   "region": "China",
   "color": "#6b6f75",
+  "logo": "img/teams/62c82049253b2.webp",
   "events": [
    "Masters Madrid 2024",
    "Masters Shanghai 2024",
@@ -6169,9 +6915,11 @@
   ],
   "players": [
    {
+    "id": "3520",
     "name": "ZmjjKK",
     "role": "duelist",
     "rating": 81,
+    "photo": "img/players/3520.webp",
     "stats": {
      "r": 0.97,
      "acs": 252,
@@ -6184,9 +6932,11 @@
     }
    },
    {
+    "id": "4742",
     "name": "Smoggy",
     "role": "controller",
     "rating": 85,
+    "photo": "img/players/4742.webp",
     "stats": {
      "r": 0.98,
      "acs": 210,
@@ -6199,9 +6949,11 @@
     }
    },
    {
+    "id": "15559",
     "name": "CHICHOO",
     "role": "flex",
     "rating": 83,
+    "photo": "img/players/15559.webp",
     "stats": {
      "r": 0.98,
      "acs": 206,
@@ -6214,9 +6966,11 @@
     }
    },
    {
+    "id": "3017",
     "name": "nobody",
     "role": "initiator",
     "rating": 78,
+    "photo": "img/players/3017.webp",
     "igl": true,
     "stats": {
      "r": 0.81,
@@ -6230,9 +6984,11 @@
     }
    },
    {
+    "id": "13768",
     "name": "S1Mon",
     "role": "initiator",
     "rating": 83,
+    "photo": "img/players/13768.webp",
     "stats": {
      "r": 0.99,
      "acs": 164,
@@ -6253,15 +7009,18 @@
   "year": 2024,
   "region": "EMEA",
   "color": "#ff5900",
+  "logo": "img/teams/62a40cc2b5e29.webp",
   "events": [
    "Masters Shanghai 2024",
    "Champions 2024"
   ],
   "players": [
    {
+    "id": "438",
     "name": "Boaster",
     "role": "controller",
     "rating": 71,
+    "photo": "img/players/438.webp",
     "igl": true,
     "stats": {
      "r": 0.5,
@@ -6275,9 +7034,11 @@
     }
    },
    {
+    "id": "458",
     "name": "Chronicle",
     "role": "flex",
     "rating": 79,
+    "photo": "img/players/458.webp",
     "stats": {
      "r": 0.85,
      "acs": 212,
@@ -6290,9 +7051,11 @@
     }
    },
    {
+    "id": "5022",
     "name": "Derke",
     "role": "duelist",
     "rating": 78,
+    "photo": "img/players/5022.webp",
     "stats": {
      "r": 0.86,
      "acs": 254,
@@ -6305,9 +7068,11 @@
     }
    },
    {
+    "id": "9810",
     "name": "Alfajer",
     "role": "sentinel",
     "rating": 78,
+    "photo": "img/players/9810.webp",
     "stats": {
      "r": 0.76,
      "acs": 214,
@@ -6320,9 +7085,11 @@
     }
    },
    {
+    "id": "29867",
     "name": "hiro",
     "role": "flex",
     "rating": 83,
+    "photo": "img/players/29867.webp",
     "stats": {
      "r": 0.98,
      "acs": 183,
@@ -6343,6 +7110,7 @@
   "year": 2024,
   "region": "China",
   "color": "#e8382f",
+  "logo": "img/teams/5feab33100c1d.webp",
   "events": [
    "Masters Madrid 2024",
    "Masters Shanghai 2024",
@@ -6350,9 +7118,11 @@
   ],
   "players": [
    {
+    "id": "872",
     "name": "Autumn",
     "role": "flex",
     "rating": 69,
+    "photo": "img/players/872.webp",
     "stats": {
      "r": 0.52,
      "acs": 207,
@@ -6365,9 +7135,11 @@
     }
    },
    {
+    "id": "3028",
     "name": "Life",
     "role": "duelist",
     "rating": 68,
+    "photo": "img/players/3028.webp",
     "stats": {
      "r": 0.41,
      "acs": 219,
@@ -6380,9 +7152,11 @@
     }
    },
    {
+    "id": "37489",
     "name": "Lysoar",
     "role": "controller",
     "rating": 69,
+    "photo": "img/players/37489.webp",
     "stats": {
      "r": 0.4,
      "acs": 157,
@@ -6395,9 +7169,11 @@
     }
    },
    {
+    "id": "7857",
     "name": "BerLIN",
     "role": "controller",
     "rating": 69,
+    "photo": "img/players/7857.webp",
     "stats": {
      "r": 0.42,
      "acs": 191,
@@ -6410,9 +7186,11 @@
     }
    },
    {
+    "id": "19530",
     "name": "AAAAY",
     "role": "initiator",
     "rating": 68,
+    "photo": "img/players/19530.webp",
     "stats": {
      "r": 0.42,
      "acs": 187,
@@ -6433,15 +7211,18 @@
   "year": 2024,
   "region": "EMEA",
   "color": "#c62f3a",
+  "logo": "img/teams/632be9976b8fe.webp",
   "events": [
    "Masters Shanghai 2024",
    "Champions 2024"
   ],
   "players": [
    {
+    "id": "573",
     "name": "cNed",
     "role": "duelist",
     "rating": 68,
+    "photo": "img/players/573.webp",
     "stats": {
      "r": 0.22,
      "acs": 222,
@@ -6454,9 +7235,11 @@
     }
    },
    {
+    "id": "1139",
     "name": "qRaxs",
     "role": "initiator",
     "rating": 68,
+    "photo": "img/players/1139.webp",
     "stats": {
      "r": 0.21,
      "acs": 176,
@@ -6469,9 +7252,11 @@
     }
    },
    {
+    "id": "6510",
     "name": "AtaKaptan",
     "role": "controller",
     "rating": 68,
+    "photo": "img/players/6510.webp",
     "stats": {
      "r": 0.18,
      "acs": 185,
@@ -6484,9 +7269,11 @@
     }
    },
    {
+    "id": "8044",
     "name": "MrFaliN",
     "role": "initiator",
     "rating": 68,
+    "photo": "img/players/8044.webp",
     "stats": {
      "r": 0.17,
      "acs": 175,
@@ -6499,9 +7286,11 @@
     }
    },
    {
+    "id": "8369",
     "name": "yetujey",
     "role": "sentinel",
     "rating": 68,
+    "photo": "img/players/8369.webp",
     "stats": {
      "r": 0.24,
      "acs": 198,
@@ -6522,15 +7311,18 @@
   "year": 2024,
   "region": "Americas",
   "color": "#e5322d",
+  "logo": "img/teams/633822848a741.webp",
   "events": [
    "Masters Shanghai 2024",
    "Champions 2024"
   ],
   "players": [
    {
+    "id": "3885",
     "name": "valyn",
     "role": "controller",
     "rating": 68,
+    "photo": "img/players/3885.webp",
     "igl": true,
     "stats": {
      "r": 0.36,
@@ -6544,9 +7336,11 @@
     }
    },
    {
+    "id": "4581",
     "name": "JonahP",
     "role": "controller",
     "rating": 68,
+    "photo": "img/players/4581.webp",
     "stats": {
      "r": 0.32,
      "acs": 194,
@@ -6559,9 +7353,11 @@
     }
    },
    {
+    "id": "7873",
     "name": "leaf",
     "role": "sentinel",
     "rating": 68,
+    "photo": "img/players/7873.webp",
     "stats": {
      "r": 0.36,
      "acs": 208,
@@ -6574,9 +7370,11 @@
     }
    },
    {
+    "id": "8402",
     "name": "icy",
     "role": "duelist",
     "rating": 68,
+    "photo": "img/players/8402.webp",
     "stats": {
      "r": 0.34,
      "acs": 194,
@@ -6589,9 +7387,11 @@
     }
    },
    {
+    "id": "15500",
     "name": "trent",
     "role": "initiator",
     "rating": 68,
+    "photo": "img/players/15500.webp",
     "stats": {
      "r": 0.35,
      "acs": 189,
@@ -6612,6 +7412,7 @@
   "year": 2024,
   "region": "Pacific",
   "color": "#aa8a00",
+  "logo": "img/teams/6970c986eddc6.webp",
   "events": [
    "Masters Madrid 2024",
    "Masters Shanghai 2024",
@@ -6622,9 +7423,11 @@
   ],
   "players": [
    {
+    "id": "2489",
     "name": "Munchkin",
     "role": "controller",
     "rating": 72,
+    "photo": "img/players/2489.webp",
     "stats": {
      "r": 0.57,
      "acs": 185,
@@ -6636,9 +7439,11 @@
     }
    },
    {
+    "id": "13039",
     "name": "Meteor",
     "role": "sentinel",
     "rating": 73,
+    "photo": "img/players/13039.webp",
     "stats": {
      "r": 0.61,
      "acs": 231,
@@ -6651,9 +7456,11 @@
     }
    },
    {
+    "id": "34974",
     "name": "Karon",
     "role": "controller",
     "rating": 72,
+    "photo": "img/players/34974.webp",
     "stats": {
      "r": 0.57,
      "acs": 196,
@@ -6666,9 +7473,11 @@
     }
    },
    {
+    "id": "9196",
     "name": "t3xture",
     "role": "duelist",
     "rating": 68,
+    "photo": "img/players/9196.webp",
     "stats": {
      "r": 0.59,
      "acs": 233,
@@ -6680,9 +7489,11 @@
     }
    },
    {
+    "id": "773",
     "name": "Lakia",
     "role": "initiator",
     "rating": 68,
+    "photo": "img/players/773.webp",
     "igl": true,
     "stats": {
      "r": 0.41,
@@ -6709,9 +7520,11 @@
   ],
   "players": [
    {
+    "id": "36245",
     "name": "N4RRATE",
     "role": "initiator",
     "rating": 89,
+    "photo": "img/players/36245.webp",
     "stats": {
      "r": 1.29,
      "acs": 244,
@@ -6724,9 +7537,11 @@
     }
    },
    {
+    "id": "2173",
     "name": "MAGNUM",
     "role": "sentinel",
     "rating": 84,
+    "photo": "img/players/2173.webp",
     "stats": {
      "r": 1.04,
      "acs": 195,
@@ -6739,9 +7554,11 @@
     }
    },
    {
+    "id": "10307",
     "name": "marteen",
     "role": "duelist",
     "rating": 83,
+    "photo": "img/players/10307.webp",
     "stats": {
      "r": 1.03,
      "acs": 216,
@@ -6754,9 +7571,11 @@
     }
    },
    {
+    "id": "2625",
     "name": "sh1n",
     "role": "controller",
     "rating": 83,
+    "photo": "img/players/2625.webp",
     "stats": {
      "r": 0.96,
      "acs": 177,
@@ -6769,9 +7588,11 @@
     }
    },
    {
+    "id": "19691",
     "name": "tomaszy",
     "role": "controller",
     "rating": 79,
+    "photo": "img/players/19691.webp",
     "stats": {
      "r": 0.75,
      "acs": 140,
@@ -6792,14 +7613,17 @@
   "year": 2024,
   "region": "Americas",
   "color": "#e6007e",
+  "logo": "img/teams/63976677069e1.webp",
   "events": [
    "Champions 2024"
   ],
   "players": [
    {
+    "id": "2462",
     "name": "keznit",
     "role": "duelist",
     "rating": 86,
+    "photo": "img/players/2462.webp",
     "stats": {
      "r": 1.18,
      "acs": 248,
@@ -6812,9 +7636,11 @@
     }
    },
    {
+    "id": "24007",
     "name": "Shyy",
     "role": "sentinel",
     "rating": 84,
+    "photo": "img/players/24007.webp",
     "stats": {
      "r": 1.07,
      "acs": 212,
@@ -6827,9 +7653,11 @@
     }
    },
    {
+    "id": "8673",
     "name": "heat",
     "role": "initiator",
     "rating": 84,
+    "photo": "img/players/8673.webp",
     "stats": {
      "r": 1.03,
      "acs": 191,
@@ -6842,9 +7670,11 @@
     }
    },
    {
+    "id": "1311",
     "name": "Melser",
     "role": "controller",
     "rating": 82,
+    "photo": "img/players/1311.webp",
     "stats": {
      "r": 0.91,
      "acs": 173,
@@ -6857,9 +7687,11 @@
     }
    },
    {
+    "id": "36169",
     "name": "mta",
     "role": "initiator",
     "rating": 81,
+    "photo": "img/players/36169.webp",
     "stats": {
      "r": 0.88,
      "acs": 173,
@@ -6880,15 +7712,18 @@
   "year": 2024,
   "region": "Americas",
   "color": "#2a9fd6",
+  "logo": "img/teams/61b8888cc3860.webp",
   "events": [
    "Masters Shanghai 2024",
    "Champions 2024"
   ],
   "players": [
    {
+    "id": "619",
     "name": "C0M",
     "role": "initiator",
     "rating": 75,
+    "photo": "img/players/619.webp",
     "stats": {
      "r": 0.7,
      "acs": 180,
@@ -6901,9 +7736,11 @@
     }
    },
    {
+    "id": "1818",
     "name": "tex",
     "role": "sentinel",
     "rating": 74,
+    "photo": "img/players/1818.webp",
     "stats": {
      "r": 0.63,
      "acs": 201,
@@ -6916,9 +7753,11 @@
     }
    },
    {
+    "id": "7603",
     "name": "Mazino",
     "role": "flex",
     "rating": 73,
+    "photo": "img/players/7603.webp",
     "stats": {
      "r": 0.68,
      "acs": 198,
@@ -6931,9 +7770,11 @@
     }
    },
    {
+    "id": "8480",
     "name": "aspas",
     "role": "duelist",
     "rating": 77,
+    "photo": "img/players/8480.webp",
     "stats": {
      "r": 0.82,
      "acs": 227,
@@ -6946,9 +7787,11 @@
     }
    },
    {
+    "id": "8549",
     "name": "kiNgg",
     "role": "controller",
     "rating": 78,
+    "photo": "img/players/8549.webp",
     "igl": true,
     "stats": {
      "r": 0.74,
@@ -6970,14 +7813,17 @@
   "year": 2024,
   "region": "Americas",
   "color": "#13d34e",
+  "logo": "img/teams/62bbec8dc1b9f.webp",
   "events": [
    "Masters Madrid 2024"
   ],
   "players": [
    {
+    "id": "8447",
     "name": "Less",
     "role": "controller",
     "rating": 89,
+    "photo": "img/players/8447.webp",
     "stats": {
      "r": 1.22,
      "acs": 218,
@@ -6989,9 +7835,11 @@
     }
    },
    {
+    "id": "2408",
     "name": "tuyz",
     "role": "controller",
     "rating": 89,
+    "photo": "img/players/2408.webp",
     "stats": {
      "r": 1.21,
      "acs": 192,
@@ -7004,9 +7852,11 @@
     }
    },
    {
+    "id": "6193",
     "name": "cauanzin",
     "role": "initiator",
     "rating": 85,
+    "photo": "img/players/6193.webp",
     "stats": {
      "r": 1.05,
      "acs": 218,
@@ -7018,9 +7868,11 @@
     }
    },
    {
+    "id": "727",
     "name": "saadhak",
     "role": "initiator",
     "rating": 84,
+    "photo": "img/players/727.webp",
     "stats": {
      "r": 1.01,
      "acs": 194,
@@ -7033,9 +7885,11 @@
     }
    },
    {
+    "id": "1575",
     "name": "qck",
     "role": "duelist",
     "rating": 81,
+    "photo": "img/players/1575.webp",
     "stats": {
      "r": 0.94,
      "acs": 215,
@@ -7056,6 +7910,7 @@
   "year": 2024,
   "region": "Pacific",
   "color": "#a24bd6",
+  "logo": "img/teams/62bbeba74d5cb.webp",
   "events": [
    "Masters Madrid 2024",
    "Masters Shanghai 2024",
@@ -7063,9 +7918,11 @@
   ],
   "players": [
    {
+    "id": "17086",
     "name": "something",
     "role": "flex",
     "rating": 76,
+    "photo": "img/players/17086.webp",
     "stats": {
      "r": 0.77,
      "acs": 218,
@@ -7078,9 +7935,11 @@
     }
    },
    {
+    "id": "9801",
     "name": "f0rsakeN",
     "role": "flex",
     "rating": 76,
+    "photo": "img/players/9801.webp",
     "stats": {
      "r": 0.76,
      "acs": 202,
@@ -7093,9 +7952,11 @@
     }
    },
    {
+    "id": "9803",
     "name": "d4v41",
     "role": "flex",
     "rating": 74,
+    "photo": "img/players/9803.webp",
     "igl": true,
     "stats": {
      "r": 0.72,
@@ -7109,9 +7970,11 @@
     }
    },
    {
+    "id": "9800",
     "name": "mindfreak",
     "role": "controller",
     "rating": 75,
+    "photo": "img/players/9800.webp",
     "stats": {
      "r": 0.67,
      "acs": 178,
@@ -7124,9 +7987,11 @@
     }
    },
    {
+    "id": "8497",
     "name": "Monyet",
     "role": "flex",
     "rating": 80,
+    "photo": "img/players/8497.webp",
     "stats": {
      "r": 0.87,
      "acs": 198,
@@ -7147,6 +8012,7 @@
   "year": 2024,
   "region": "Americas",
   "color": "#ce0037",
+  "logo": "img/teams/62875027c8e06.webp",
   "events": [
    "Masters Madrid 2024",
    "Champions 2024"
@@ -7156,9 +8022,11 @@
   ],
   "players": [
    {
+    "id": "4004",
     "name": "zekken",
     "role": "duelist",
     "rating": 87,
+    "photo": "img/players/4004.webp",
     "stats": {
      "r": 1.14,
      "acs": 256,
@@ -7171,9 +8039,11 @@
     }
    },
    {
+    "id": "1265",
     "name": "johnqt",
     "role": "flex",
     "rating": 86,
+    "photo": "img/players/1265.webp",
     "igl": true,
     "stats": {
      "r": 1.06,
@@ -7187,9 +8057,11 @@
     }
    },
    {
+    "id": "9",
     "name": "TenZ",
     "role": "controller",
     "rating": 88,
+    "photo": "img/players/9.webp",
     "stats": {
      "r": 1.08,
      "acs": 210,
@@ -7202,9 +8074,11 @@
     }
    },
    {
+    "id": "729",
     "name": "Zellsis",
     "role": "flex",
     "rating": 83,
+    "photo": "img/players/729.webp",
     "stats": {
      "r": 0.98,
      "acs": 182,
@@ -7217,9 +8091,11 @@
     }
    },
    {
+    "id": "659",
     "name": "Sacy",
     "role": "initiator",
     "rating": 83,
+    "photo": "img/players/659.webp",
     "stats": {
      "r": 0.97,
      "acs": 180,
@@ -7240,14 +8116,17 @@
   "year": 2024,
   "region": "Pacific",
   "color": "#e2012d",
+  "logo": "img/teams/62fe0b8f6b084.webp",
   "events": [
    "Masters Shanghai 2024"
   ],
   "players": [
    {
+    "id": "1129",
     "name": "Rossy",
     "role": "controller",
     "rating": 69,
+    "photo": "img/players/1129.webp",
     "stats": {
      "r": 0,
      "acs": 205,
@@ -7259,9 +8138,11 @@
     }
    },
    {
+    "id": "4545",
     "name": "Sayaplayer",
     "role": "duelist",
     "rating": 68,
+    "photo": "img/players/4545.webp",
     "stats": {
      "r": 0,
      "acs": 171,
@@ -7274,9 +8155,11 @@
     }
    },
    {
+    "id": "10816",
     "name": "xccurate",
     "role": "sentinel",
     "rating": 69,
+    "photo": "img/players/10816.webp",
     "stats": {
      "r": 0,
      "acs": 178,
@@ -7289,9 +8172,11 @@
     }
    },
    {
+    "id": "29833",
     "name": "iZu",
     "role": "duelist",
     "rating": 68,
+    "photo": "img/players/29833.webp",
     "stats": {
      "r": 0,
      "acs": 211,
@@ -7304,9 +8189,11 @@
     }
    },
    {
+    "id": "31207",
     "name": "carpe",
     "role": "initiator",
     "rating": 68,
+    "photo": "img/players/31207.webp",
     "stats": {
      "r": 0,
      "acs": 198,
@@ -7332,9 +8219,11 @@
   ],
   "players": [
    {
+    "id": "25255",
     "name": "primmie",
     "role": "flex",
     "rating": 87,
+    "photo": "img/players/25255.webp",
     "stats": {
      "r": 1.22,
      "acs": 244,
@@ -7347,9 +8236,11 @@
     }
    },
    {
+    "id": "5129",
     "name": "ban",
     "role": "flex",
     "rating": 83,
+    "photo": "img/players/5129.webp",
     "stats": {
      "r": 0.98,
      "acs": 184,
@@ -7362,9 +8253,11 @@
     }
    },
    {
+    "id": "13788",
     "name": "JitBoyS",
     "role": "controller",
     "rating": 80,
+    "photo": "img/players/13788.webp",
     "stats": {
      "r": 0.76,
      "acs": 183,
@@ -7377,9 +8270,11 @@
     }
    },
    {
+    "id": "3980",
     "name": "Governor",
     "role": "duelist",
     "rating": 79,
+    "photo": "img/players/3980.webp",
     "stats": {
      "r": 0.75,
      "acs": 186,
@@ -7392,9 +8287,11 @@
     }
    },
    {
+    "id": "3977",
     "name": "Crws",
     "role": "initiator",
     "rating": 76,
+    "photo": "img/players/3977.webp",
     "stats": {
      "r": 0.51,
      "acs": 134,
@@ -7415,6 +8312,7 @@
   "year": 2024,
   "region": "EMEA",
   "color": "#c9a227",
+  "logo": "img/teams/637b755224c12.webp",
   "events": [
    "Masters Madrid 2024",
    "Masters Shanghai 2024",
@@ -7422,9 +8320,11 @@
   ],
   "players": [
    {
+    "id": "10971",
     "name": "RieNs",
     "role": "initiator",
     "rating": 73,
+    "photo": "img/players/10971.webp",
     "igl": true,
     "stats": {
      "r": 0.67,
@@ -7438,9 +8338,11 @@
     }
    },
    {
+    "id": "29873",
     "name": "benjyfishy",
     "role": "sentinel",
     "rating": 71,
+    "photo": "img/players/29873.webp",
     "stats": {
      "r": 0.57,
      "acs": 196,
@@ -7453,9 +8355,11 @@
     }
    },
    {
+    "id": "1144",
     "name": "Boo",
     "role": "controller",
     "rating": 71,
+    "photo": "img/players/1144.webp",
     "stats": {
      "r": 0.56,
      "acs": 177,
@@ -7468,9 +8372,11 @@
     }
    },
    {
+    "id": "21328",
     "name": "Wo0t",
     "role": "flex",
     "rating": 68,
+    "photo": "img/players/21328.webp",
     "stats": {
      "r": 0.52,
      "acs": 216,
@@ -7483,9 +8389,11 @@
     }
    },
    {
+    "id": "18350",
     "name": "MiniBoo",
     "role": "duelist",
     "rating": 83,
+    "photo": "img/players/18350.webp",
     "stats": {
      "r": 1.01,
      "acs": 212,
@@ -7506,14 +8414,17 @@
   "year": 2024,
   "region": "EMEA",
   "color": "#e5c42a",
+  "logo": "img/teams/6466d79e1ed40.webp",
   "events": [
    "Champions 2024"
   ],
   "players": [
    {
+    "id": "2168",
     "name": "trexx",
     "role": "initiator",
     "rating": 88,
+    "photo": "img/players/2168.webp",
     "stats": {
      "r": 1.23,
      "acs": 230,
@@ -7525,9 +8436,11 @@
     }
    },
    {
+    "id": "11134",
     "name": "Kicks",
     "role": "initiator",
     "rating": 84,
+    "photo": "img/players/11134.webp",
     "stats": {
      "r": 1.05,
      "acs": 185,
@@ -7540,9 +8453,11 @@
     }
    },
    {
+    "id": "312",
     "name": "Sayf",
     "role": "duelist",
     "rating": 83,
+    "photo": "img/players/312.webp",
     "stats": {
      "r": 1.01,
      "acs": 206,
@@ -7555,9 +8470,11 @@
     }
    },
    {
+    "id": "21610",
     "name": "runneR",
     "role": "sentinel",
     "rating": 82,
+    "photo": "img/players/21610.webp",
     "stats": {
      "r": 0.91,
      "acs": 206,
@@ -7570,9 +8487,11 @@
     }
    },
    {
+    "id": "4321",
     "name": "ceNder",
     "role": "controller",
     "rating": 82,
+    "photo": "img/players/4321.webp",
     "stats": {
      "r": 0.88,
      "acs": 169,
@@ -7592,14 +8511,17 @@
   "year": 2024,
   "region": "China",
   "color": "#4aa3b8",
+  "logo": "img/teams/6433a2cc3ae72.webp",
   "events": [
    "Champions 2024"
   ],
   "players": [
    {
+    "id": "37494",
     "name": "Kai",
     "role": "sentinel",
     "rating": 85,
+    "photo": "img/players/37494.webp",
     "stats": {
      "r": 1.1,
      "acs": 216,
@@ -7612,9 +8534,11 @@
     }
    },
    {
+    "id": "3045",
     "name": "LuoK1ng",
     "role": "controller",
     "rating": 85,
+    "photo": "img/players/3045.webp",
     "stats": {
      "r": 1.04,
      "acs": 204,
@@ -7627,9 +8551,11 @@
     }
    },
    {
+    "id": "4770",
     "name": "FengF",
     "role": "duelist",
     "rating": 81,
+    "photo": "img/players/4770.webp",
     "stats": {
      "r": 0.95,
      "acs": 199,
@@ -7642,9 +8568,11 @@
     }
    },
    {
+    "id": "4712",
     "name": "heybay",
     "role": "initiator",
     "rating": 80,
+    "photo": "img/players/4712.webp",
     "stats": {
      "r": 0.86,
      "acs": 164,
@@ -7657,9 +8585,11 @@
     }
    },
    {
+    "id": "3021",
     "name": "Biank",
     "role": "initiator",
     "rating": 79,
+    "photo": "img/players/3021.webp",
     "stats": {
      "r": 0.82,
      "acs": 167,
@@ -7680,15 +8610,18 @@
   "year": 2025,
   "region": "China",
   "color": "#3fa9e0",
+  "logo": "img/teams/63f25d72216c1.webp",
   "events": [
    "Masters Toronto 2025",
    "Champions 2025"
   ],
   "players": [
    {
+    "id": "4885",
     "name": "whzy",
     "role": "duelist",
     "rating": 81,
+    "photo": "img/players/4885.webp",
     "stats": {
      "r": 0.96,
      "acs": 220,
@@ -7701,9 +8634,11 @@
     }
    },
    {
+    "id": "48878",
     "name": "rushia",
     "role": "controller",
     "rating": 83,
+    "photo": "img/players/48878.webp",
     "stats": {
      "r": 0.92,
      "acs": 185,
@@ -7716,9 +8651,11 @@
     }
    },
    {
+    "id": "10698",
     "name": "nephh",
     "role": "flex",
     "rating": 82,
+    "photo": "img/players/10698.webp",
     "stats": {
      "r": 0.93,
      "acs": 177,
@@ -7731,9 +8668,11 @@
     }
    },
    {
+    "id": "40845",
     "name": "Levius",
     "role": "sentinel",
     "rating": 82,
+    "photo": "img/players/40845.webp",
     "stats": {
      "r": 0.91,
      "acs": 172,
@@ -7746,9 +8685,11 @@
     }
    },
    {
+    "id": "4774",
     "name": "Knight",
     "role": "initiator",
     "rating": 82,
+    "photo": "img/players/4774.webp",
     "stats": {
      "r": 0.92,
      "acs": 166,
@@ -7774,9 +8715,11 @@
   ],
   "players": [
    {
+    "id": "31753",
     "name": "SpiritZ1",
     "role": "duelist",
     "rating": 83,
+    "photo": "img/players/31753.webp",
     "stats": {
      "r": 1.06,
      "acs": 243,
@@ -7787,6 +8730,7 @@
     }
    },
    {
+    "id": "26171",
     "name": "Demon1",
     "role": "sentinel",
     "rating": 83,
@@ -7801,9 +8745,11 @@
     }
    },
    {
+    "id": "11524",
     "name": "Nicc",
     "role": "initiator",
     "rating": 82,
+    "photo": "img/players/11524.webp",
     "stats": {
      "r": 0.93,
      "acs": 183,
@@ -7816,9 +8762,11 @@
     }
    },
    {
+    "id": "4705",
     "name": "Flex1n",
     "role": "controller",
     "rating": 81,
+    "photo": "img/players/4705.webp",
     "stats": {
      "r": 0.85,
      "acs": 181,
@@ -7829,6 +8777,7 @@
     }
    },
    {
+    "id": "52904",
     "name": "Akeman",
     "role": "duelist",
     "rating": 80,
@@ -7851,15 +8800,18 @@
   "year": 2025,
   "region": "Pacific",
   "color": "#2c6fd1",
+  "logo": "img/teams/6a353ee73ab25.webp",
   "events": [
    "Masters Bangkok 2025",
    "Champions 2025"
   ],
   "players": [
    {
+    "id": "1916",
     "name": "free1ng",
     "role": "flex",
     "rating": 81,
+    "photo": "img/players/1916.webp",
     "stats": {
      "r": 0.92,
      "acs": 176,
@@ -7872,9 +8824,11 @@
     }
    },
    {
+    "id": "4678",
     "name": "BeYN",
     "role": "initiator",
     "rating": 84,
+    "photo": "img/players/4678.webp",
     "stats": {
      "r": 1,
      "acs": 176,
@@ -7887,9 +8841,11 @@
     }
    },
    {
+    "id": "35013",
     "name": "Flashback",
     "role": "duelist",
     "rating": 84,
+    "photo": "img/players/35013.webp",
     "stats": {
      "r": 1.03,
      "acs": 214,
@@ -7902,9 +8858,11 @@
     }
    },
    {
+    "id": "4462",
     "name": "MaKo",
     "role": "controller",
     "rating": 85,
+    "photo": "img/players/4462.webp",
     "stats": {
      "r": 0.99,
      "acs": 172,
@@ -7917,9 +8875,11 @@
     }
    },
    {
+    "id": "28400",
     "name": "HYUNMIN",
     "role": "duelist",
     "rating": 82,
+    "photo": "img/players/28400.webp",
     "stats": {
      "r": 0.99,
      "acs": 212,
@@ -7940,15 +8900,18 @@
   "year": 2025,
   "region": "China",
   "color": "#6b6f75",
+  "logo": "img/teams/62c82049253b2.webp",
   "events": [
    "Masters Bangkok 2025",
    "Champions 2025"
   ],
   "players": [
    {
+    "id": "15559",
     "name": "CHICHOO",
     "role": "sentinel",
     "rating": 87,
+    "photo": "img/players/15559.webp",
     "stats": {
      "r": 1.14,
      "acs": 220,
@@ -7961,9 +8924,11 @@
     }
    },
    {
+    "id": "3520",
     "name": "ZmjjKK",
     "role": "duelist",
     "rating": 83,
+    "photo": "img/players/3520.webp",
     "stats": {
      "r": 1.02,
      "acs": 236,
@@ -7976,9 +8941,11 @@
     }
    },
    {
+    "id": "4742",
     "name": "Smoggy",
     "role": "controller",
     "rating": 86,
+    "photo": "img/players/4742.webp",
     "stats": {
      "r": 1.04,
      "acs": 195,
@@ -7991,9 +8958,11 @@
     }
    },
    {
+    "id": "3017",
     "name": "nobody",
     "role": "initiator",
     "rating": 82,
+    "photo": "img/players/3017.webp",
     "stats": {
      "r": 0.95,
      "acs": 178,
@@ -8006,9 +8975,11 @@
     }
    },
    {
+    "id": "13768",
     "name": "S1Mon",
     "role": "initiator",
     "rating": 79,
+    "photo": "img/players/13768.webp",
     "stats": {
      "r": 0.83,
      "acs": 152,
@@ -8029,15 +9000,18 @@
   "year": 2025,
   "region": "EMEA",
   "color": "#ff5900",
+  "logo": "img/teams/62a40cc2b5e29.webp",
   "events": [
    "Masters Toronto 2025",
    "Champions 2025"
   ],
   "players": [
    {
+    "id": "458",
     "name": "Chronicle",
     "role": "flex",
     "rating": 88,
+    "photo": "img/players/458.webp",
     "stats": {
      "r": 1.1,
      "acs": 205,
@@ -8050,9 +9024,11 @@
     }
    },
    {
+    "id": "9554",
     "name": "kaajak",
     "role": "duelist",
     "rating": 86,
+    "photo": "img/players/9554.webp",
     "stats": {
      "r": 1.11,
      "acs": 224,
@@ -8065,9 +9041,11 @@
     }
    },
    {
+    "id": "4",
     "name": "crashies",
     "role": "initiator",
     "rating": 84,
+    "photo": "img/players/4.webp",
     "stats": {
      "r": 1.01,
      "acs": 180,
@@ -8079,9 +9057,11 @@
     }
    },
    {
+    "id": "438",
     "name": "Boaster",
     "role": "controller",
     "rating": 81,
+    "photo": "img/players/438.webp",
     "igl": true,
     "stats": {
      "r": 0.87,
@@ -8095,9 +9075,11 @@
     }
    },
    {
+    "id": "9810",
     "name": "Alfajer",
     "role": "sentinel",
     "rating": 87,
+    "photo": "img/players/9810.webp",
     "stats": {
      "r": 1.12,
      "acs": 235,
@@ -8118,6 +9100,7 @@
   "year": 2025,
   "region": "Americas",
   "color": "#e5322d",
+  "logo": "img/teams/633822848a741.webp",
   "events": [
    "Masters Bangkok 2025",
    "Masters Toronto 2025",
@@ -8125,9 +9108,11 @@
   ],
   "players": [
    {
+    "id": "15500",
     "name": "trent",
     "role": "initiator",
     "rating": 88,
+    "photo": "img/players/15500.webp",
     "stats": {
      "r": 1.13,
      "acs": 203,
@@ -8140,9 +9125,11 @@
     }
    },
    {
+    "id": "3885",
     "name": "valyn",
     "role": "controller",
     "rating": 86,
+    "photo": "img/players/3885.webp",
     "igl": true,
     "stats": {
      "r": 1.03,
@@ -8156,9 +9143,11 @@
     }
    },
    {
+    "id": "7873",
     "name": "leaf",
     "role": "flex",
     "rating": 88,
+    "photo": "img/players/7873.webp",
     "stats": {
      "r": 1.1,
      "acs": 217,
@@ -8171,9 +9160,11 @@
     }
    },
    {
+    "id": "3993",
     "name": "jawgemo",
     "role": "duelist",
     "rating": 83,
+    "photo": "img/players/3993.webp",
     "stats": {
      "r": 1.02,
      "acs": 220,
@@ -8186,9 +9177,11 @@
     }
    },
    {
+    "id": "4581",
     "name": "JonahP",
     "role": "initiator",
     "rating": 82,
+    "photo": "img/players/4581.webp",
     "stats": {
      "r": 0.95,
      "acs": 180,
@@ -8209,14 +9202,17 @@
   "year": 2025,
   "region": "Pacific",
   "color": "#aa8a00",
+  "logo": "img/teams/6970c986eddc6.webp",
   "events": [
    "Masters Toronto 2025"
   ],
   "players": [
    {
+    "id": "9196",
     "name": "t3xture",
     "role": "duelist",
     "rating": 88,
+    "photo": "img/players/9196.webp",
     "stats": {
      "r": 1.23,
      "acs": 254,
@@ -8229,9 +9225,11 @@
     }
    },
    {
+    "id": "34974",
     "name": "Karon",
     "role": "controller",
     "rating": 85,
+    "photo": "img/players/34974.webp",
     "stats": {
      "r": 1.03,
      "acs": 190,
@@ -8242,6 +9240,7 @@
     }
    },
    {
+    "id": "25017",
     "name": "Ash",
     "role": "initiator",
     "rating": 84,
@@ -8257,9 +9256,11 @@
     }
    },
    {
+    "id": "2489",
     "name": "Munchkin",
     "role": "controller",
     "rating": 84,
+    "photo": "img/players/2489.webp",
     "stats": {
      "r": 0.99,
      "acs": 206,
@@ -8271,9 +9272,11 @@
     }
    },
    {
+    "id": "11600",
     "name": "Foxy9",
     "role": "sentinel",
     "rating": 81,
+    "photo": "img/players/11600.webp",
     "stats": {
      "r": 0.88,
      "acs": 174,
@@ -8294,14 +9297,17 @@
   "year": 2025,
   "region": "EMEA",
   "color": "#9b5de5",
+  "logo": "img/teams/657b2f3fcd199.webp",
   "events": [
    "Champions 2025"
   ],
   "players": [
    {
+    "id": "4181",
     "name": "Cloud",
     "role": "initiator",
     "rating": 85,
+    "photo": "img/players/4181.webp",
     "stats": {
      "r": 1.07,
      "acs": 203,
@@ -8314,9 +9320,11 @@
     }
    },
    {
+    "id": "34684",
     "name": "westside",
     "role": "sentinel",
     "rating": 84,
+    "photo": "img/players/34684.webp",
     "stats": {
      "r": 1,
      "acs": 189,
@@ -8329,6 +9337,7 @@
     }
    },
    {
+    "id": "11332",
     "name": "ara",
     "role": "duelist",
     "rating": 82,
@@ -8344,9 +9353,11 @@
     }
    },
    {
+    "id": "6959",
     "name": "Flickless",
     "role": "flex",
     "rating": 81,
+    "photo": "img/players/6959.webp",
     "stats": {
      "r": 0.92,
      "acs": 173,
@@ -8359,9 +9370,11 @@
     }
    },
    {
+    "id": "5550",
     "name": "grubinho",
     "role": "controller",
     "rating": 80,
+    "photo": "img/players/5550.webp",
     "stats": {
      "r": 0.83,
      "acs": 170,
@@ -8381,15 +9394,18 @@
   "year": 2025,
   "region": "Americas",
   "color": "#2d6cdf",
+  "logo": "img/teams/632be7626d6d9.webp",
   "events": [
    "Masters Toronto 2025",
    "Champions 2025"
   ],
   "players": [
    {
+    "id": "21668",
     "name": "Verno",
     "role": "initiator",
     "rating": 86,
+    "photo": "img/players/21668.webp",
     "stats": {
      "r": 1.07,
      "acs": 202,
@@ -8401,9 +9417,11 @@
     }
    },
    {
+    "id": "20240",
     "name": "xenom",
     "role": "controller",
     "rating": 83,
+    "photo": "img/players/20240.webp",
     "stats": {
      "r": 0.92,
      "acs": 155,
@@ -8416,9 +9434,11 @@
     }
    },
    {
+    "id": "5395",
     "name": "cortezia",
     "role": "sentinel",
     "rating": 84,
+    "photo": "img/players/5395.webp",
     "stats": {
      "r": 1.01,
      "acs": 189,
@@ -8431,9 +9451,11 @@
     }
    },
    {
+    "id": "8480",
     "name": "aspas",
     "role": "duelist",
     "rating": 88,
+    "photo": "img/players/8480.webp",
     "stats": {
      "r": 1.19,
      "acs": 237,
@@ -8446,9 +9468,11 @@
     }
    },
    {
+    "id": "5957",
     "name": "artzin",
     "role": "flex",
     "rating": 81,
+    "photo": "img/players/5957.webp",
     "stats": {
      "r": 0.91,
      "acs": 185,
@@ -8469,6 +9493,7 @@
   "year": 2025,
   "region": "Americas",
   "color": "#ff6a13",
+  "logo": "img/teams/6610f026c1a9e.webp",
   "events": [
    "Champions 2025"
   ],
@@ -8477,9 +9502,11 @@
   ],
   "players": [
    {
+    "id": "2172",
     "name": "brawk",
     "role": "initiator",
     "rating": 88,
+    "photo": "img/players/2172.webp",
     "stats": {
      "r": 1.16,
      "acs": 220,
@@ -8491,9 +9518,11 @@
     }
    },
    {
+    "id": "11118",
     "name": "skuba",
     "role": "flex",
     "rating": 87,
+    "photo": "img/players/11118.webp",
     "stats": {
      "r": 1.09,
      "acs": 193,
@@ -8506,9 +9535,11 @@
     }
    },
    {
+    "id": "5132",
     "name": "mada",
     "role": "duelist",
     "rating": 83,
+    "photo": "img/players/5132.webp",
     "stats": {
      "r": 1,
      "acs": 211,
@@ -8521,9 +9552,11 @@
     }
    },
    {
+    "id": "4164",
     "name": "s0m",
     "role": "controller",
     "rating": 84,
+    "photo": "img/players/4164.webp",
     "stats": {
      "r": 0.99,
      "acs": 194,
@@ -8536,9 +9569,11 @@
     }
    },
    {
+    "id": "11225",
     "name": "Ethan",
     "role": "flex",
     "rating": 83,
+    "photo": "img/players/11225.webp",
     "igl": true,
     "stats": {
      "r": 0.98,
@@ -8560,6 +9595,7 @@
   "year": 2025,
   "region": "Pacific",
   "color": "#a24bd6",
+  "logo": "img/teams/62bbeba74d5cb.webp",
   "events": [
    "Masters Toronto 2025",
    "Champions 2025"
@@ -8569,9 +9605,11 @@
   ],
   "players": [
    {
+    "id": "9801",
     "name": "f0rsakeN",
     "role": "controller",
     "rating": 87,
+    "photo": "img/players/9801.webp",
     "stats": {
      "r": 1.08,
      "acs": 210,
@@ -8584,9 +9622,11 @@
     }
    },
    {
+    "id": "7378",
     "name": "Jinggg",
     "role": "duelist",
     "rating": 85,
+    "photo": "img/players/7378.webp",
     "stats": {
      "r": 1.08,
      "acs": 227,
@@ -8599,9 +9639,11 @@
     }
    },
    {
+    "id": "9803",
     "name": "d4v41",
     "role": "sentinel",
     "rating": 85,
+    "photo": "img/players/9803.webp",
     "igl": true,
     "stats": {
      "r": 1.04,
@@ -8615,9 +9657,11 @@
     }
    },
    {
+    "id": "13744",
     "name": "PatMen",
     "role": "initiator",
     "rating": 82,
+    "photo": "img/players/13744.webp",
     "stats": {
      "r": 0.93,
      "acs": 175,
@@ -8630,9 +9674,11 @@
     }
    },
    {
+    "id": "17086",
     "name": "something",
     "role": "duelist",
     "rating": 83,
+    "photo": "img/players/17086.webp",
     "stats": {
      "r": 1.03,
      "acs": 204,
@@ -8653,15 +9699,18 @@
   "year": 2025,
   "region": "Pacific",
   "color": "#e3a31b",
+  "logo": "img/teams/629f17f51e7a3.webp",
   "events": [
    "Masters Toronto 2025",
    "Champions 2025"
   ],
   "players": [
    {
+    "id": "8497",
     "name": "Monyet",
     "role": "controller",
     "rating": 83,
+    "photo": "img/players/8497.webp",
     "stats": {
      "r": 0.94,
      "acs": 184,
@@ -8674,9 +9723,11 @@
     }
    },
    {
+    "id": "4871",
     "name": "xffero",
     "role": "sentinel",
     "rating": 81,
+    "photo": "img/players/4871.webp",
     "stats": {
      "r": 0.87,
      "acs": 173,
@@ -8689,9 +9740,11 @@
     }
    },
    {
+    "id": "4866",
     "name": "Kushy",
     "role": "initiator",
     "rating": 81,
+    "photo": "img/players/4866.webp",
     "stats": {
      "r": 0.9,
      "acs": 180,
@@ -8704,9 +9757,11 @@
     }
    },
    {
+    "id": "24895",
     "name": "Jemkin",
     "role": "duelist",
     "rating": 81,
+    "photo": "img/players/24895.webp",
     "stats": {
      "r": 0.92,
      "acs": 208,
@@ -8719,9 +9774,11 @@
     }
    },
    {
+    "id": "1430",
     "name": "crazyguy",
     "role": "initiator",
     "rating": 79,
+    "photo": "img/players/1430.webp",
     "stats": {
      "r": 0.79,
      "acs": 149,
@@ -8742,6 +9799,7 @@
   "year": 2025,
   "region": "Americas",
   "color": "#ce0037",
+  "logo": "img/teams/62875027c8e06.webp",
   "events": [
    "Masters Bangkok 2025",
    "Masters Toronto 2025",
@@ -8749,9 +9807,11 @@
   ],
   "players": [
    {
+    "id": "36245",
     "name": "N4RRATE",
     "role": "initiator",
     "rating": 85,
+    "photo": "img/players/36245.webp",
     "stats": {
      "r": 1.04,
      "acs": 212,
@@ -8764,9 +9824,11 @@
     }
    },
    {
+    "id": "3880",
     "name": "bang",
     "role": "controller",
     "rating": 83,
+    "photo": "img/players/3880.webp",
     "stats": {
      "r": 0.92,
      "acs": 174,
@@ -8779,9 +9841,11 @@
     }
    },
    {
+    "id": "4004",
     "name": "zekken",
     "role": "duelist",
     "rating": 85,
+    "photo": "img/players/4004.webp",
     "stats": {
      "r": 1.07,
      "acs": 227,
@@ -8794,9 +9858,11 @@
     }
    },
    {
+    "id": "1265",
     "name": "johnqt",
     "role": "flex",
     "rating": 84,
+    "photo": "img/players/1265.webp",
     "igl": true,
     "stats": {
      "r": 0.99,
@@ -8810,9 +9876,11 @@
     }
    },
    {
+    "id": "729",
     "name": "Zellsis",
     "role": "sentinel",
     "rating": 81,
+    "photo": "img/players/729.webp",
     "stats": {
      "r": 0.89,
      "acs": 167,
@@ -8833,6 +9901,7 @@
   "year": 2025,
   "region": "Pacific",
   "color": "#e2012d",
+  "logo": "img/teams/62fe0b8f6b084.webp",
   "events": [
    "Masters Bangkok 2025",
    "Champions 2025"
@@ -8842,9 +9911,11 @@
   ],
   "players": [
    {
+    "id": "29833",
     "name": "iZu",
     "role": "flex",
     "rating": 88,
+    "photo": "img/players/29833.webp",
     "stats": {
      "r": 1.11,
      "acs": 204,
@@ -8857,9 +9928,11 @@
     }
    },
    {
+    "id": "804",
     "name": "BuZz",
     "role": "duelist",
     "rating": 83,
+    "photo": "img/players/804.webp",
     "stats": {
      "r": 1.02,
      "acs": 227,
@@ -8872,9 +9945,11 @@
     }
    },
    {
+    "id": "13039",
     "name": "Meteor",
     "role": "flex",
     "rating": 85,
+    "photo": "img/players/13039.webp",
     "stats": {
      "r": 1.04,
      "acs": 228,
@@ -8887,9 +9962,11 @@
     }
    },
    {
+    "id": "485",
     "name": "stax",
     "role": "initiator",
     "rating": 82,
+    "photo": "img/players/485.webp",
     "igl": true,
     "stats": {
      "r": 0.95,
@@ -8903,9 +9980,11 @@
     }
    },
    {
+    "id": "4056",
     "name": "Sylvan",
     "role": "controller",
     "rating": 85,
+    "photo": "img/players/4056.webp",
     "stats": {
      "r": 1.02,
      "acs": 187,
@@ -8926,15 +10005,18 @@
   "year": 2025,
   "region": "EMEA",
   "color": "#c9a227",
+  "logo": "img/teams/637b755224c12.webp",
   "events": [
    "Masters Toronto 2025",
    "Champions 2025"
   ],
   "players": [
    {
+    "id": "21328",
     "name": "Wo0t",
     "role": "flex",
     "rating": 84,
+    "photo": "img/players/21328.webp",
     "stats": {
      "r": 1.01,
      "acs": 208,
@@ -8947,9 +10029,11 @@
     }
    },
    {
+    "id": "10971",
     "name": "RieNs",
     "role": "initiator",
     "rating": 86,
+    "photo": "img/players/10971.webp",
     "igl": true,
     "stats": {
      "r": 1.09,
@@ -8963,9 +10047,11 @@
     }
    },
    {
+    "id": "29873",
     "name": "benjyfishy",
     "role": "sentinel",
     "rating": 81,
+    "photo": "img/players/29873.webp",
     "stats": {
      "r": 0.88,
      "acs": 176,
@@ -8978,9 +10064,11 @@
     }
    },
    {
+    "id": "1144",
     "name": "Boo",
     "role": "controller",
     "rating": 81,
+    "photo": "img/players/1144.webp",
     "stats": {
      "r": 0.85,
      "acs": 145,
@@ -8993,9 +10081,11 @@
     }
    },
    {
+    "id": "18350",
     "name": "MiniBoo",
     "role": "duelist",
     "rating": 79,
+    "photo": "img/players/18350.webp",
     "stats": {
      "r": 0.88,
      "acs": 198,
@@ -9016,6 +10106,7 @@
   "year": 2025,
   "region": "EMEA",
   "color": "#1e4f8a",
+  "logo": "img/teams/640c381f0603f.webp",
   "events": [
    "Masters Bangkok 2025",
    "Masters Toronto 2025",
@@ -9023,9 +10114,11 @@
   ],
   "players": [
    {
+    "id": "11494",
     "name": "keiko",
     "role": "controller",
     "rating": 87,
+    "photo": "img/players/11494.webp",
     "stats": {
      "r": 1.07,
      "acs": 204,
@@ -9038,9 +10131,11 @@
     }
    },
    {
+    "id": "14681",
     "name": "kamo",
     "role": "duelist",
     "rating": 81,
+    "photo": "img/players/14681.webp",
     "stats": {
      "r": 0.96,
      "acs": 210,
@@ -9053,9 +10148,11 @@
     }
    },
    {
+    "id": "309",
     "name": "paTiTek",
     "role": "initiator",
     "rating": 79,
+    "photo": "img/players/309.webp",
     "stats": {
      "r": 0.82,
      "acs": 163,
@@ -9068,9 +10165,11 @@
     }
    },
    {
+    "id": "457",
     "name": "nAts",
     "role": "flex",
     "rating": 86,
+    "photo": "img/players/457.webp",
     "stats": {
      "r": 1.05,
      "acs": 210,
@@ -9083,9 +10182,11 @@
     }
    },
    {
+    "id": "1475",
     "name": "kamyk",
     "role": "initiator",
     "rating": 81,
+    "photo": "img/players/1475.webp",
     "stats": {
      "r": 0.86,
      "acs": 177,
@@ -9106,14 +10207,17 @@
   "year": 2025,
   "region": "EMEA",
   "color": "#e5c42a",
+  "logo": "img/teams/6466d79e1ed40.webp",
   "events": [
    "Masters Bangkok 2025"
   ],
   "players": [
    {
+    "id": "5022",
     "name": "Derke",
     "role": "duelist",
     "rating": 87,
+    "photo": "img/players/5022.webp",
     "stats": {
      "r": 1.18,
      "acs": 261,
@@ -9126,9 +10230,11 @@
     }
    },
    {
+    "id": "2168",
     "name": "trexx",
     "role": "initiator",
     "rating": 85,
+    "photo": "img/players/2168.webp",
     "stats": {
      "r": 1.09,
      "acs": 206,
@@ -9141,9 +10247,11 @@
     }
    },
    {
+    "id": "8447",
     "name": "Less",
     "role": "controller",
     "rating": 85,
+    "photo": "img/players/8447.webp",
     "stats": {
      "r": 1.03,
      "acs": 202,
@@ -9156,9 +10264,11 @@
     }
    },
    {
+    "id": "11134",
     "name": "Kicks",
     "role": "initiator",
     "rating": 82,
+    "photo": "img/players/11134.webp",
     "stats": {
      "r": 0.94,
      "acs": 178,
@@ -9171,9 +10281,11 @@
     }
    },
    {
+    "id": "312",
     "name": "Sayf",
     "role": "flex",
     "rating": 77,
+    "photo": "img/players/312.webp",
     "stats": {
      "r": 0.75,
      "acs": 155,
@@ -9194,14 +10306,17 @@
   "year": 2025,
   "region": "China",
   "color": "#4aa3b8",
+  "logo": "img/teams/6433a2cc3ae72.webp",
   "events": [
    "Masters Bangkok 2025"
   ],
   "players": [
    {
+    "id": "37494",
     "name": "Kai",
     "role": "flex",
     "rating": 82,
+    "photo": "img/players/37494.webp",
     "stats": {
      "r": 0.92,
      "acs": 205,
@@ -9213,9 +10328,11 @@
     }
    },
    {
+    "id": "3021",
     "name": "Biank",
     "role": "initiator",
     "rating": 81,
+    "photo": "img/players/3021.webp",
     "stats": {
      "r": 0.85,
      "acs": 170,
@@ -9227,9 +10344,11 @@
     }
    },
    {
+    "id": "3045",
     "name": "LuoK1ng",
     "role": "controller",
     "rating": 80,
+    "photo": "img/players/3045.webp",
     "stats": {
      "r": 0.74,
      "acs": 158,
@@ -9241,9 +10360,11 @@
     }
    },
    {
+    "id": "4712",
     "name": "heybay",
     "role": "flex",
     "rating": 79,
+    "photo": "img/players/4712.webp",
     "stats": {
      "r": 0.69,
      "acs": 137,
@@ -9256,9 +10377,11 @@
     }
    },
    {
+    "id": "4770",
     "name": "FengF",
     "role": "flex",
     "rating": 77,
+    "photo": "img/players/4770.webp",
     "stats": {
      "r": 0.55,
      "acs": 152,
@@ -9279,14 +10402,17 @@
   "year": 2025,
   "region": "Pacific",
   "color": "#d9a62e",
+  "logo": "img/teams/651d33f8e6a1f.webp",
   "events": [
    "Masters Toronto 2025"
   ],
   "players": [
    {
+    "id": "14125",
     "name": "Spring",
     "role": "controller",
     "rating": 90,
+    "photo": "img/players/14125.webp",
     "stats": {
      "r": 1.21,
      "acs": 244,
@@ -9299,9 +10425,11 @@
     }
    },
    {
+    "id": "7426",
     "name": "Juicy",
     "role": "duelist",
     "rating": 81,
+    "photo": "img/players/7426.webp",
     "stats": {
      "r": 0.95,
      "acs": 215,
@@ -9314,9 +10442,11 @@
     }
    },
    {
+    "id": "7849",
     "name": "SiuFatBB",
     "role": "initiator",
     "rating": 81,
+    "photo": "img/players/7849.webp",
     "stats": {
      "r": 0.91,
      "acs": 151,
@@ -9328,9 +10458,11 @@
     }
    },
    {
+    "id": "37489",
     "name": "Lysoar",
     "role": "flex",
     "rating": 81,
+    "photo": "img/players/37489.webp",
     "stats": {
      "r": 0.91,
      "acs": 174,
@@ -9343,9 +10475,11 @@
     }
    },
    {
+    "id": "11218",
     "name": "Yuicaw",
     "role": "sentinel",
     "rating": 81,
+    "photo": "img/players/11218.webp",
     "stats": {
      "r": 0.89,
      "acs": 176,
@@ -9366,15 +10500,18 @@
   "year": 2025,
   "region": "Pacific",
   "color": "#d6403a",
+  "logo": "img/teams/671742f863b9b.webp",
   "events": [
    "Masters Toronto 2025",
    "Champions 2025"
   ],
   "players": [
    {
+    "id": "37927",
     "name": "happywei",
     "role": "sentinel",
     "rating": 84,
+    "photo": "img/players/37927.webp",
     "stats": {
      "r": 1.04,
      "acs": 220,
@@ -9387,9 +10524,11 @@
     }
    },
    {
+    "id": "22047",
     "name": "Rarga",
     "role": "duelist",
     "rating": 81,
+    "photo": "img/players/22047.webp",
     "stats": {
      "r": 0.93,
      "acs": 213,
@@ -9402,9 +10541,11 @@
     }
    },
    {
+    "id": "36415",
     "name": "Viva",
     "role": "initiator",
     "rating": 81,
+    "photo": "img/players/36415.webp",
     "stats": {
      "r": 0.9,
      "acs": 163,
@@ -9417,9 +10558,11 @@
     }
    },
    {
+    "id": "12365",
     "name": "coconut",
     "role": "controller",
     "rating": 78,
+    "photo": "img/players/12365.webp",
     "stats": {
      "r": 0.73,
      "acs": 142,
@@ -9432,6 +10575,7 @@
     }
    },
    {
+    "id": "11527",
     "name": "NoMan",
     "role": "flex",
     "rating": 85,
@@ -9455,14 +10599,17 @@
   "year": 2026,
   "region": "Americas",
   "color": "#c8102e",
+  "logo": "img/teams/603c00d5c5a08.webp",
   "events": [
    "Champions 2026"
   ],
   "players": [
    {
+    "id": "4147",
     "name": "Cryocells",
     "role": "sentinel",
     "rating": 88,
+    "photo": "img/players/4147.webp",
     "stats": {
      "r": 1.17,
      "acs": 221,
@@ -9474,9 +10621,11 @@
     }
    },
    {
+    "id": "29893",
     "name": "Timotino",
     "role": "duelist",
     "rating": 85,
+    "photo": "img/players/29893.webp",
     "stats": {
      "r": 1.09,
      "acs": 238,
@@ -9488,9 +10637,11 @@
     }
    },
    {
+    "id": "601",
     "name": "Asuna",
     "role": "flex",
     "rating": 86,
+    "photo": "img/players/601.webp",
     "stats": {
      "r": 1.07,
      "acs": 203,
@@ -9503,9 +10654,11 @@
     }
    },
    {
+    "id": "3880",
     "name": "bang",
     "role": "controller",
     "rating": 87,
+    "photo": "img/players/3880.webp",
     "stats": {
      "r": 1.07,
      "acs": 198,
@@ -9518,9 +10671,11 @@
     }
    },
    {
+    "id": "20140",
     "name": "vora",
     "role": "initiator",
     "rating": 83,
+    "photo": "img/players/20140.webp",
     "stats": {
      "r": 0.98,
      "acs": 175,
@@ -9541,11 +10696,13 @@
   "year": 2026,
   "region": "China",
   "color": "#3fb5a0",
+  "logo": "img/teams/6549c2b905061.webp",
   "events": [
    "Masters Santiago 2026"
   ],
   "players": [
    {
+    "id": "21216",
     "name": "f4ngeer",
     "role": "duelist",
     "rating": 82,
@@ -9561,9 +10718,11 @@
     }
    },
    {
+    "id": "46748",
     "name": "K1ra",
     "role": "flex",
     "rating": 82,
+    "photo": "img/players/46748.webp",
     "stats": {
      "r": 0.95,
      "acs": 192,
@@ -9576,9 +10735,11 @@
     }
    },
    {
+    "id": "25494",
     "name": "Shr1mp",
     "role": "initiator",
     "rating": 81,
+    "photo": "img/players/25494.webp",
     "stats": {
      "r": 0.9,
      "acs": 160,
@@ -9591,6 +10752,7 @@
     }
    },
    {
+    "id": "55038",
     "name": "Au1",
     "role": "controller",
     "rating": 82,
@@ -9606,6 +10768,7 @@
     }
    },
    {
+    "id": "58959",
     "name": "iamgrq",
     "role": "flex",
     "rating": 80,
@@ -9629,14 +10792,17 @@
   "year": 2026,
   "region": "EMEA",
   "color": "#3aa0d8",
+  "logo": "img/teams/65b8ccef5e273.webp",
   "events": [
    "Masters Santiago 2026"
   ],
   "players": [
    {
+    "id": "31305",
     "name": "Lar0k",
     "role": "duelist",
     "rating": 84,
+    "photo": "img/players/31305.webp",
     "stats": {
      "r": 1.07,
      "acs": 219,
@@ -9649,9 +10815,11 @@
     }
    },
    {
+    "id": "24344",
     "name": "Loita",
     "role": "controller",
     "rating": 85,
+    "photo": "img/players/24344.webp",
     "stats": {
      "r": 1.05,
      "acs": 192,
@@ -9664,9 +10832,11 @@
     }
    },
    {
+    "id": "40935",
     "name": "lovers rock",
     "role": "duelist",
     "rating": 81,
+    "photo": "img/players/40935.webp",
     "stats": {
      "r": 0.93,
      "acs": 197,
@@ -9677,9 +10847,11 @@
     }
    },
    {
+    "id": "12795",
     "name": "Crewen",
     "role": "sentinel",
     "rating": 82,
+    "photo": "img/players/12795.webp",
     "stats": {
      "r": 0.92,
      "acs": 189,
@@ -9691,9 +10863,11 @@
     }
    },
    {
+    "id": "5565",
     "name": "Rosé",
     "role": "initiator",
     "rating": 78,
+    "photo": "img/players/5565.webp",
     "stats": {
      "r": 0.74,
      "acs": 157,
@@ -9718,9 +10892,11 @@
   ],
   "players": [
    {
+    "id": "3741",
     "name": "vo0kashu",
     "role": "sentinel",
     "rating": 86,
+    "photo": "img/players/3741.webp",
     "stats": {
      "r": 1.21,
      "acs": 245,
@@ -9733,9 +10909,11 @@
     }
    },
    {
+    "id": "11524",
     "name": "Nicc",
     "role": "initiator",
     "rating": 84,
+    "photo": "img/players/11524.webp",
     "stats": {
      "r": 1.08,
      "acs": 191,
@@ -9748,9 +10926,11 @@
     }
    },
    {
+    "id": "31753",
     "name": "SpiritZ1",
     "role": "duelist",
     "rating": 80,
+    "photo": "img/players/31753.webp",
     "stats": {
      "r": 0.84,
      "acs": 197,
@@ -9762,9 +10942,11 @@
     }
    },
    {
+    "id": "4705",
     "name": "Flex1n",
     "role": "controller",
     "rating": 81,
+    "photo": "img/players/4705.webp",
     "stats": {
      "r": 0.8,
      "acs": 151,
@@ -9777,9 +10959,11 @@
     }
    },
    {
+    "id": "3028",
     "name": "Life",
     "role": "duelist",
     "rating": 78,
+    "photo": "img/players/3028.webp",
     "stats": {
      "r": 0.75,
      "acs": 172,
@@ -9800,6 +10984,7 @@
   "year": 2026,
   "region": "China",
   "color": "#6b6f75",
+  "logo": "img/teams/62c82049253b2.webp",
   "events": [
    "Masters Santiago 2026",
    "Masters London 2026",
@@ -9807,9 +10992,11 @@
   ],
   "players": [
    {
+    "id": "3520",
     "name": "ZmjjKK",
     "role": "duelist",
     "rating": 83,
+    "photo": "img/players/3520.webp",
     "stats": {
      "r": 1,
      "acs": 216,
@@ -9822,9 +11009,11 @@
     }
    },
    {
+    "id": "15559",
     "name": "CHICHOO",
     "role": "controller",
     "rating": 83,
+    "photo": "img/players/15559.webp",
     "stats": {
      "r": 0.95,
      "acs": 175,
@@ -9837,9 +11026,11 @@
     }
    },
    {
+    "id": "4742",
     "name": "Smoggy",
     "role": "flex",
     "rating": 80,
+    "photo": "img/players/4742.webp",
     "stats": {
      "r": 0.88,
      "acs": 183,
@@ -9852,9 +11043,11 @@
     }
    },
    {
+    "id": "3017",
     "name": "nobody",
     "role": "initiator",
     "rating": 80,
+    "photo": "img/players/3017.webp",
     "stats": {
      "r": 0.85,
      "acs": 176,
@@ -9867,9 +11060,11 @@
     }
    },
    {
+    "id": "51244",
     "name": "Jieni7",
     "role": "sentinel",
     "rating": 82,
+    "photo": "img/players/51244.webp",
     "stats": {
      "r": 0.91,
      "acs": 180,
@@ -9895,9 +11090,11 @@
   ],
   "players": [
    {
+    "id": "25255",
     "name": "primmie",
     "role": "duelist",
     "rating": 89,
+    "photo": "img/players/25255.webp",
     "stats": {
      "r": 1.4,
      "acs": 281,
@@ -9909,9 +11106,11 @@
     }
    },
    {
+    "id": "3977",
     "name": "Crws",
     "role": "controller",
     "rating": 81,
+    "photo": "img/players/3977.webp",
     "stats": {
      "r": 0.82,
      "acs": 161,
@@ -9924,9 +11123,11 @@
     }
    },
    {
+    "id": "13784",
     "name": "Killua",
     "role": "initiator",
     "rating": 79,
+    "photo": "img/players/13784.webp",
     "stats": {
      "r": 0.75,
      "acs": 152,
@@ -9938,9 +11139,11 @@
     }
    },
    {
+    "id": "13788",
     "name": "JitBoyS",
     "role": "duelist",
     "rating": 78,
+    "photo": "img/players/13788.webp",
     "stats": {
      "r": 0.71,
      "acs": 160,
@@ -9953,9 +11156,11 @@
     }
    },
    {
+    "id": "27254",
     "name": "Leviathan",
     "role": "flex",
     "rating": 77,
+    "photo": "img/players/27254.webp",
     "stats": {
      "r": 0.65,
      "acs": 146,
@@ -9976,14 +11181,17 @@
   "year": 2026,
   "region": "Americas",
   "color": "#8a8f98",
+  "logo": "img/teams/632be843b7d51.webp",
   "events": [
    "Masters Santiago 2026"
   ],
   "players": [
    {
+    "id": "796",
     "name": "eeiu",
     "role": "initiator",
     "rating": 87,
+    "photo": "img/players/796.webp",
     "stats": {
      "r": 1.24,
      "acs": 244,
@@ -9995,9 +11203,11 @@
     }
    },
    {
+    "id": "3722",
     "name": "koalanoob",
     "role": "flex",
     "rating": 81,
+    "photo": "img/players/3722.webp",
     "stats": {
      "r": 0.9,
      "acs": 190,
@@ -10009,9 +11219,11 @@
     }
    },
    {
+    "id": "5957",
     "name": "artzin",
     "role": "controller",
     "rating": 82,
+    "photo": "img/players/5957.webp",
     "stats": {
      "r": 0.89,
      "acs": 186,
@@ -10024,9 +11236,11 @@
     }
    },
    {
+    "id": "754",
     "name": "nerve",
     "role": "controller",
     "rating": 82,
+    "photo": "img/players/754.webp",
     "stats": {
      "r": 0.87,
      "acs": 172,
@@ -10038,9 +11252,11 @@
     }
    },
    {
+    "id": "48025",
     "name": "alym",
     "role": "duelist",
     "rating": 78,
+    "photo": "img/players/48025.webp",
     "stats": {
      "r": 0.76,
      "acs": 181,
@@ -10060,15 +11276,18 @@
   "year": 2026,
   "region": "EMEA",
   "color": "#c62f3a",
+  "logo": "img/teams/632be9976b8fe.webp",
   "events": [
    "Masters London 2026",
    "Champions 2026"
   ],
   "players": [
    {
+    "id": "12793",
     "name": "xeus",
     "role": "duelist",
     "rating": 83,
+    "photo": "img/players/12793.webp",
     "stats": {
      "r": 1.01,
      "acs": 216,
@@ -10081,6 +11300,7 @@
     }
    },
    {
+    "id": "39357",
     "name": "s0pp",
     "role": "duelist",
     "rating": 83,
@@ -10096,9 +11316,11 @@
     }
    },
    {
+    "id": "8369",
     "name": "yetujey",
     "role": "sentinel",
     "rating": 85,
+    "photo": "img/players/8369.webp",
     "stats": {
      "r": 1.03,
      "acs": 196,
@@ -10111,9 +11333,11 @@
     }
    },
    {
+    "id": "5568",
     "name": "sociablEE",
     "role": "controller",
     "rating": 84,
+    "photo": "img/players/5568.webp",
     "stats": {
      "r": 0.99,
      "acs": 182,
@@ -10126,9 +11350,11 @@
     }
    },
    {
+    "id": "15735",
     "name": "KROSTALY",
     "role": "initiator",
     "rating": 84,
+    "photo": "img/players/15735.webp",
     "stats": {
      "r": 1,
      "acs": 182,
@@ -10149,6 +11375,7 @@
   "year": 2026,
   "region": "Americas",
   "color": "#e5322d",
+  "logo": "img/teams/633822848a741.webp",
   "events": [
    "Masters Santiago 2026",
    "Masters London 2026",
@@ -10156,9 +11383,11 @@
   ],
   "players": [
    {
+    "id": "15500",
     "name": "trent",
     "role": "initiator",
     "rating": 88,
+    "photo": "img/players/15500.webp",
     "stats": {
      "r": 1.12,
      "acs": 199,
@@ -10171,9 +11400,11 @@
     }
    },
    {
+    "id": "3885",
     "name": "valyn",
     "role": "controller",
     "rating": 86,
+    "photo": "img/players/3885.webp",
     "igl": true,
     "stats": {
      "r": 1.02,
@@ -10187,9 +11418,11 @@
     }
    },
    {
+    "id": "3993",
     "name": "jawgemo",
     "role": "duelist",
     "rating": 82,
+    "photo": "img/players/3993.webp",
     "stats": {
      "r": 0.98,
      "acs": 216,
@@ -10202,9 +11435,11 @@
     }
    },
    {
+    "id": "7873",
     "name": "leaf",
     "role": "controller",
     "rating": 85,
+    "photo": "img/players/7873.webp",
     "stats": {
      "r": 0.98,
      "acs": 203,
@@ -10217,9 +11452,11 @@
     }
    },
    {
+    "id": "2170",
     "name": "BABYBAY",
     "role": "flex",
     "rating": 83,
+    "photo": "img/players/2170.webp",
     "stats": {
      "r": 0.97,
      "acs": 193,
@@ -10240,14 +11477,17 @@
   "year": 2026,
   "region": "EMEA",
   "color": "#5a6ad6",
+  "logo": "img/teams/6670153fa9120.webp",
   "events": [
    "Masters Santiago 2026"
   ],
   "players": [
    {
+    "id": "10307",
     "name": "marteen",
     "role": "duelist",
     "rating": 92,
+    "photo": "img/players/10307.webp",
     "stats": {
      "r": 1.41,
      "acs": 268,
@@ -10259,9 +11499,11 @@
     }
    },
    {
+    "id": "565",
     "name": "starxo",
     "role": "initiator",
     "rating": 85,
+    "photo": "img/players/565.webp",
     "stats": {
      "r": 1.06,
      "acs": 186,
@@ -10273,9 +11515,11 @@
     }
    },
    {
+    "id": "23169",
     "name": "Minny",
     "role": "flex",
     "rating": 82,
+    "photo": "img/players/23169.webp",
     "stats": {
      "r": 0.94,
      "acs": 182,
@@ -10288,9 +11532,11 @@
     }
    },
    {
+    "id": "8286",
     "name": "GLYPH",
     "role": "controller",
     "rating": 83,
+    "photo": "img/players/8286.webp",
     "stats": {
      "r": 0.93,
      "acs": 168,
@@ -10301,9 +11547,11 @@
     }
    },
    {
+    "id": "18400",
     "name": "bipo",
     "role": "duelist",
     "rating": 78,
+    "photo": "img/players/18400.webp",
     "stats": {
      "r": 0.78,
      "acs": 167,
@@ -10330,9 +11578,11 @@
   ],
   "players": [
    {
+    "id": "5796",
     "name": "Kr1stal",
     "role": "initiator",
     "rating": 86,
+    "photo": "img/players/5796.webp",
     "stats": {
      "r": 1.09,
      "acs": 200,
@@ -10345,9 +11595,11 @@
     }
    },
    {
+    "id": "4428",
     "name": "UdoTan",
     "role": "duelist",
     "rating": 82,
+    "photo": "img/players/4428.webp",
     "stats": {
      "r": 0.99,
      "acs": 230,
@@ -10360,9 +11612,11 @@
     }
    },
    {
+    "id": "872",
     "name": "Autumn",
     "role": "flex",
     "rating": 80,
+    "photo": "img/players/872.webp",
     "stats": {
      "r": 0.88,
      "acs": 181,
@@ -10375,9 +11629,11 @@
     }
    },
    {
+    "id": "7754",
     "name": "xavi8k",
     "role": "flex",
     "rating": 82,
+    "photo": "img/players/7754.webp",
     "stats": {
      "r": 0.94,
      "acs": 174,
@@ -10390,9 +11646,11 @@
     }
    },
    {
+    "id": "13744",
     "name": "PatMen",
     "role": "controller",
     "rating": 83,
+    "photo": "img/players/13744.webp",
     "stats": {
      "r": 0.93,
      "acs": 203,
@@ -10418,6 +11676,7 @@
   ],
   "players": [
    {
+    "id": "64969",
     "name": "crownfisher",
     "role": "controller",
     "rating": 83,
@@ -10431,9 +11690,11 @@
     }
    },
    {
+    "id": "3519",
     "name": "jkuro",
     "role": "duelist",
     "rating": 82,
+    "photo": "img/players/3519.webp",
     "stats": {
      "r": 0.94,
      "acs": 188,
@@ -10446,9 +11707,11 @@
     }
    },
    {
+    "id": "7857",
     "name": "BerLIN",
     "role": "initiator",
     "rating": 82,
+    "photo": "img/players/7857.webp",
     "stats": {
      "r": 0.9,
      "acs": 171,
@@ -10461,9 +11724,11 @@
     }
    },
    {
+    "id": "49476",
     "name": "zhe",
     "role": "duelist",
     "rating": 80,
+    "photo": "img/players/49476.webp",
     "stats": {
      "r": 0.86,
      "acs": 178,
@@ -10476,9 +11741,11 @@
     }
    },
    {
+    "id": "11218",
     "name": "Yuicaw",
     "role": "sentinel",
     "rating": 80,
+    "photo": "img/players/11218.webp",
     "stats": {
      "r": 0.74,
      "acs": 138,
@@ -10504,9 +11771,11 @@
   ],
   "players": [
    {
+    "id": "36245",
     "name": "N4RRATE",
     "role": "flex",
     "rating": 86,
+    "photo": "img/players/36245.webp",
     "stats": {
      "r": 1.12,
      "acs": 227,
@@ -10519,9 +11788,11 @@
     }
    },
    {
+    "id": "2858",
     "name": "SUYGETSU",
     "role": "flex",
     "rating": 83,
+    "photo": "img/players/2858.webp",
     "stats": {
      "r": 1,
      "acs": 183,
@@ -10533,9 +11804,11 @@
     }
    },
    {
+    "id": "5654",
     "name": "Avez",
     "role": "initiator",
     "rating": 83,
+    "photo": "img/players/5654.webp",
     "stats": {
      "r": 1,
      "acs": 199,
@@ -10547,9 +11820,11 @@
     }
    },
    {
+    "id": "16215",
     "name": "dos9",
     "role": "controller",
     "rating": 83,
+    "photo": "img/players/16215.webp",
     "stats": {
      "r": 0.92,
      "acs": 146,
@@ -10560,9 +11835,11 @@
     }
    },
    {
+    "id": "20144",
     "name": "LewN",
     "role": "duelist",
     "rating": 81,
+    "photo": "img/players/20144.webp",
     "stats": {
      "r": 0.91,
      "acs": 204,
@@ -10582,6 +11859,7 @@
   "year": 2026,
   "region": "Americas",
   "color": "#2a9fd6",
+  "logo": "img/teams/61b8888cc3860.webp",
   "events": [
    "Masters London 2026"
   ],
@@ -10590,9 +11868,11 @@
   ],
   "players": [
    {
+    "id": "29243",
     "name": "Neon",
     "role": "flex",
     "rating": 91,
+    "photo": "img/players/29243.webp",
     "stats": {
      "r": 1.21,
      "acs": 226,
@@ -10605,9 +11885,11 @@
     }
    },
    {
+    "id": "21661",
     "name": "spike",
     "role": "duelist",
     "rating": 87,
+    "photo": "img/players/21661.webp",
     "stats": {
      "r": 1.15,
      "acs": 238,
@@ -10619,9 +11901,11 @@
     }
    },
    {
+    "id": "21251",
     "name": "blowz",
     "role": "initiator",
     "rating": 87,
+    "photo": "img/players/21251.webp",
     "stats": {
      "r": 1.1,
      "acs": 182,
@@ -10634,9 +11918,11 @@
     }
    },
    {
+    "id": "21659",
     "name": "Sato",
     "role": "duelist",
     "rating": 86,
+    "photo": "img/players/21659.webp",
     "stats": {
      "r": 1.1,
      "acs": 229,
@@ -10649,9 +11935,11 @@
     }
    },
    {
+    "id": "8549",
     "name": "kiNgg",
     "role": "controller",
     "rating": 85,
+    "photo": "img/players/8549.webp",
     "igl": true,
     "stats": {
      "r": 1,
@@ -10673,6 +11961,7 @@
   "year": 2026,
   "region": "Americas",
   "color": "#13d34e",
+  "logo": "img/teams/62bbec8dc1b9f.webp",
   "events": [
    "Champions 2026"
   ],
@@ -10681,9 +11970,11 @@
   ],
   "players": [
    {
+    "id": "28716",
     "name": "lukxo",
     "role": "sentinel",
     "rating": 89,
+    "photo": "img/players/28716.webp",
     "stats": {
      "r": 1.22,
      "acs": 244,
@@ -10696,9 +11987,11 @@
     }
    },
    {
+    "id": "29242",
     "name": "erde",
     "role": "flex",
     "rating": 90,
+    "photo": "img/players/29242.webp",
     "stats": {
      "r": 1.21,
      "acs": 224,
@@ -10710,9 +12003,11 @@
     }
    },
    {
+    "id": "41224",
     "name": "tkzin",
     "role": "duelist",
     "rating": 83,
+    "photo": "img/players/41224.webp",
     "stats": {
      "r": 1.02,
      "acs": 229,
@@ -10724,9 +12019,11 @@
     }
    },
    {
+    "id": "10885",
     "name": "DaviH",
     "role": "initiator",
     "rating": 83,
+    "photo": "img/players/10885.webp",
     "stats": {
      "r": 0.98,
      "acs": 161,
@@ -10738,9 +12035,11 @@
     }
    },
    {
+    "id": "10557",
     "name": "Darker",
     "role": "controller",
     "rating": 83,
+    "photo": "img/players/10557.webp",
     "stats": {
      "r": 0.92,
      "acs": 175,
@@ -10761,6 +12060,7 @@
   "year": 2026,
   "region": "Pacific",
   "color": "#e2252c",
+  "logo": "img/teams/6399bb707aacb.webp",
   "events": [
    "Masters Santiago 2026",
    "Champions 2026"
@@ -10770,9 +12070,11 @@
   ],
   "players": [
    {
+    "id": "42772",
     "name": "Xross",
     "role": "initiator",
     "rating": 86,
+    "photo": "img/players/42772.webp",
     "stats": {
      "r": 1.07,
      "acs": 193,
@@ -10784,9 +12086,11 @@
     }
    },
    {
+    "id": "31827",
     "name": "Dambi",
     "role": "duelist",
     "rating": 81,
+    "photo": "img/players/31827.webp",
     "stats": {
      "r": 0.96,
      "acs": 215,
@@ -10798,9 +12102,11 @@
     }
    },
    {
+    "id": "31829",
     "name": "Ivy",
     "role": "flex",
     "rating": 85,
+    "photo": "img/players/31829.webp",
     "stats": {
      "r": 1.03,
      "acs": 194,
@@ -10813,9 +12119,11 @@
     }
    },
    {
+    "id": "31828",
     "name": "Francis",
     "role": "duelist",
     "rating": 83,
+    "photo": "img/players/31828.webp",
     "stats": {
      "r": 1.02,
      "acs": 218,
@@ -10827,9 +12135,11 @@
     }
    },
    {
+    "id": "488",
     "name": "Rb",
     "role": "controller",
     "rating": 83,
+    "photo": "img/players/488.webp",
     "stats": {
      "r": 0.93,
      "acs": 165,
@@ -10850,6 +12160,7 @@
   "year": 2026,
   "region": "Americas",
   "color": "#ff6a13",
+  "logo": "img/teams/6610f026c1a9e.webp",
   "events": [
    "Masters Santiago 2026",
    "Masters London 2026",
@@ -10857,9 +12168,11 @@
   ],
   "players": [
    {
+    "id": "11494",
     "name": "keiko",
     "role": "flex",
     "rating": 89,
+    "photo": "img/players/11494.webp",
     "stats": {
      "r": 1.14,
      "acs": 217,
@@ -10872,9 +12185,11 @@
     }
    },
    {
+    "id": "11118",
     "name": "skuba",
     "role": "controller",
     "rating": 86,
+    "photo": "img/players/11118.webp",
     "stats": {
      "r": 1.04,
      "acs": 188,
@@ -10887,9 +12202,11 @@
     }
    },
    {
+    "id": "5132",
     "name": "mada",
     "role": "duelist",
     "rating": 81,
+    "photo": "img/players/5132.webp",
     "stats": {
      "r": 0.95,
      "acs": 204,
@@ -10902,9 +12219,11 @@
     }
    },
    {
+    "id": "2172",
     "name": "brawk",
     "role": "initiator",
     "rating": 84,
+    "photo": "img/players/2172.webp",
     "stats": {
      "r": 1,
      "acs": 189,
@@ -10917,9 +12236,11 @@
     }
    },
    {
+    "id": "11225",
     "name": "Ethan",
     "role": "initiator",
     "rating": 81,
+    "photo": "img/players/11225.webp",
     "igl": true,
     "stats": {
      "r": 0.92,
@@ -10941,6 +12262,7 @@
   "year": 2026,
   "region": "Pacific",
   "color": "#a24bd6",
+  "logo": "img/teams/62bbeba74d5cb.webp",
   "events": [
    "Masters Santiago 2026",
    "Masters London 2026",
@@ -10948,9 +12270,11 @@
   ],
   "players": [
    {
+    "id": "9803",
     "name": "d4v41",
     "role": "flex",
     "rating": 86,
+    "photo": "img/players/9803.webp",
     "igl": true,
     "stats": {
      "r": 1.04,
@@ -10964,9 +12288,11 @@
     }
    },
    {
+    "id": "8504",
     "name": "invy",
     "role": "initiator",
     "rating": 87,
+    "photo": "img/players/8504.webp",
     "stats": {
      "r": 1.09,
      "acs": 201,
@@ -10979,9 +12305,11 @@
     }
    },
    {
+    "id": "17086",
     "name": "something",
     "role": "duelist",
     "rating": 85,
+    "photo": "img/players/17086.webp",
     "stats": {
      "r": 1.07,
      "acs": 208,
@@ -10994,9 +12322,11 @@
     }
    },
    {
+    "id": "7378",
     "name": "Jinggg",
     "role": "duelist",
     "rating": 85,
+    "photo": "img/players/7378.webp",
     "stats": {
      "r": 1.06,
      "acs": 218,
@@ -11009,9 +12339,11 @@
     }
    },
    {
+    "id": "9801",
     "name": "f0rsakeN",
     "role": "controller",
     "rating": 83,
+    "photo": "img/players/9801.webp",
     "stats": {
      "r": 0.94,
      "acs": 196,
@@ -11032,15 +12364,18 @@
   "year": 2026,
   "region": "Pacific",
   "color": "#e2012d",
+  "logo": "img/teams/62fe0b8f6b084.webp",
   "events": [
    "Masters Santiago 2026",
    "Champions 2026"
   ],
   "players": [
    {
+    "id": "29833",
     "name": "iZu",
     "role": "initiator",
     "rating": 86,
+    "photo": "img/players/29833.webp",
     "stats": {
      "r": 1.08,
      "acs": 206,
@@ -11053,9 +12388,11 @@
     }
    },
    {
+    "id": "485",
     "name": "stax",
     "role": "controller",
     "rating": 82,
+    "photo": "img/players/485.webp",
     "igl": true,
     "stats": {
      "r": 0.91,
@@ -11069,9 +12406,11 @@
     }
    },
    {
+    "id": "2489",
     "name": "Munchkin",
     "role": "flex",
     "rating": 83,
+    "photo": "img/players/2489.webp",
     "stats": {
      "r": 0.96,
      "acs": 192,
@@ -11084,9 +12423,11 @@
     }
    },
    {
+    "id": "804",
     "name": "BuZz",
     "role": "duelist",
     "rating": 79,
+    "photo": "img/players/804.webp",
     "stats": {
      "r": 0.87,
      "acs": 210,
@@ -11099,9 +12440,11 @@
     }
    },
    {
+    "id": "13039",
     "name": "Meteor",
     "role": "sentinel",
     "rating": 81,
+    "photo": "img/players/13039.webp",
     "stats": {
      "r": 0.9,
      "acs": 196,
@@ -11122,11 +12465,13 @@
   "year": 2026,
   "region": "EMEA",
   "color": "#c9a227",
+  "logo": "img/teams/637b755224c12.webp",
   "events": [
    "Masters London 2026"
   ],
   "players": [
    {
+    "id": "23365",
     "name": "koshmaras",
     "role": "duelist",
     "rating": 82,
@@ -11140,9 +12485,11 @@
     }
    },
    {
+    "id": "29873",
     "name": "benjyfishy",
     "role": "sentinel",
     "rating": 82,
+    "photo": "img/players/29873.webp",
     "stats": {
      "r": 0.89,
      "acs": 181,
@@ -11155,9 +12502,11 @@
     }
    },
    {
+    "id": "10971",
     "name": "RieNs",
     "role": "initiator",
     "rating": 81,
+    "photo": "img/players/10971.webp",
     "igl": true,
     "stats": {
      "r": 0.84,
@@ -11170,9 +12519,11 @@
     }
    },
    {
+    "id": "1144",
     "name": "Boo",
     "role": "controller",
     "rating": 79,
+    "photo": "img/players/1144.webp",
     "stats": {
      "r": 0.71,
      "acs": 136,
@@ -11185,9 +12536,11 @@
     }
    },
    {
+    "id": "21328",
     "name": "Wo0t",
     "role": "duelist",
     "rating": 77,
+    "photo": "img/players/21328.webp",
     "stats": {
      "r": 0.67,
      "acs": 163,
@@ -11208,15 +12561,18 @@
   "year": 2026,
   "region": "EMEA",
   "color": "#1e4f8a",
+  "logo": "img/teams/640c381f0603f.webp",
   "events": [
    "Masters Santiago 2026",
    "Champions 2026"
   ],
   "players": [
    {
+    "id": "457",
     "name": "nAts",
     "role": "controller",
     "rating": 82,
+    "photo": "img/players/457.webp",
     "stats": {
      "r": 0.91,
      "acs": 185,
@@ -11229,9 +12585,11 @@
     }
    },
    {
+    "id": "14681",
     "name": "kamo",
     "role": "duelist",
     "rating": 83,
+    "photo": "img/players/14681.webp",
     "stats": {
      "r": 1.03,
      "acs": 224,
@@ -11244,9 +12602,11 @@
     }
    },
    {
+    "id": "11134",
     "name": "Kicks",
     "role": "controller",
     "rating": 85,
+    "photo": "img/players/11134.webp",
     "stats": {
      "r": 1.03,
      "acs": 186,
@@ -11259,6 +12619,7 @@
     }
    },
    {
+    "id": "50813",
     "name": "GSR",
     "role": "duelist",
     "rating": 83,
@@ -11273,9 +12634,11 @@
     }
    },
    {
+    "id": "2168",
     "name": "trexx",
     "role": "initiator",
     "rating": 83,
+    "photo": "img/players/2168.webp",
     "stats": {
      "r": 1,
      "acs": 186,
@@ -11295,15 +12658,18 @@
   "year": 2026,
   "region": "EMEA",
   "color": "#e5c42a",
+  "logo": "img/teams/6466d79e1ed40.webp",
   "events": [
    "Masters London 2026",
    "Champions 2026"
   ],
   "players": [
    {
+    "id": "5022",
     "name": "Derke",
     "role": "duelist",
     "rating": 84,
+    "photo": "img/players/5022.webp",
     "stats": {
      "r": 1.05,
      "acs": 228,
@@ -11316,9 +12682,11 @@
     }
    },
    {
+    "id": "458",
     "name": "Chronicle",
     "role": "flex",
     "rating": 84,
+    "photo": "img/players/458.webp",
     "stats": {
      "r": 0.99,
      "acs": 207,
@@ -11331,9 +12699,11 @@
     }
    },
    {
+    "id": "5554",
     "name": "PROFEK",
     "role": "controller",
     "rating": 85,
+    "photo": "img/players/5554.webp",
     "stats": {
      "r": 1,
      "acs": 179,
@@ -11346,9 +12716,11 @@
     }
    },
    {
+    "id": "33902",
     "name": "Sayonara",
     "role": "initiator",
     "rating": 86,
+    "photo": "img/players/33902.webp",
     "stats": {
      "r": 1.06,
      "acs": 203,
@@ -11361,9 +12733,11 @@
     }
    },
    {
+    "id": "9780",
     "name": "Jamppi",
     "role": "flex",
     "rating": 82,
+    "photo": "img/players/9780.webp",
     "stats": {
      "r": 0.95,
      "acs": 193,
@@ -11389,9 +12763,11 @@
   ],
   "players": [
    {
+    "id": "41739",
     "name": "slowly",
     "role": "sentinel",
     "rating": 82,
+    "photo": "img/players/41739.webp",
     "stats": {
      "r": 0.93,
      "acs": 212,
@@ -11404,6 +12780,7 @@
     }
    },
    {
+    "id": "55085",
     "name": "Erv",
     "role": "controller",
     "rating": 81,
@@ -11417,9 +12794,11 @@
     }
    },
    {
+    "id": "7849",
     "name": "SiuFatBB",
     "role": "initiator",
     "rating": 80,
+    "photo": "img/players/7849.webp",
     "stats": {
      "r": 0.78,
      "acs": 125,
@@ -11431,6 +12810,7 @@
     }
    },
    {
+    "id": "36685",
     "name": "splash",
     "role": "duelist",
     "rating": 79,
@@ -11446,9 +12826,11 @@
     }
    },
    {
+    "id": "39485",
     "name": "Scales",
     "role": "controller",
     "rating": 80,
+    "photo": "img/players/39485.webp",
     "stats": {
      "r": 0.71,
      "acs": 161,
@@ -11469,6 +12851,7 @@
   "year": 2026,
   "region": "Pacific",
   "color": "#d6403a",
+  "logo": "img/teams/671742f863b9b.webp",
   "events": [
    "Masters Santiago 2026",
    "Masters London 2026",
@@ -11476,9 +12859,11 @@
   ],
   "players": [
    {
+    "id": "37927",
     "name": "happywei",
     "role": "flex",
     "rating": 85,
+    "photo": "img/players/37927.webp",
     "stats": {
      "r": 1.05,
      "acs": 208,
@@ -11491,9 +12876,11 @@
     }
    },
    {
+    "id": "37489",
     "name": "Lysoar",
     "role": "controller",
     "rating": 83,
+    "photo": "img/players/37489.webp",
     "stats": {
      "r": 0.92,
      "acs": 185,
@@ -11506,9 +12893,11 @@
     }
    },
    {
+    "id": "22047",
     "name": "Rarga",
     "role": "duelist",
     "rating": 79,
+    "photo": "img/players/22047.webp",
     "stats": {
      "r": 0.89,
      "acs": 193,
@@ -11521,6 +12910,7 @@
     }
    },
    {
+    "id": "11527",
     "name": "NoMan",
     "role": "duelist",
     "rating": 76,
@@ -11536,9 +12926,11 @@
     }
    },
    {
+    "id": "24308",
     "name": "WsLeo",
     "role": "initiator",
     "rating": 78,
+    "photo": "img/players/24308.webp",
     "stats": {
      "r": 0.82,
      "acs": 163,
