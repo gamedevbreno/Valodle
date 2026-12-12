@@ -1,0 +1,410 @@
+/**
+ * Gera src/data/teams.json a partir das páginas públicas de eventos do vlr.gg.
+ *
+ *   node scripts/build-data.ts            (usa o cache em scripts/.cache)
+ *   node scripts/build-data.ts --refresh  (baixa tudo de novo)
+ *
+ * Por evento são lidas 3 páginas: stats dos jogadores, times (elencos dos
+ * playoffs) e partidas (para achar o campeão). As respostas ficam em cache e
+ * há um intervalo entre requisições para não sobrecarregar o site.
+ *
+ * O que vem do vlr.gg: elencos, agentes, rounds, rating e ACS.
+ * O que é calculado aqui: função (pelos agentes) e rating 0–100.
+ * O que é manual (scripts/data/overrides.json): IGLs, cores, nomes curtos.
+ */
+import { mkdirSync, readFileSync, writeFileSync, existsSync } from 'node:fs'
+import { dirname, join } from 'node:path'
+import { fileURLToPath } from 'node:url'
+
+const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..')
+const CACHE = join(ROOT, 'scripts', '.cache')
+const OUT = join(ROOT, 'src', 'data', 'teams.json')
+const OVERRIDES = join(ROOT, 'scripts', 'data', 'overrides.json')
+const REFRESH = process.argv.includes('--refresh')
+const DELAY_MS = 1500
+const UA = 'valodle-data-script/0.1'
+
+type Role = 'duelist' | 'initiator' | 'controller' | 'sentinel' | 'flex'
+type Region = 'Americas' | 'EMEA' | 'Pacific' | 'China'
+
+interface EventDef { id: number; slug: string; name: string; year: number }
+
+// IDs dos eventos internacionais no vlr.gg (páginas /vct-AAAA)
+const EVENTS: EventDef[] = [
+  { id: 353, slug: 'valorant-champions-tour-stage-2-masters-reykjav-k', name: 'Masters Reykjavík 2021', year: 2021 },
+  { id: 466, slug: 'valorant-champions-tour-stage-3-masters-berlin', name: 'Masters Berlin 2021', year: 2021 },
+  { id: 449, slug: 'valorant-champions-2021', name: 'Champions 2021', year: 2021 },
+  { id: 926, slug: 'valorant-champions-tour-stage-1-masters-reykjav-k', name: 'Masters Reykjavík 2022', year: 2022 },
+  { id: 1014, slug: 'valorant-champions-tour-stage-2-masters-copenhagen', name: 'Masters Copenhagen 2022', year: 2022 },
+  { id: 1015, slug: 'valorant-champions-2022', name: 'Champions 2022', year: 2022 },
+  { id: 1188, slug: 'champions-tour-2023-lock-in-s-o-paulo', name: 'LOCK//IN São Paulo 2023', year: 2023 },
+  { id: 1494, slug: 'champions-tour-2023-masters-tokyo', name: 'Masters Tokyo 2023', year: 2023 },
+  { id: 1657, slug: 'valorant-champions-2023', name: 'Champions 2023', year: 2023 },
+  { id: 1921, slug: 'champions-tour-2024-masters-madrid', name: 'Masters Madrid 2024', year: 2024 },
+  { id: 1999, slug: 'champions-tour-2024-masters-shanghai', name: 'Masters Shanghai 2024', year: 2024 },
+  { id: 2097, slug: 'valorant-champions-2024', name: 'Champions 2024', year: 2024 },
+  { id: 2281, slug: 'valorant-masters-bangkok-2025', name: 'Masters Bangkok 2025', year: 2025 },
+  { id: 2282, slug: 'valorant-masters-toronto-2025', name: 'Masters Toronto 2025', year: 2025 },
+  { id: 2283, slug: 'valorant-champions-2025', name: 'Champions 2025', year: 2025 },
+  { id: 2760, slug: 'valorant-masters-santiago-2026', name: 'Masters Santiago 2026', year: 2026 },
+  { id: 2765, slug: 'valorant-masters-london-2026', name: 'Masters London 2026', year: 2026 },
+  { id: 2766, slug: 'valorant-champions-2026', name: 'Champions 2026', year: 2026 },
+]
+
+const AGENT_ROLE: Record<string, Exclude<Role, 'flex'>> = {
+  jett: 'duelist', raze: 'duelist', reyna: 'duelist', phoenix: 'duelist', yoru: 'duelist',
+  neon: 'duelist', iso: 'duelist', waylay: 'duelist',
+  sova: 'initiator', breach: 'initiator', skye: 'initiator', kayo: 'initiator', fade: 'initiator',
+  gekko: 'initiator', tejo: 'initiator',
+  brimstone: 'controller', omen: 'controller', viper: 'controller', astra: 'controller',
+  harbor: 'controller', clove: 'controller',
+  sage: 'sentinel', cypher: 'sentinel', killjoy: 'sentinel', chamber: 'sentinel',
+  deadlock: 'sentinel', vyse: 'sentinel', veto: 'sentinel',
+}
+
+const COUNTRY_REGION: Record<string, Region> = {
+  us: 'Americas', ca: 'Americas', br: 'Americas', cl: 'Americas', ar: 'Americas', mx: 'Americas',
+  pe: 'Americas', co: 'Americas', uy: 'Americas', ve: 'Americas', pr: 'Americas', do: 'Americas',
+  jp: 'Pacific', kr: 'Pacific', sg: 'Pacific', my: 'Pacific', id: 'Pacific', ph: 'Pacific',
+  th: 'Pacific', vn: 'Pacific', au: 'Pacific', nz: 'Pacific', in: 'Pacific', tw: 'Pacific',
+  hk: 'Pacific', mo: 'Pacific',
+  cn: 'China',
+}
+
+// ───────────────────────── rede + cache ─────────────────────────
+
+let lastFetch = 0
+const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms))
+
+async function get(url: string): Promise<string> {
+  const file = join(CACHE, url.replace(/^https?:\/\//, '').replace(/[^a-z0-9]+/gi, '_') + '.html')
+  if (!REFRESH && existsSync(file)) return readFileSync(file, 'utf8')
+  const wait = lastFetch + DELAY_MS - Date.now()
+  if (wait > 0) await sleep(wait)
+  lastFetch = Date.now()
+  process.stdout.write(`  GET ${url}\n`)
+  const res = await fetch(url, { headers: { 'User-Agent': UA } })
+  if (!res.ok) throw new Error(`${res.status} em ${url}`)
+  const html = await res.text()
+  mkdirSync(CACHE, { recursive: true })
+  writeFileSync(file, html)
+  return html
+}
+
+// ───────────────────────── parsing ─────────────────────────
+
+const decode = (s: string) =>
+  s.replace(/&amp;/g, '&').replace(/&#039;|&apos;/g, "'").replace(/&quot;/g, '"').replace(/&lt;/g, '<').replace(/&gt;/g, '>').trim()
+
+interface StatRow {
+  playerId: string
+  name: string
+  tag: string
+  country: string
+  agents: Record<string, number> // agente -> fração dos mapas
+  rounds: number
+  rating: number
+  acs: number
+}
+
+function parseStats(html: string): StatRow[] {
+  const body = html.slice(html.indexOf('<tbody'), html.indexOf('</tbody>'))
+  const rows: StatRow[] = []
+  for (const tr of body.split('<tr').slice(1)) {
+    const id = tr.match(/href="\/player\/(\d+)\//)?.[1]
+    const name = tr.match(/st-pl-name[^>]*>([^<]+)/)?.[1]
+    if (!id || !name) continue
+    const col = (c: string) => tr.match(new RegExp(`data-col="${c}"[^>]*>([^<]*)<`))?.[1]?.trim() ?? ''
+    const agents: Record<string, number> = {}
+    for (const m of tr.matchAll(/agents\/([a-z0-9_-]+)\.png"[^>]*>\s*<span class="st-agent-n">(\d+)%/g)) {
+      agents[m[1]] = Number(m[2]) / 100
+    }
+    rows.push({
+      playerId: id,
+      name: decode(name),
+      tag: decode(tr.match(/st-pl-country">([^<]*)/)?.[1] ?? ''),
+      country: tr.match(/flag mod-([a-z]+)/)?.[1] ?? '',
+      agents,
+      rounds: Number(col('rnd')) || 0,
+      rating: Number(col('rating')) || 0,
+      acs: Number(col('acs')) || 0,
+    })
+  }
+  return rows
+}
+
+interface EventTeam { name: string; players: Set<string> }
+
+function parseEventTeams(html: string): EventTeam[] {
+  return html.split('class="wf-card event-team"').slice(1).map((block) => ({
+    name: decode(block.match(/event-team-name"[^>]*>([^<]+)</)?.[1] ?? ''),
+    players: new Set([...block.matchAll(/href="\/player\/(\d+)\//g)].map((m) => m[1])),
+  })).filter((t) => t.name)
+}
+
+interface MatchInfo { teams: [string, string]; scores: [number, number]; label: string }
+
+function parseMatches(html: string): MatchInfo[] {
+  const out: MatchInfo[] = []
+  for (const block of html.split('match-item-vs"').slice(1)) {
+    const names = [...block.matchAll(/<div class="text-of">\s*<span class="flag[^"]*"><\/span>\s*([^<]+?)\s*<\/div>/g)].map((m) => decode(m[1]))
+    const scores = [...block.matchAll(/match-item-vs-team-score[^>]*>\s*(\d+)/g)].map((m) => Number(m[1]))
+    const label = block.match(/match-item-event-series[^>]*>\s*([^<]+?)\s*<\/div>/)?.[1] ?? ''
+    if (names.length >= 2 && scores.length >= 2) out.push({ teams: [names[0], names[1]], scores: [scores[0], scores[1]], label })
+  }
+  return out
+}
+
+function findChampion(matches: MatchInfo[]): string | undefined {
+  const gf = matches.filter((m) => /grand final/i.test(m.label)).pop()
+  if (!gf || gf.scores[0] === gf.scores[1]) return undefined
+  return gf.scores[0] > gf.scores[1] ? gf.teams[0] : gf.teams[1]
+}
+
+/** A sigla é uma subsequência do nome? ("BME" em "BOOM Esports", "XIA" em "XERXIA") */
+function tagMatches(tag: string, name: string): boolean {
+  const t = tag.toLowerCase().replace(/[^a-z0-9ü]/g, '')
+  const n = name.toLowerCase().replace(/[^a-z0-9ü]/g, '')
+  if (!t || !n || t[0] !== n[0]) return false
+  let i = 0
+  for (const ch of n) if (ch === t[i]) i++
+  return i === t.length
+}
+
+const initials = (name: string) =>
+  name.toLowerCase().split(/[^a-z0-9]+/).filter(Boolean).map((w) => w[0]).join('')
+
+// ───────────────────────── montagem ─────────────────────────
+
+interface Overrides {
+  igl: Record<string, string>
+  teams: Record<string, { short?: string; tag?: string; color?: string; region?: Region; rename?: string }>
+  tagNames: Record<string, string>
+}
+
+interface Agg {
+  playerId: string
+  name: string
+  country: string
+  rounds: number
+  ratingSum: number
+  acsSum: number
+  agentRounds: Record<string, number>
+}
+
+interface TeamYear {
+  key: string
+  name: string
+  year: number
+  tags: Map<string, number>
+  events: Set<string>
+  titles: string[]
+  players: Map<string, Agg>
+}
+
+const slug = (s: string) => s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '')
+
+function hashColor(s: string): string {
+  let h = 0
+  for (const ch of s) h = (h * 31 + ch.charCodeAt(0)) >>> 0
+  return `hsl(${h % 360} 55% 45%)`
+}
+
+async function main() {
+  const ov: Overrides = JSON.parse(readFileSync(OVERRIDES, 'utf8'))
+  const teamYears = new Map<string, TeamYear>()
+  const warnings: string[] = []
+
+  for (const ev of EVENTS) {
+    console.log(`▸ ${ev.name}`)
+    let statsHtml: string, eventHtml: string, matchesHtml: string
+    try {
+      statsHtml = await get(`https://www.vlr.gg/event/stats/${ev.id}/${ev.slug}`)
+      eventHtml = await get(`https://www.vlr.gg/event/${ev.id}/${ev.slug}`)
+      matchesHtml = await get(`https://www.vlr.gg/event/matches/${ev.id}/${ev.slug}/?series_id=all`)
+    } catch (e) {
+      warnings.push(`${ev.name}: falha ao baixar (${(e as Error).message})`)
+      continue
+    }
+    const stats = parseStats(statsHtml)
+    if (stats.length === 0) {
+      warnings.push(`${ev.name}: sem estatísticas (evento ainda não aconteceu?)`)
+      continue
+    }
+    const eventTeams = parseEventTeams(eventHtml)
+    const matches = parseMatches(matchesHtml)
+    const allNames = new Set(matches.flatMap((m) => m.teams))
+    for (const t of eventTeams) allNames.add(t.name)
+    // Times que só jogaram showmatch (ex.: "Team tarik") não entram na base
+    const realNames = new Set([
+      ...matches.filter((m) => !/showmatch/i.test(m.label)).flatMap((m) => m.teams),
+      ...eventTeams.map((t) => t.name),
+    ])
+    const showOnly = new Set([...allNames].filter((n) => !realNames.has(n)))
+
+    // 1) sigla -> nome pelos jogadores listados na página do evento
+    const tagToName = new Map<string, string>()
+    for (const row of stats) {
+      const t = eventTeams.find((et) => et.players.has(row.playerId))
+      if (t && row.tag && !tagToName.has(row.tag)) tagToName.set(row.tag, t.name)
+    }
+    // 2) siglas restantes: override manual ou única subsequência entre os times do evento
+    const used = new Set(tagToName.values())
+    for (const tag of new Set(stats.map((r) => r.tag))) {
+      if (tagToName.has(tag)) continue
+      const manual = ov.tagNames[`${tag}|${ev.id}`] ?? ov.tagNames[`${tag}|${ev.year}`] ?? ov.tagNames[tag]
+      if (manual) {
+        tagToName.set(tag, manual)
+        used.add(manual)
+        continue
+      }
+      let cands = [...allNames].filter((n) => !used.has(n) && tagMatches(tag, n))
+      // Desempate: iniciais das palavras ("TL" = Team Liquid), depois times reais
+      if (cands.length > 1) {
+        const byInitials = cands.filter((n) => initials(n) === tag.toLowerCase())
+        if (byInitials.length >= 1) cands = byInitials
+      }
+      if (cands.length > 1) {
+        const real = cands.filter((n) => realNames.has(n))
+        if (real.length >= 1) cands = real
+      }
+      if (cands.length === 1) {
+        tagToName.set(tag, cands[0])
+        used.add(cands[0])
+      } else {
+        warnings.push(`${ev.name}: sigla "${tag}" sem nome (${cands.length} candidatos: ${cands.join(', ') || '-'}) — usei a sigla`)
+        tagToName.set(tag, tag)
+      }
+    }
+
+    const champion = findChampion(matches)
+    if (!champion) warnings.push(`${ev.name}: campeão não encontrado`)
+
+    for (const row of stats) {
+      const rawName = tagToName.get(row.tag) ?? row.tag
+      if (showOnly.has(rawName)) continue
+      const name = ov.teams[rawName]?.rename ?? rawName
+      const key = `${slug(name)}-${ev.year}`
+      let ty = teamYears.get(key)
+      if (!ty) {
+        ty = { key, name, year: ev.year, tags: new Map(), events: new Set(), titles: [], players: new Map() }
+        teamYears.set(key, ty)
+      }
+      ty.tags.set(row.tag, (ty.tags.get(row.tag) ?? 0) + row.rounds)
+      if (!ty.events.has(ev.name)) {
+        ty.events.add(ev.name)
+        if (champion === rawName) ty.titles.push(ev.name)
+      }
+      let p = ty.players.get(row.playerId)
+      if (!p) {
+        p = { playerId: row.playerId, name: row.name, country: row.country, rounds: 0, ratingSum: 0, acsSum: 0, agentRounds: {} }
+        ty.players.set(row.playerId, p)
+      }
+      p.rounds += row.rounds
+      p.ratingSum += row.rating * row.rounds
+      p.acsSum += row.acs * row.rounds
+      for (const [a, f] of Object.entries(row.agents)) p.agentRounds[a] = (p.agentRounds[a] ?? 0) + f * row.rounds
+    }
+  }
+
+  // ── Elencos: os 5 com mais rounds; descarta times sem 5 jogadores ──
+  interface Built {
+    ty: TeamYear
+    players: { agg: Agg; role: Role; r: number; acs: number; agents: string[] }[]
+  }
+  const built: Built[] = []
+  for (const ty of teamYears.values()) {
+    const top = [...ty.players.values()].filter((p) => p.rounds > 0).sort((a, b) => b.rounds - a.rounds).slice(0, 5)
+    if (top.length < 5) continue
+    built.push({
+      ty,
+      players: top.map((agg) => {
+        const roleShare: Record<string, number> = {}
+        let total = 0
+        for (const [a, r] of Object.entries(agg.agentRounds)) {
+          const role = AGENT_ROLE[a]
+          if (!role) { warnings.push(`agente desconhecido "${a}" (${agg.name})`); continue }
+          roleShare[role] = (roleShare[role] ?? 0) + r
+          total += r
+        }
+        const [mainRole, share] = Object.entries(roleShare).sort((a, b) => b[1] - a[1])[0] ?? ['flex', 0]
+        const role: Role = total > 0 && share / total >= 0.6 ? (mainRole as Role) : 'flex'
+        const agents = Object.entries(agg.agentRounds).sort((a, b) => b[1] - a[1]).slice(0, 3).map(([a]) => a)
+        return { agg, role, r: agg.ratingSum / agg.rounds, acs: agg.acsSum / agg.rounds, agents }
+      }),
+    })
+  }
+
+  // ── Rating 0–100 ──
+  // 1) rating do vlr "encolhido" em direção à média da função (amostra pequena pesa menos)
+  // 2) z-score dentro da função (controladores não são punidos por matar menos)
+  const PRIOR_ROUNDS = 150
+  const all = built.flatMap((b) => b.players)
+  const roleMean = new Map<Role, number>()
+  for (const role of new Set(all.map((p) => p.role))) {
+    const ps = all.filter((p) => p.role === role)
+    roleMean.set(role, ps.reduce((s, p) => s + p.r * p.agg.rounds, 0) / ps.reduce((s, p) => s + p.agg.rounds, 0))
+  }
+  const shrunkOf = new Map<(typeof all)[number], number>()
+  for (const p of all) {
+    shrunkOf.set(p, (p.r * p.agg.rounds + roleMean.get(p.role)! * PRIOR_ROUNDS) / (p.agg.rounds + PRIOR_ROUNDS))
+  }
+  const stat = (xs: number[]) => {
+    const m = xs.reduce((a, b) => a + b, 0) / xs.length
+    const sd = Math.sqrt(xs.reduce((a, b) => a + (b - m) ** 2, 0) / xs.length) || 0.1
+    return { m, sd }
+  }
+  const roleStats = new Map(
+    [...roleMean.keys()].map((role) => [role, stat(all.filter((p) => p.role === role).map((p) => shrunkOf.get(p)!))]),
+  )
+
+  const teams = built.map(({ ty, players }) => {
+    const meta = ov.teams[ty.name] ?? {}
+    const tag = meta.tag ?? [...ty.tags].sort((a, b) => b[1] - a[1])[0][0]
+    const regionVotes = new Map<Region, number>()
+    for (const p of players) {
+      const reg = COUNTRY_REGION[p.agg.country] ?? 'EMEA'
+      regionVotes.set(reg, (regionVotes.get(reg) ?? 0) + 1)
+    }
+    const region = meta.region ?? [...regionVotes].sort((a, b) => b[1] - a[1])[0][0]
+    const iglName = ov.igl[`${ty.name}|${ty.year}`]
+    if (!iglName) warnings.push(`sem IGL definido: "${ty.name}|${ty.year}" (${players.map((p) => p.agg.name).join(', ')})`)
+    else if (!players.some((p) => p.agg.name.toLowerCase() === iglName.toLowerCase()))
+      warnings.push(`IGL "${iglName}" não está no elenco de ${ty.name} ${ty.year}`)
+
+    return {
+      id: ty.key,
+      team: meta.short ?? ty.name,
+      tag,
+      year: ty.year,
+      region,
+      color: meta.color ?? hashColor(ty.name),
+      events: [...ty.events],
+      ...(ty.titles.length ? { titles: ty.titles } : {}),
+      players: players.map((p) => {
+        const { m, sd } = roleStats.get(p.role)!
+        const z = (shrunkOf.get(p)! - m) / sd
+        const rating = Math.round(Math.max(68, Math.min(98, 82 + z * 5)))
+        return {
+          name: p.agg.name,
+          role: p.role,
+          rating,
+          ...(iglName && p.agg.name.toLowerCase() === iglName.toLowerCase() ? { igl: true } : {}),
+          stats: { r: Number(p.r.toFixed(2)), acs: Math.round(p.acs), rounds: p.agg.rounds, agents: p.agents },
+        }
+      }),
+    }
+  }).sort((a, b) => a.year - b.year || a.team.localeCompare(b.team))
+
+  writeFileSync(OUT, JSON.stringify(teams, null, 1) + '\n')
+  console.log(`\n✔ ${teams.length} times-temporada gravados em ${OUT}`)
+  if (warnings.length) {
+    console.log(`\n⚠ ${warnings.length} avisos:`)
+    for (const w of [...new Set(warnings)]) console.log('  - ' + w)
+  }
+}
+
+main().catch((e) => {
+  console.error(e)
+  process.exit(1)
+})

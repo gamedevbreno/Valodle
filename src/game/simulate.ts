@@ -39,7 +39,7 @@ function playMap(map: string, us: number, them: number): MapResult {
   // "Forma do dia" em cada mapa, pra permitir zebras.
   const a = us + gaussian() * 2.5
   const b = them + gaussian() * 2.5
-  const p = 1 / (1 + Math.exp(-(a - b) / 30))
+  const p = 1 / (1 + Math.exp(-(a - b) / 22))
   let x = 0
   let y = 0
   for (;;) {
@@ -123,8 +123,8 @@ export function runTournament(usStrength: number, pool: TeamSeason[]): Tournamen
 
   const stages: [string, number, number, Placement][] = [
     ['Quartas de final', 3, 1, 'quarters'],
-    ['Semifinal', 3, 0.6, 'semis'],
-    ['Grande Final', 5, 0.4, 'final'],
+    ['Semifinal', 3, 0.7, 'semis'],
+    ['Grande Final', 5, 0.5, 'final'],
   ]
   for (const [name, bo, top, placeIfLose] of stages) {
     const m = playMatch(name, bo, usStrength, draw(top))

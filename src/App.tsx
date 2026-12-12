@@ -33,7 +33,7 @@ export default function App() {
               <span className="hero-badge">Novo</span>
               <span className="hero-title">Champions <b>Mayhem</b></span>
               <span className="hero-desc">
-                Monte o time dos sonhos com pro-players de 2021 a 2025 e tente levantar a taça do Champions.
+                Monte o time dos sonhos com pro-players de 2021 a 2026 e tente levantar a taça do Champions.
               </span>
               <span className="hero-cta">Jogar agora →</span>
               <span className="hero-art" aria-hidden>

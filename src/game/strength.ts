@@ -15,7 +15,11 @@ interface Member {
   fromTeam: string
 }
 
-function evaluate(members: Member[]): StrengthBreakdown {
+/**
+ * realTeam: elencos reais sempre tinham alguém chamando as jogadas, mesmo
+ * quando a base não sabe quem era — então ganham o bônus de IGL.
+ */
+function evaluate(members: Member[], realTeam = false): StrengthBreakdown {
   const ratings = members.map((m) => m.rating)
   const base = ratings.reduce((a, b) => a + b, 0) / ratings.length
   const max = Math.max(...ratings)
@@ -28,7 +32,7 @@ function evaluate(members: Member[]): StrengthBreakdown {
 
   // Sem IGL o time se perde; IGL demais vira bagunça.
   const igls = members.filter((m) => m.igl).length
-  const igl = igls === 0 ? -2.5 : igls === 1 ? 1 : 1 - (igls - 1) * 1.5
+  const igl = realTeam || igls === 1 ? 1 : igls === 0 ? -1.5 : 1 - (igls - 1) * 1.5
 
   // Entrosamento: jogadores do mesmo time no mesmo ano.
   const counts = new Map<string, number>()
@@ -50,7 +54,7 @@ const cache = new Map<string, number>()
 export function teamStrength(team: TeamSeason): number {
   let s = cache.get(team.id)
   if (s === undefined) {
-    s = evaluate(team.players.map((p) => ({ rating: p.rating, igl: p.igl, fromTeam: team.id }))).total
+    s = evaluate(team.players.map((p) => ({ rating: p.rating, igl: p.igl, fromTeam: team.id })), true).total
     cache.set(team.id, s)
   }
   return s

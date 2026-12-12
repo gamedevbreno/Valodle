@@ -6,7 +6,9 @@
   "scripts": {
     "dev": "vite",
     "build": "tsc && vite build",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "data": "node scripts/build-data.ts",
+    "data:refresh": "node scripts/build-data.ts --refresh"
   },
   "dependencies": {
     "@fontsource/barlow": "^5.3.1",

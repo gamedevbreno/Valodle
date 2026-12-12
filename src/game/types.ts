@@ -20,12 +20,22 @@ export const ROLE_ICON: Record<Role, string> = {
 
 export type Region = 'Americas' | 'EMEA' | 'Pacific' | 'China'
 
+export interface PlayerStats {
+  /** rating do vlr.gg no(s) evento(s) do ano */
+  r: number
+  acs: number
+  rounds: number
+  /** agentes mais jogados */
+  agents: string[]
+}
+
 export interface Player {
   name: string
   role: Role
   /** 0–100, escondido durante o draft */
   rating: number
   igl?: boolean
+  stats?: PlayerStats
 }
 
 export interface TeamSeason {
@@ -35,6 +45,8 @@ export interface TeamSeason {
   year: number
   region: Region
   color: string
+  /** eventos internacionais disputados naquele ano */
+  events?: string[]
   /** títulos internacionais conquistados naquele ano */
   titles?: string[]
   players: Player[]

@@ -40,6 +40,9 @@ function drawTeams(picks: Pick[]): TeamSeason[] {
   return shuffle(usable).slice(0, 3)
 }
 
+const AGENT_NAMES: Record<string, string> = { kayo: 'KAY/O' }
+const agentName = (a: string) => AGENT_NAMES[a] ?? a[0].toUpperCase() + a.slice(1)
+
 const teamVar = (color: string) => ({ ['--team' as string]: color }) as CSSProperties
 
 const STAGES: { key: string; label: string }[] = [
@@ -168,7 +171,7 @@ export default function Mayhem() {
                   <button className="btn primary big" onClick={spin}>
                     <span>Sortear times</span>
                   </button>
-                  <p>3 times históricos de 2021 a 2025 vão aparecer. Escolha um e pegue um jogador dele.</p>
+                  <p>3 times históricos de 2021 a 2026 vão aparecer. Escolha um e pegue um jogador dele.</p>
                 </div>
               )}
 
@@ -239,6 +242,7 @@ export default function Mayhem() {
                           <span className="avatar">{p.name[0].toUpperCase()}</span>
                           <span className="player-name">
                             {p.name} {p.igl && <em className="igl">IGL</em>}
+                            {p.stats && <small className="agents">{p.stats.agents.map(agentName).join(' · ')}</small>}
                           </span>
                           <span className="player-role"><RoleIcon role={p.role} size={16} /> {ROLE_LABEL[p.role]}</span>
                           <span className="player-slot">
@@ -352,7 +356,10 @@ export default function Mayhem() {
                       <span className="slot-name">
                         {p.player.name} {p.player.igl && <em className="igl">IGL</em>}
                       </span>
-                      <small>{ROLE_LABEL[role]} · {p.team.tag} {p.team.year}</small>
+                      <small>
+                        {ROLE_LABEL[role]} · {p.team.tag} {p.team.year}
+                        {done && p.player.stats && <> · R {p.player.stats.r.toFixed(2)} · ACS {p.player.stats.acs}</>}
+                      </small>
                     </span>
                   ) : (
                     <span className="slot-player empty">

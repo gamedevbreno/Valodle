@@ -17,9 +17,29 @@ npm install
 npm run dev
 ```
 
+## Dados dos pro-players
+
+A base (`src/data/teams.json`) é gerada a partir das páginas públicas de estatísticas
+dos eventos internacionais no [vlr.gg](https://www.vlr.gg) — todos os Masters e
+Champions de 2021 a 2026.
+
+```bash
+npm run data           # regera usando o cache local (scripts/.cache)
+npm run data:refresh   # baixa as páginas de novo (~1,5 s entre requisições)
+```
+
+- **Elenco**: os 5 jogadores com mais rounds pelo time naquele ano (Masters + Champions somados).
+- **Função**: pelos agentes jogados (≥ 60% numa função; senão vira Flex).
+- **Rating 0–100**: rating do vlr ajustado pelo tamanho da amostra e normalizado dentro da função.
+- **Títulos**: vencedor da Grande Final de cada evento.
+- **Manual** (`scripts/data/overrides.json`): IGLs (nenhuma fonte informa), cores, siglas ambíguas e nomes.
+
+Para adicionar um evento novo, inclua o id/slug dele na lista `EVENTS` de `scripts/build-data.ts`.
+
 ## Estrutura
 
-- `src/data/teams.ts` — base de times/jogadores (v0, escrita à mão: elencos, funções e ratings precisam de revisão)
+- `scripts/build-data.ts` — coleta e cálculo da base de times
+- `src/data/teams.json` — base gerada (não editar à mão)
 - `src/game/strength.ts` — cálculo da força do time (média, estrela, elo fraco, IGL, entrosamento)
 - `src/game/simulate.ts` — simulação de mapas, partidas e do campeonato
 - `src/modes/mayhem/` — interface do modo Champions Mayhem

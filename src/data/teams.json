@@ -1,0 +1,11555 @@
+[
+ {
+  "id": "100-thieves-2021",
+  "team": "100 Thieves",
+  "tag": "100T",
+  "year": 2021,
+  "region": "Americas",
+  "color": "#c8102e",
+  "events": [
+   "Masters Berlin 2021"
+  ],
+  "players": [
+   {
+    "name": "nitr0",
+    "role": "controller",
+    "rating": 88,
+    "igl": true,
+    "stats": {
+     "r": 1.16,
+     "acs": 203,
+     "rounds": 208,
+     "agents": [
+      "astra",
+      "omen",
+      "viper"
+     ]
+    }
+   },
+   {
+    "name": "Hiko",
+    "role": "initiator",
+    "rating": 85,
+    "stats": {
+     "r": 1.09,
+     "acs": 188,
+     "rounds": 208,
+     "agents": [
+      "sova",
+      "viper"
+     ]
+    }
+   },
+   {
+    "name": "Asuna",
+    "role": "duelist",
+    "rating": 83,
+    "stats": {
+     "r": 1.04,
+     "acs": 249,
+     "rounds": 208,
+     "agents": [
+      "jett",
+      "reyna"
+     ]
+    }
+   },
+   {
+    "name": "Ethan",
+    "role": "initiator",
+    "rating": 83,
+    "stats": {
+     "r": 0.98,
+     "acs": 209,
+     "rounds": 208,
+     "agents": [
+      "skye",
+      "omen"
+     ]
+    }
+   },
+   {
+    "name": "steel",
+    "role": "sentinel",
+    "rating": 80,
+    "stats": {
+     "r": 0.84,
+     "acs": 174,
+     "rounds": 208,
+     "agents": [
+      "killjoy",
+      "kayo",
+      "viper"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "acend-2021",
+  "team": "Acend",
+  "tag": "ACE",
+  "year": 2021,
+  "region": "EMEA",
+  "color": "#e0313b",
+  "events": [
+   "Masters Berlin 2021",
+   "Champions 2021"
+  ],
+  "titles": [
+   "Champions 2021"
+  ],
+  "players": [
+   {
+    "name": "cNed",
+    "role": "duelist",
+    "rating": 88,
+    "stats": {
+     "r": 1.19,
+     "acs": 244,
+     "rounds": 503,
+     "agents": [
+      "jett",
+      "sage"
+     ]
+    }
+   },
+   {
+    "name": "zeek",
+    "role": "duelist",
+    "rating": 87,
+    "stats": {
+     "r": 1.13,
+     "acs": 224,
+     "rounds": 503,
+     "agents": [
+      "raze",
+      "kayo",
+      "sova"
+     ]
+    }
+   },
+   {
+    "name": "starxo",
+    "role": "flex",
+    "rating": 85,
+    "igl": true,
+    "stats": {
+     "r": 1.02,
+     "acs": 190,
+     "rounds": 503,
+     "agents": [
+      "sage",
+      "skye",
+      "viper"
+     ]
+    }
+   },
+   {
+    "name": "Kiles",
+    "role": "sentinel",
+    "rating": 80,
+    "stats": {
+     "r": 0.84,
+     "acs": 159,
+     "rounds": 503,
+     "agents": [
+      "cypher",
+      "viper",
+      "killjoy"
+     ]
+    }
+   },
+   {
+    "name": "BONECOLD",
+    "role": "controller",
+    "rating": 81,
+    "stats": {
+     "r": 0.87,
+     "acs": 162,
+     "rounds": 503,
+     "agents": [
+      "sova",
+      "brimstone",
+      "astra"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "cloud9-2021",
+  "team": "Cloud9",
+  "tag": "C9",
+  "year": 2021,
+  "region": "Americas",
+  "color": "#1aa3e1",
+  "events": [
+   "Champions 2021"
+  ],
+  "players": [
+   {
+    "name": "leaf",
+    "role": "flex",
+    "rating": 89,
+    "stats": {
+     "r": 1.19,
+     "acs": 262,
+     "rounds": 236,
+     "agents": [
+      "jett",
+      "skye"
+     ]
+    }
+   },
+   {
+    "name": "xeta",
+    "role": "initiator",
+    "rating": 85,
+    "stats": {
+     "r": 1.07,
+     "acs": 181,
+     "rounds": 236,
+     "agents": [
+      "sova",
+      "breach"
+     ]
+    }
+   },
+   {
+    "name": "mitch",
+    "role": "sentinel",
+    "rating": 83,
+    "stats": {
+     "r": 0.96,
+     "acs": 183,
+     "rounds": 236,
+     "agents": [
+      "killjoy",
+      "cypher",
+      "sage"
+     ]
+    }
+   },
+   {
+    "name": "Xeppaa",
+    "role": "duelist",
+    "rating": 80,
+    "stats": {
+     "r": 0.91,
+     "acs": 195,
+     "rounds": 236,
+     "agents": [
+      "raze",
+      "kayo"
+     ]
+    }
+   },
+   {
+    "name": "vanity",
+    "role": "controller",
+    "rating": 82,
+    "igl": true,
+    "stats": {
+     "r": 0.89,
+     "acs": 161,
+     "rounds": 236,
+     "agents": [
+      "astra",
+      "viper"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "crazy-raccoon-2021",
+  "team": "Crazy Raccoon",
+  "tag": "CR",
+  "year": 2021,
+  "region": "Pacific",
+  "color": "#b8862b",
+  "events": [
+   "Masters Reykjavík 2021",
+   "Masters Berlin 2021",
+   "Champions 2021"
+  ],
+  "players": [
+   {
+    "name": "neth",
+    "role": "flex",
+    "rating": 82,
+    "stats": {
+     "r": 0.94,
+     "acs": 185,
+     "rounds": 281,
+     "agents": [
+      "killjoy",
+      "sage",
+      "breach"
+     ]
+    }
+   },
+   {
+    "name": "Munchkin",
+    "role": "duelist",
+    "rating": 79,
+    "stats": {
+     "r": 0.86,
+     "acs": 202,
+     "rounds": 281,
+     "agents": [
+      "jett",
+      "raze",
+      "sova"
+     ]
+    }
+   },
+   {
+    "name": "ade",
+    "role": "controller",
+    "rating": 79,
+    "stats": {
+     "r": 0.75,
+     "acs": 137,
+     "rounds": 194,
+     "agents": [
+      "viper",
+      "astra",
+      "brimstone"
+     ]
+    }
+   },
+   {
+    "name": "Fisker",
+    "role": "flex",
+    "rating": 78,
+    "stats": {
+     "r": 0.75,
+     "acs": 180,
+     "rounds": 194,
+     "agents": [
+      "skye",
+      "jett"
+     ]
+    }
+   },
+   {
+    "name": "Medusa",
+    "role": "flex",
+    "rating": 80,
+    "stats": {
+     "r": 0.86,
+     "acs": 196,
+     "rounds": 187,
+     "agents": [
+      "sova",
+      "cypher",
+      "killjoy"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "envy-2021",
+  "team": "ENVY",
+  "tag": "NV",
+  "year": 2021,
+  "region": "Americas",
+  "color": "#4b2a85",
+  "events": [
+   "Masters Berlin 2021",
+   "Champions 2021"
+  ],
+  "players": [
+   {
+    "name": "yay",
+    "role": "duelist",
+    "rating": 91,
+    "stats": {
+     "r": 1.28,
+     "acs": 262,
+     "rounds": 404,
+     "agents": [
+      "jett"
+     ]
+    }
+   },
+   {
+    "name": "crashies",
+    "role": "initiator",
+    "rating": 87,
+    "stats": {
+     "r": 1.12,
+     "acs": 214,
+     "rounds": 404,
+     "agents": [
+      "sova",
+      "viper"
+     ]
+    }
+   },
+   {
+    "name": "Victor",
+    "role": "initiator",
+    "rating": 82,
+    "stats": {
+     "r": 0.94,
+     "acs": 186,
+     "rounds": 404,
+     "agents": [
+      "skye",
+      "raze",
+      "kayo"
+     ]
+    }
+   },
+   {
+    "name": "Marved",
+    "role": "controller",
+    "rating": 85,
+    "stats": {
+     "r": 1.02,
+     "acs": 197,
+     "rounds": 404,
+     "agents": [
+      "astra",
+      "viper"
+     ]
+    }
+   },
+   {
+    "name": "FiNESSE",
+    "role": "sentinel",
+    "rating": 78,
+    "igl": true,
+    "stats": {
+     "r": 0.78,
+     "acs": 165,
+     "rounds": 404,
+     "agents": [
+      "killjoy",
+      "viper",
+      "cypher"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "f4q-2021",
+  "team": "F4Q",
+  "tag": "F4Q",
+  "year": 2021,
+  "region": "Pacific",
+  "color": "hsl(203 55% 45%)",
+  "events": [
+   "Masters Berlin 2021"
+  ],
+  "players": [
+   {
+    "name": "Bunny",
+    "role": "duelist",
+    "rating": 83,
+    "stats": {
+     "r": 1.01,
+     "acs": 231,
+     "rounds": 190,
+     "agents": [
+      "raze",
+      "jett"
+     ]
+    }
+   },
+   {
+    "name": "Esperanza",
+    "role": "initiator",
+    "rating": 81,
+    "stats": {
+     "r": 0.91,
+     "acs": 195,
+     "rounds": 190,
+     "agents": [
+      "sova",
+      "sage",
+      "viper"
+     ]
+    }
+   },
+   {
+    "name": "zunba",
+    "role": "controller",
+    "rating": 82,
+    "stats": {
+     "r": 0.87,
+     "acs": 178,
+     "rounds": 190,
+     "agents": [
+      "astra",
+      "skye",
+      "yoru"
+     ]
+    }
+   },
+   {
+    "name": "Efina",
+    "role": "sentinel",
+    "rating": 79,
+    "stats": {
+     "r": 0.75,
+     "acs": 155,
+     "rounds": 190,
+     "agents": [
+      "killjoy"
+     ]
+    }
+   },
+   {
+    "name": "fiveK",
+    "role": "initiator",
+    "rating": 77,
+    "stats": {
+     "r": 0.71,
+     "acs": 164,
+     "rounds": 190,
+     "agents": [
+      "skye",
+      "reyna"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "fnatic-2021",
+  "team": "Fnatic",
+  "tag": "FNC",
+  "year": 2021,
+  "region": "EMEA",
+  "color": "#ff5900",
+  "events": [
+   "Masters Reykjavík 2021",
+   "Champions 2021"
+  ],
+  "players": [
+   {
+    "name": "Mistic",
+    "role": "controller",
+    "rating": 86,
+    "stats": {
+     "r": 1.03,
+     "acs": 174,
+     "rounds": 562,
+     "agents": [
+      "viper",
+      "skye",
+      "astra"
+     ]
+    }
+   },
+   {
+    "name": "Derke",
+    "role": "duelist",
+    "rating": 87,
+    "stats": {
+     "r": 1.14,
+     "acs": 262,
+     "rounds": 562,
+     "agents": [
+      "jett",
+      "raze",
+      "sova"
+     ]
+    }
+   },
+   {
+    "name": "MAGNUM",
+    "role": "sentinel",
+    "rating": 85,
+    "stats": {
+     "r": 1.04,
+     "acs": 206,
+     "rounds": 562,
+     "agents": [
+      "killjoy",
+      "cypher",
+      "skye"
+     ]
+    }
+   },
+   {
+    "name": "doma",
+    "role": "flex",
+    "rating": 85,
+    "stats": {
+     "r": 1.04,
+     "acs": 202,
+     "rounds": 562,
+     "agents": [
+      "sage",
+      "omen",
+      "raze"
+     ]
+    }
+   },
+   {
+    "name": "Boaster",
+    "role": "flex",
+    "rating": 82,
+    "igl": true,
+    "stats": {
+     "r": 0.94,
+     "acs": 183,
+     "rounds": 562,
+     "agents": [
+      "sova",
+      "astra",
+      "skye"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "full-sense-2021",
+  "team": "FULL SENSE",
+  "tag": "FS",
+  "year": 2021,
+  "region": "Pacific",
+  "color": "#e94b3c",
+  "events": [
+   "Champions 2021"
+  ],
+  "players": [
+   {
+    "name": "LAMMYSNAX",
+    "role": "initiator",
+    "rating": 83,
+    "stats": {
+     "r": 0.99,
+     "acs": 217,
+     "rounds": 82,
+     "agents": [
+      "sova",
+      "skye",
+      "viper"
+     ]
+    }
+   },
+   {
+    "name": "SuperBusS",
+    "role": "controller",
+    "rating": 82,
+    "stats": {
+     "r": 0.88,
+     "acs": 183,
+     "rounds": 82,
+     "agents": [
+      "astra",
+      "viper"
+     ]
+    }
+   },
+   {
+    "name": "PTC",
+    "role": "initiator",
+    "rating": 81,
+    "stats": {
+     "r": 0.83,
+     "acs": 174,
+     "rounds": 82,
+     "agents": [
+      "breach",
+      "skye",
+      "jett"
+     ]
+    }
+   },
+   {
+    "name": "JohnOlsen",
+    "role": "duelist",
+    "rating": 80,
+    "stats": {
+     "r": 0.82,
+     "acs": 189,
+     "rounds": 82,
+     "agents": [
+      "jett",
+      "skye"
+     ]
+    }
+   },
+   {
+    "name": "SantaGolf",
+    "role": "sentinel",
+    "rating": 80,
+    "stats": {
+     "r": 0.79,
+     "acs": 139,
+     "rounds": 82,
+     "agents": [
+      "cypher"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "furia-2021",
+  "team": "FURIA",
+  "tag": "FUR",
+  "year": 2021,
+  "region": "Americas",
+  "color": "#8a8f98",
+  "events": [
+   "Champions 2021"
+  ],
+  "players": [
+   {
+    "name": "nzr",
+    "role": "initiator",
+    "rating": 86,
+    "stats": {
+     "r": 1.15,
+     "acs": 206,
+     "rounds": 134,
+     "agents": [
+      "sova",
+      "viper"
+     ]
+    }
+   },
+   {
+    "name": "xand",
+    "role": "duelist",
+    "rating": 82,
+    "stats": {
+     "r": 0.99,
+     "acs": 231,
+     "rounds": 134,
+     "agents": [
+      "jett"
+     ]
+    }
+   },
+   {
+    "name": "qck",
+    "role": "flex",
+    "rating": 83,
+    "stats": {
+     "r": 0.97,
+     "acs": 190,
+     "rounds": 134,
+     "agents": [
+      "sage",
+      "skye",
+      "viper"
+     ]
+    }
+   },
+   {
+    "name": "Khalil",
+    "role": "sentinel",
+    "rating": 81,
+    "stats": {
+     "r": 0.89,
+     "acs": 197,
+     "rounds": 134,
+     "agents": [
+      "killjoy",
+      "astra"
+     ]
+    }
+   },
+   {
+    "name": "mazin",
+    "role": "controller",
+    "rating": 81,
+    "stats": {
+     "r": 0.82,
+     "acs": 161,
+     "rounds": 134,
+     "agents": [
+      "astra",
+      "skye",
+      "breach"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "g2-esports-2021",
+  "team": "G2 Esports",
+  "tag": "G2",
+  "year": 2021,
+  "region": "EMEA",
+  "color": "#e5322d",
+  "events": [
+   "Masters Berlin 2021"
+  ],
+  "players": [
+   {
+    "name": "keloqz",
+    "role": "duelist",
+    "rating": 87,
+    "stats": {
+     "r": 1.18,
+     "acs": 258,
+     "rounds": 275,
+     "agents": [
+      "jett",
+      "sage",
+      "skye"
+     ]
+    }
+   },
+   {
+    "name": "nukkye",
+    "role": "duelist",
+    "rating": 86,
+    "stats": {
+     "r": 1.15,
+     "acs": 235,
+     "rounds": 275,
+     "agents": [
+      "raze",
+      "sage",
+      "reyna"
+     ]
+    }
+   },
+   {
+    "name": "koldamenta",
+    "role": "initiator",
+    "rating": 84,
+    "stats": {
+     "r": 1.02,
+     "acs": 179,
+     "rounds": 275,
+     "agents": [
+      "sova",
+      "skye",
+      "killjoy"
+     ]
+    }
+   },
+   {
+    "name": "AvovA",
+    "role": "controller",
+    "rating": 85,
+    "stats": {
+     "r": 1.01,
+     "acs": 180,
+     "rounds": 275,
+     "agents": [
+      "astra",
+      "sage",
+      "omen"
+     ]
+    }
+   },
+   {
+    "name": "Mixwell",
+    "role": "flex",
+    "rating": 82,
+    "stats": {
+     "r": 0.95,
+     "acs": 181,
+     "rounds": 275,
+     "agents": [
+      "viper",
+      "skye",
+      "killjoy"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "gambit-esports-2021",
+  "team": "Gambit Esports",
+  "tag": "GMB",
+  "year": 2021,
+  "region": "EMEA",
+  "color": "#d6262f",
+  "events": [
+   "Masters Berlin 2021",
+   "Champions 2021"
+  ],
+  "titles": [
+   "Masters Berlin 2021"
+  ],
+  "players": [
+   {
+    "name": "nAts",
+    "role": "controller",
+    "rating": 90,
+    "stats": {
+     "r": 1.18,
+     "acs": 232,
+     "rounds": 662,
+     "agents": [
+      "viper",
+      "cypher"
+     ]
+    }
+   },
+   {
+    "name": "Chronicle",
+    "role": "initiator",
+    "rating": 91,
+    "stats": {
+     "r": 1.22,
+     "acs": 232,
+     "rounds": 662,
+     "agents": [
+      "sova",
+      "killjoy",
+      "viper"
+     ]
+    }
+   },
+   {
+    "name": "sheydos",
+    "role": "flex",
+    "rating": 86,
+    "stats": {
+     "r": 1.04,
+     "acs": 198,
+     "rounds": 662,
+     "agents": [
+      "skye",
+      "reyna",
+      "sage"
+     ]
+    }
+   },
+   {
+    "name": "d3ffo",
+    "role": "duelist",
+    "rating": 85,
+    "stats": {
+     "r": 1.07,
+     "acs": 222,
+     "rounds": 662,
+     "agents": [
+      "jett",
+      "raze",
+      "skye"
+     ]
+    }
+   },
+   {
+    "name": "Redgar",
+    "role": "flex",
+    "rating": 83,
+    "igl": true,
+    "stats": {
+     "r": 0.97,
+     "acs": 167,
+     "rounds": 662,
+     "agents": [
+      "astra",
+      "sage",
+      "sova"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "keyd-stars-2021",
+  "team": "Keyd Stars",
+  "tag": "KEYD",
+  "year": 2021,
+  "region": "Americas",
+  "color": "#7a3fc4",
+  "events": [
+   "Masters Berlin 2021"
+  ],
+  "players": [
+   {
+    "name": "heat",
+    "role": "duelist",
+    "rating": 87,
+    "stats": {
+     "r": 1.23,
+     "acs": 268,
+     "rounds": 131,
+     "agents": [
+      "jett"
+     ]
+    }
+   },
+   {
+    "name": "murizzz",
+    "role": "duelist",
+    "rating": 85,
+    "stats": {
+     "r": 1.11,
+     "acs": 236,
+     "rounds": 131,
+     "agents": [
+      "raze",
+      "reyna",
+      "phoenix"
+     ]
+    }
+   },
+   {
+    "name": "v1xen",
+    "role": "controller",
+    "rating": 85,
+    "stats": {
+     "r": 1.07,
+     "acs": 171,
+     "rounds": 131,
+     "agents": [
+      "astra",
+      "viper"
+     ]
+    }
+   },
+   {
+    "name": "JhoW",
+    "role": "sentinel",
+    "rating": 82,
+    "stats": {
+     "r": 0.91,
+     "acs": 164,
+     "rounds": 131,
+     "agents": [
+      "killjoy",
+      "sage"
+     ]
+    }
+   },
+   {
+    "name": "ntk",
+    "role": "initiator",
+    "rating": 80,
+    "stats": {
+     "r": 0.84,
+     "acs": 177,
+     "rounds": 131,
+     "agents": [
+      "sova",
+      "sage"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "kru-esports-2021",
+  "team": "KRÜ Esports",
+  "tag": "KRÜ",
+  "year": 2021,
+  "region": "Americas",
+  "color": "#e6007e",
+  "events": [
+   "Masters Reykjavík 2021",
+   "Masters Berlin 2021",
+   "Champions 2021"
+  ],
+  "players": [
+   {
+    "name": "Klaus",
+    "role": "flex",
+    "rating": 82,
+    "stats": {
+     "r": 0.94,
+     "acs": 187,
+     "rounds": 612,
+     "agents": [
+      "killjoy",
+      "viper",
+      "sova"
+     ]
+    }
+   },
+   {
+    "name": "Mazino",
+    "role": "flex",
+    "rating": 82,
+    "stats": {
+     "r": 0.96,
+     "acs": 198,
+     "rounds": 612,
+     "agents": [
+      "sova",
+      "viper",
+      "sage"
+     ]
+    }
+   },
+   {
+    "name": "delz1k",
+    "role": "controller",
+    "rating": 81,
+    "stats": {
+     "r": 0.86,
+     "acs": 169,
+     "rounds": 612,
+     "agents": [
+      "astra",
+      "sage",
+      "brimstone"
+     ]
+    }
+   },
+   {
+    "name": "NagZ",
+    "role": "duelist",
+    "rating": 81,
+    "stats": {
+     "r": 0.95,
+     "acs": 192,
+     "rounds": 612,
+     "agents": [
+      "jett",
+      "sage"
+     ]
+    }
+   },
+   {
+    "name": "keznit",
+    "role": "duelist",
+    "rating": 84,
+    "stats": {
+     "r": 1.06,
+     "acs": 242,
+     "rounds": 503,
+     "agents": [
+      "reyna",
+      "raze",
+      "skye"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "liberty-2021",
+  "team": "Liberty",
+  "tag": "LBR",
+  "year": 2021,
+  "region": "Americas",
+  "color": "hsl(175 55% 45%)",
+  "events": [
+   "Masters Berlin 2021"
+  ],
+  "players": [
+   {
+    "name": "krain",
+    "role": "initiator",
+    "rating": 82,
+    "stats": {
+     "r": 0.93,
+     "acs": 202,
+     "rounds": 78,
+     "agents": [
+      "sova",
+      "breach",
+      "skye"
+     ]
+    }
+   },
+   {
+    "name": "liazzi",
+    "role": "duelist",
+    "rating": 80,
+    "stats": {
+     "r": 0.84,
+     "acs": 182,
+     "rounds": 78,
+     "agents": [
+      "jett",
+      "killjoy"
+     ]
+    }
+   },
+   {
+    "name": "shion",
+    "role": "initiator",
+    "rating": 81,
+    "stats": {
+     "r": 0.82,
+     "acs": 199,
+     "rounds": 78,
+     "agents": [
+      "breach",
+      "reyna",
+      "skye"
+     ]
+    }
+   },
+   {
+    "name": "pleets",
+    "role": "controller",
+    "rating": 81,
+    "stats": {
+     "r": 0.81,
+     "acs": 183,
+     "rounds": 78,
+     "agents": [
+      "astra",
+      "sage"
+     ]
+    }
+   },
+   {
+    "name": "Myssen",
+    "role": "flex",
+    "rating": 79,
+    "stats": {
+     "r": 0.74,
+     "acs": 158,
+     "rounds": 78,
+     "agents": [
+      "viper",
+      "skye",
+      "cypher"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "nuturn-2021",
+  "team": "NUTURN",
+  "tag": "NU",
+  "year": 2021,
+  "region": "Pacific",
+  "color": "hsl(252 55% 45%)",
+  "events": [
+   "Masters Reykjavík 2021"
+  ],
+  "players": [
+   {
+    "name": "Lakia",
+    "role": "initiator",
+    "rating": 87,
+    "stats": {
+     "r": 1.15,
+     "acs": 232,
+     "rounds": 222,
+     "agents": [
+      "sova",
+      "raze"
+     ]
+    }
+   },
+   {
+    "name": "peri",
+    "role": "controller",
+    "rating": 84,
+    "stats": {
+     "r": 1,
+     "acs": 190,
+     "rounds": 222,
+     "agents": [
+      "omen",
+      "astra"
+     ]
+    }
+   },
+   {
+    "name": "allow",
+    "role": "duelist",
+    "rating": 79,
+    "stats": {
+     "r": 0.87,
+     "acs": 199,
+     "rounds": 222,
+     "agents": [
+      "jett"
+     ]
+    }
+   },
+   {
+    "name": "Suggest",
+    "role": "duelist",
+    "rating": 79,
+    "stats": {
+     "r": 0.85,
+     "acs": 183,
+     "rounds": 222,
+     "agents": [
+      "raze",
+      "skye",
+      "breach"
+     ]
+    }
+   },
+   {
+    "name": "solo",
+    "role": "flex",
+    "rating": 78,
+    "stats": {
+     "r": 0.8,
+     "acs": 190,
+     "rounds": 222,
+     "agents": [
+      "breach",
+      "killjoy",
+      "cypher"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "papara-supermassive-2021",
+  "team": "Papara SuperMassive",
+  "tag": "SUP",
+  "year": 2021,
+  "region": "EMEA",
+  "color": "#d23d2a",
+  "events": [
+   "Masters Berlin 2021"
+  ],
+  "players": [
+   {
+    "name": "Izzy",
+    "role": "duelist",
+    "rating": 84,
+    "stats": {
+     "r": 1.06,
+     "acs": 220,
+     "rounds": 166,
+     "agents": [
+      "jett",
+      "raze"
+     ]
+    }
+   },
+   {
+    "name": "Turko",
+    "role": "sentinel",
+    "rating": 84,
+    "stats": {
+     "r": 1.02,
+     "acs": 165,
+     "rounds": 166,
+     "agents": [
+      "sage",
+      "skye"
+     ]
+    }
+   },
+   {
+    "name": "russ",
+    "role": "initiator",
+    "rating": 84,
+    "stats": {
+     "r": 1.02,
+     "acs": 209,
+     "rounds": 166,
+     "agents": [
+      "sova",
+      "skye"
+     ]
+    }
+   },
+   {
+    "name": "Brave",
+    "role": "controller",
+    "rating": 84,
+    "stats": {
+     "r": 0.98,
+     "acs": 207,
+     "rounds": 166,
+     "agents": [
+      "astra",
+      "omen",
+      "viper"
+     ]
+    }
+   },
+   {
+    "name": "pAura",
+    "role": "sentinel",
+    "rating": 83,
+    "stats": {
+     "r": 0.97,
+     "acs": 188,
+     "rounds": 166,
+     "agents": [
+      "killjoy",
+      "cypher",
+      "viper"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "paper-rex-2021",
+  "team": "Paper Rex",
+  "tag": "PRX",
+  "year": 2021,
+  "region": "Pacific",
+  "color": "#a24bd6",
+  "events": [
+   "Masters Berlin 2021"
+  ],
+  "players": [
+   {
+    "name": "f0rsakeN",
+    "role": "duelist",
+    "rating": 81,
+    "stats": {
+     "r": 0.93,
+     "acs": 232,
+     "rounds": 110,
+     "agents": [
+      "jett",
+      "reyna"
+     ]
+    }
+   },
+   {
+    "name": "d4v41",
+    "role": "initiator",
+    "rating": 82,
+    "stats": {
+     "r": 0.92,
+     "acs": 194,
+     "rounds": 110,
+     "agents": [
+      "skye",
+      "sage",
+      "jett"
+     ]
+    }
+   },
+   {
+    "name": "Benkai",
+    "role": "sentinel",
+    "rating": 81,
+    "igl": true,
+    "stats": {
+     "r": 0.88,
+     "acs": 152,
+     "rounds": 110,
+     "agents": [
+      "killjoy",
+      "cypher"
+     ]
+    }
+   },
+   {
+    "name": "shiba",
+    "role": "initiator",
+    "rating": 79,
+    "stats": {
+     "r": 0.76,
+     "acs": 138,
+     "rounds": 110,
+     "agents": [
+      "sova",
+      "sage"
+     ]
+    }
+   },
+   {
+    "name": "mindfreak",
+    "role": "controller",
+    "rating": 80,
+    "stats": {
+     "r": 0.75,
+     "acs": 152,
+     "rounds": 110,
+     "agents": [
+      "astra",
+      "viper"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "sentinels-2021",
+  "team": "Sentinels",
+  "tag": "SEN",
+  "year": 2021,
+  "region": "Americas",
+  "color": "#ce0037",
+  "events": [
+   "Masters Reykjavík 2021",
+   "Masters Berlin 2021",
+   "Champions 2021"
+  ],
+  "titles": [
+   "Masters Reykjavík 2021"
+  ],
+  "players": [
+   {
+    "name": "TenZ",
+    "role": "duelist",
+    "rating": 90,
+    "stats": {
+     "r": 1.22,
+     "acs": 258,
+     "rounds": 643,
+     "agents": [
+      "jett",
+      "reyna",
+      "raze"
+     ]
+    }
+   },
+   {
+    "name": "ShahZaM",
+    "role": "initiator",
+    "rating": 88,
+    "igl": true,
+    "stats": {
+     "r": 1.13,
+     "acs": 224,
+     "rounds": 643,
+     "agents": [
+      "sova",
+      "jett",
+      "skye"
+     ]
+    }
+   },
+   {
+    "name": "SicK",
+    "role": "flex",
+    "rating": 86,
+    "stats": {
+     "r": 1.07,
+     "acs": 214,
+     "rounds": 643,
+     "agents": [
+      "skye",
+      "sage",
+      "phoenix"
+     ]
+    }
+   },
+   {
+    "name": "dapr",
+    "role": "sentinel",
+    "rating": 82,
+    "stats": {
+     "r": 0.92,
+     "acs": 180,
+     "rounds": 643,
+     "agents": [
+      "cypher",
+      "viper",
+      "sage"
+     ]
+    }
+   },
+   {
+    "name": "zombs",
+    "role": "controller",
+    "rating": 82,
+    "stats": {
+     "r": 0.9,
+     "acs": 161,
+     "rounds": 643,
+     "agents": [
+      "astra",
+      "viper"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "sharks-esports-2021",
+  "team": "Sharks Esports",
+  "tag": "SHK",
+  "year": 2021,
+  "region": "Americas",
+  "color": "hsl(18 55% 45%)",
+  "events": [
+   "Masters Reykjavík 2021"
+  ],
+  "players": [
+   {
+    "name": "gaabxx",
+    "role": "flex",
+    "rating": 83,
+    "stats": {
+     "r": 1.02,
+     "acs": 199,
+     "rounds": 91,
+     "agents": [
+      "viper",
+      "sage",
+      "raze"
+     ]
+    }
+   },
+   {
+    "name": "prozin",
+    "role": "duelist",
+    "rating": 81,
+    "stats": {
+     "r": 0.92,
+     "acs": 238,
+     "rounds": 91,
+     "agents": [
+      "raze",
+      "phoenix"
+     ]
+    }
+   },
+   {
+    "name": "deNaro",
+    "role": "initiator",
+    "rating": 80,
+    "stats": {
+     "r": 0.77,
+     "acs": 161,
+     "rounds": 91,
+     "agents": [
+      "sova"
+     ]
+    }
+   },
+   {
+    "name": "light",
+    "role": "controller",
+    "rating": 79,
+    "stats": {
+     "r": 0.69,
+     "acs": 126,
+     "rounds": 91,
+     "agents": [
+      "omen",
+      "brimstone"
+     ]
+    }
+   },
+   {
+    "name": "fra",
+    "role": "sentinel",
+    "rating": 78,
+    "stats": {
+     "r": 0.6,
+     "acs": 122,
+     "rounds": 91,
+     "agents": [
+      "killjoy",
+      "skye",
+      "sage"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "team-liquid-2021",
+  "team": "Team Liquid",
+  "tag": "TL",
+  "year": 2021,
+  "region": "EMEA",
+  "color": "#1e4f8a",
+  "events": [
+   "Masters Reykjavík 2021",
+   "Champions 2021"
+  ],
+  "players": [
+   {
+    "name": "ScreaM",
+    "role": "duelist",
+    "rating": 88,
+    "stats": {
+     "r": 1.2,
+     "acs": 257,
+     "rounds": 380,
+     "agents": [
+      "sage",
+      "reyna",
+      "jett"
+     ]
+    }
+   },
+   {
+    "name": "L1NK",
+    "role": "controller",
+    "rating": 87,
+    "stats": {
+     "r": 1.07,
+     "acs": 200,
+     "rounds": 380,
+     "agents": [
+      "astra",
+      "brimstone",
+      "omen"
+     ]
+    }
+   },
+   {
+    "name": "Jamppi",
+    "role": "flex",
+    "rating": 84,
+    "stats": {
+     "r": 1,
+     "acs": 208,
+     "rounds": 380,
+     "agents": [
+      "jett",
+      "sova",
+      "killjoy"
+     ]
+    }
+   },
+   {
+    "name": "soulcas",
+    "role": "initiator",
+    "rating": 83,
+    "stats": {
+     "r": 0.96,
+     "acs": 189,
+     "rounds": 380,
+     "agents": [
+      "sova",
+      "skye",
+      "kayo"
+     ]
+    }
+   },
+   {
+    "name": "Kryptix",
+    "role": "flex",
+    "rating": 81,
+    "stats": {
+     "r": 0.91,
+     "acs": 165,
+     "rounds": 193,
+     "agents": [
+      "viper",
+      "killjoy"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "team-secret-2021",
+  "team": "Team Secret",
+  "tag": "TS",
+  "year": 2021,
+  "region": "Pacific",
+  "color": "#6d6d6d",
+  "events": [
+   "Champions 2021"
+  ],
+  "players": [
+   {
+    "name": "dispenser",
+    "role": "sentinel",
+    "rating": 86,
+    "stats": {
+     "r": 1.14,
+     "acs": 214,
+     "rounds": 163,
+     "agents": [
+      "sage",
+      "cypher",
+      "killjoy"
+     ]
+    }
+   },
+   {
+    "name": "DubsteP",
+    "role": "duelist",
+    "rating": 84,
+    "stats": {
+     "r": 1.09,
+     "acs": 242,
+     "rounds": 163,
+     "agents": [
+      "jett"
+     ]
+    }
+   },
+   {
+    "name": "Witz",
+    "role": "initiator",
+    "rating": 83,
+    "stats": {
+     "r": 1.01,
+     "acs": 207,
+     "rounds": 163,
+     "agents": [
+      "reyna",
+      "skye",
+      "breach"
+     ]
+    }
+   },
+   {
+    "name": "BORKUM",
+    "role": "controller",
+    "rating": 83,
+    "stats": {
+     "r": 0.94,
+     "acs": 170,
+     "rounds": 163,
+     "agents": [
+      "viper",
+      "astra",
+      "omen"
+     ]
+    }
+   },
+   {
+    "name": "JessieVash",
+    "role": "initiator",
+    "rating": 82,
+    "stats": {
+     "r": 0.94,
+     "acs": 198,
+     "rounds": 163,
+     "agents": [
+      "sova",
+      "sage"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "team-vikings-2021",
+  "team": "Team Vikings",
+  "tag": "VKS",
+  "year": 2021,
+  "region": "Americas",
+  "color": "#1f8a4c",
+  "events": [
+   "Masters Reykjavík 2021"
+  ],
+  "players": [
+   {
+    "name": "Sacy",
+    "role": "initiator",
+    "rating": 86,
+    "stats": {
+     "r": 1.15,
+     "acs": 231,
+     "rounds": 128,
+     "agents": [
+      "sova"
+     ]
+    }
+   },
+   {
+    "name": "saadhak",
+    "role": "sentinel",
+    "rating": 82,
+    "igl": true,
+    "stats": {
+     "r": 0.9,
+     "acs": 190,
+     "rounds": 128,
+     "agents": [
+      "killjoy",
+      "cypher"
+     ]
+    }
+   },
+   {
+    "name": "sutecas",
+    "role": "controller",
+    "rating": 81,
+    "stats": {
+     "r": 0.81,
+     "acs": 182,
+     "rounds": 128,
+     "agents": [
+      "omen",
+      "astra"
+     ]
+    }
+   },
+   {
+    "name": "gtn",
+    "role": "duelist",
+    "rating": 78,
+    "stats": {
+     "r": 0.76,
+     "acs": 163,
+     "rounds": 128,
+     "agents": [
+      "raze",
+      "yoru"
+     ]
+    }
+   },
+   {
+    "name": "frz",
+    "role": "duelist",
+    "rating": 77,
+    "stats": {
+     "r": 0.69,
+     "acs": 155,
+     "rounds": 128,
+     "agents": [
+      "jett",
+      "phoenix"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "version1-2021",
+  "team": "Version1",
+  "tag": "V1",
+  "year": 2021,
+  "region": "Americas",
+  "color": "hsl(129 55% 45%)",
+  "events": [
+   "Masters Reykjavík 2021"
+  ],
+  "players": [
+   {
+    "name": "Zellsis",
+    "role": "sentinel",
+    "rating": 85,
+    "stats": {
+     "r": 1.09,
+     "acs": 224,
+     "rounds": 233,
+     "agents": [
+      "killjoy",
+      "phoenix"
+     ]
+    }
+   },
+   {
+    "name": "effys",
+    "role": "initiator",
+    "rating": 85,
+    "stats": {
+     "r": 1.06,
+     "acs": 190,
+     "rounds": 233,
+     "agents": [
+      "sova",
+      "sage"
+     ]
+    }
+   },
+   {
+    "name": "penny",
+    "role": "duelist",
+    "rating": 83,
+    "stats": {
+     "r": 1.03,
+     "acs": 225,
+     "rounds": 233,
+     "agents": [
+      "jett"
+     ]
+    }
+   },
+   {
+    "name": "vanity",
+    "role": "controller",
+    "rating": 82,
+    "stats": {
+     "r": 0.88,
+     "acs": 200,
+     "rounds": 233,
+     "agents": [
+      "astra",
+      "omen"
+     ]
+    }
+   },
+   {
+    "name": "jammyz",
+    "role": "controller",
+    "rating": 81,
+    "stats": {
+     "r": 0.86,
+     "acs": 177,
+     "rounds": 233,
+     "agents": [
+      "viper",
+      "killjoy"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "vision-strikers-2021",
+  "team": "Vision Strikers",
+  "tag": "VS",
+  "year": 2021,
+  "region": "Pacific",
+  "color": "#2c6fd1",
+  "events": [
+   "Masters Berlin 2021",
+   "Champions 2021"
+  ],
+  "players": [
+   {
+    "name": "MaKo",
+    "role": "controller",
+    "rating": 87,
+    "stats": {
+     "r": 1.11,
+     "acs": 196,
+     "rounds": 314,
+     "agents": [
+      "astra",
+      "viper"
+     ]
+    }
+   },
+   {
+    "name": "stax",
+    "role": "initiator",
+    "rating": 85,
+    "igl": true,
+    "stats": {
+     "r": 1.04,
+     "acs": 186,
+     "rounds": 314,
+     "agents": [
+      "breach",
+      "skye",
+      "sage"
+     ]
+    }
+   },
+   {
+    "name": "BuZz",
+    "role": "duelist",
+    "rating": 84,
+    "stats": {
+     "r": 1.06,
+     "acs": 237,
+     "rounds": 314,
+     "agents": [
+      "jett",
+      "raze"
+     ]
+    }
+   },
+   {
+    "name": "Rb",
+    "role": "initiator",
+    "rating": 84,
+    "stats": {
+     "r": 1.01,
+     "acs": 182,
+     "rounds": 314,
+     "agents": [
+      "sova",
+      "skye",
+      "sage"
+     ]
+    }
+   },
+   {
+    "name": "k1Ng",
+    "role": "sentinel",
+    "rating": 81,
+    "stats": {
+     "r": 0.91,
+     "acs": 181,
+     "rounds": 276,
+     "agents": [
+      "killjoy",
+      "cypher",
+      "astra"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "x10-esports-2021",
+  "team": "X10 Esports",
+  "tag": "X10",
+  "year": 2021,
+  "region": "Pacific",
+  "color": "#d44b8a",
+  "events": [
+   "Masters Reykjavík 2021",
+   "Champions 2021"
+  ],
+  "players": [
+   {
+    "name": "Patiphan",
+    "role": "duelist",
+    "rating": 86,
+    "stats": {
+     "r": 1.11,
+     "acs": 242,
+     "rounds": 337,
+     "agents": [
+      "jett",
+      "viper",
+      "reyna"
+     ]
+    }
+   },
+   {
+    "name": "foxz",
+    "role": "initiator",
+    "rating": 84,
+    "stats": {
+     "r": 1.02,
+     "acs": 211,
+     "rounds": 337,
+     "agents": [
+      "sova",
+      "skye",
+      "jett"
+     ]
+    }
+   },
+   {
+    "name": "sScary",
+    "role": "controller",
+    "rating": 82,
+    "stats": {
+     "r": 0.92,
+     "acs": 168,
+     "rounds": 337,
+     "agents": [
+      "astra",
+      "viper"
+     ]
+    }
+   },
+   {
+    "name": "Sushiboys",
+    "role": "sentinel",
+    "rating": 84,
+    "stats": {
+     "r": 1.03,
+     "acs": 207,
+     "rounds": 337,
+     "agents": [
+      "killjoy",
+      "cypher",
+      "jett"
+     ]
+    }
+   },
+   {
+    "name": "Crws",
+    "role": "initiator",
+    "rating": 80,
+    "stats": {
+     "r": 0.88,
+     "acs": 177,
+     "rounds": 337,
+     "agents": [
+      "breach",
+      "skye",
+      "kayo"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "zeta-division-2021",
+  "team": "ZETA DIVISION",
+  "tag": "ZETA",
+  "year": 2021,
+  "region": "Pacific",
+  "color": "#8a8f98",
+  "events": [
+   "Masters Berlin 2021"
+  ],
+  "players": [
+   {
+    "name": "Laz",
+    "role": "initiator",
+    "rating": 86,
+    "stats": {
+     "r": 1.18,
+     "acs": 250,
+     "rounds": 92,
+     "agents": [
+      "skye",
+      "sova",
+      "cypher"
+     ]
+    }
+   },
+   {
+    "name": "takej",
+    "role": "flex",
+    "rating": 84,
+    "stats": {
+     "r": 1.04,
+     "acs": 212,
+     "rounds": 92,
+     "agents": [
+      "reyna",
+      "sage",
+      "skye"
+     ]
+    }
+   },
+   {
+    "name": "crow",
+    "role": "initiator",
+    "rating": 82,
+    "stats": {
+     "r": 0.9,
+     "acs": 166,
+     "rounds": 92,
+     "agents": [
+      "breach",
+      "viper",
+      "sova"
+     ]
+    }
+   },
+   {
+    "name": "Reita",
+    "role": "duelist",
+    "rating": 76,
+    "stats": {
+     "r": 0.57,
+     "acs": 152,
+     "rounds": 92,
+     "agents": [
+      "jett"
+     ]
+    }
+   },
+   {
+    "name": "makiba",
+    "role": "controller",
+    "rating": 78,
+    "stats": {
+     "r": 0.51,
+     "acs": 111,
+     "rounds": 57,
+     "agents": [
+      "astra",
+      "viper"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "100-thieves-2022",
+  "team": "100 Thieves",
+  "tag": "100T",
+  "year": 2022,
+  "region": "Americas",
+  "color": "#c8102e",
+  "events": [
+   "Champions 2022"
+  ],
+  "players": [
+   {
+    "name": "Will",
+    "role": "flex",
+    "rating": 86,
+    "stats": {
+     "r": 1.13,
+     "acs": 246,
+     "rounds": 157,
+     "agents": [
+      "raze",
+      "chamber",
+      "jett"
+     ]
+    }
+   },
+   {
+    "name": "bang",
+    "role": "controller",
+    "rating": 86,
+    "stats": {
+     "r": 1.11,
+     "acs": 201,
+     "rounds": 157,
+     "agents": [
+      "brimstone",
+      "omen",
+      "astra"
+     ]
+    }
+   },
+   {
+    "name": "stellar",
+    "role": "flex",
+    "rating": 81,
+    "stats": {
+     "r": 0.88,
+     "acs": 167,
+     "rounds": 157,
+     "agents": [
+      "viper",
+      "sage",
+      "cypher"
+     ]
+    }
+   },
+   {
+    "name": "Derrek",
+    "role": "initiator",
+    "rating": 81,
+    "stats": {
+     "r": 0.86,
+     "acs": 169,
+     "rounds": 157,
+     "agents": [
+      "fade",
+      "sova",
+      "breach"
+     ]
+    }
+   },
+   {
+    "name": "Asuna",
+    "role": "initiator",
+    "rating": 79,
+    "stats": {
+     "r": 0.77,
+     "acs": 182,
+     "rounds": 157,
+     "agents": [
+      "skye",
+      "kayo",
+      "sage"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "boom-esports-2022",
+  "team": "BOOM Esports",
+  "tag": "BME",
+  "year": 2022,
+  "region": "Pacific",
+  "color": "#e33b2e",
+  "events": [
+   "Champions 2022"
+  ],
+  "players": [
+   {
+    "name": "xffero",
+    "role": "flex",
+    "rating": 85,
+    "stats": {
+     "r": 1.06,
+     "acs": 215,
+     "rounds": 131,
+     "agents": [
+      "breach",
+      "viper",
+      "astra"
+     ]
+    }
+   },
+   {
+    "name": "fl1pzjder",
+    "role": "flex",
+    "rating": 84,
+    "stats": {
+     "r": 1.01,
+     "acs": 191,
+     "rounds": 131,
+     "agents": [
+      "chamber",
+      "viper",
+      "kayo"
+     ]
+    }
+   },
+   {
+    "name": "blaZek1ng",
+    "role": "initiator",
+    "rating": 82,
+    "stats": {
+     "r": 0.91,
+     "acs": 172,
+     "rounds": 131,
+     "agents": [
+      "brimstone",
+      "fade",
+      "sova"
+     ]
+    }
+   },
+   {
+    "name": "Famouz",
+    "role": "flex",
+    "rating": 79,
+    "stats": {
+     "r": 0.8,
+     "acs": 173,
+     "rounds": 131,
+     "agents": [
+      "chamber",
+      "raze",
+      "kayo"
+     ]
+    }
+   },
+   {
+    "name": "BerserX",
+    "role": "duelist",
+    "rating": 76,
+    "stats": {
+     "r": 0.66,
+     "acs": 163,
+     "rounds": 131,
+     "agents": [
+      "neon",
+      "jett",
+      "skye"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "drx-2022",
+  "team": "DRX",
+  "tag": "DRX",
+  "year": 2022,
+  "region": "Pacific",
+  "color": "#2c6fd1",
+  "events": [
+   "Masters Reykjavík 2022",
+   "Masters Copenhagen 2022",
+   "Champions 2022"
+  ],
+  "players": [
+   {
+    "name": "MaKo",
+    "role": "controller",
+    "rating": 91,
+    "stats": {
+     "r": 1.18,
+     "acs": 219,
+     "rounds": 940,
+     "agents": [
+      "viper",
+      "astra",
+      "omen"
+     ]
+    }
+   },
+   {
+    "name": "stax",
+    "role": "initiator",
+    "rating": 85,
+    "igl": true,
+    "stats": {
+     "r": 1.04,
+     "acs": 191,
+     "rounds": 940,
+     "agents": [
+      "skye",
+      "breach",
+      "kayo"
+     ]
+    }
+   },
+   {
+    "name": "Zest",
+    "role": "initiator",
+    "rating": 83,
+    "stats": {
+     "r": 0.98,
+     "acs": 188,
+     "rounds": 940,
+     "agents": [
+      "sova",
+      "fade",
+      "sage"
+     ]
+    }
+   },
+   {
+    "name": "BuZz",
+    "role": "flex",
+    "rating": 85,
+    "stats": {
+     "r": 1.03,
+     "acs": 220,
+     "rounds": 940,
+     "agents": [
+      "jett",
+      "chamber",
+      "killjoy"
+     ]
+    }
+   },
+   {
+    "name": "Rb",
+    "role": "flex",
+    "rating": 80,
+    "stats": {
+     "r": 0.9,
+     "acs": 197,
+     "rounds": 940,
+     "agents": [
+      "jett",
+      "kayo",
+      "killjoy"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "edward-gaming-2022",
+  "team": "EDward Gaming",
+  "tag": "EDG",
+  "year": 2022,
+  "region": "China",
+  "color": "#6b6f75",
+  "events": [
+   "Champions 2022"
+  ],
+  "players": [
+   {
+    "name": "ZmjjKK",
+    "role": "sentinel",
+    "rating": 84,
+    "stats": {
+     "r": 1.06,
+     "acs": 245,
+     "rounds": 107,
+     "agents": [
+      "chamber",
+      "raze"
+     ]
+    }
+   },
+   {
+    "name": "CHICHOO",
+    "role": "controller",
+    "rating": 85,
+    "stats": {
+     "r": 1.06,
+     "acs": 177,
+     "rounds": 107,
+     "agents": [
+      "viper",
+      "sage",
+      "omen"
+     ]
+    }
+   },
+   {
+    "name": "Haodong",
+    "role": "flex",
+    "rating": 80,
+    "stats": {
+     "r": 0.82,
+     "acs": 174,
+     "rounds": 107,
+     "agents": [
+      "breach",
+      "astra",
+      "viper"
+     ]
+    }
+   },
+   {
+    "name": "nobody",
+    "role": "initiator",
+    "rating": 80,
+    "stats": {
+     "r": 0.79,
+     "acs": 165,
+     "rounds": 107,
+     "agents": [
+      "fade",
+      "sova"
+     ]
+    }
+   },
+   {
+    "name": "Smoggy",
+    "role": "duelist",
+    "rating": 83,
+    "stats": {
+     "r": 1.02,
+     "acs": 222,
+     "rounds": 63,
+     "agents": [
+      "jett",
+      "kayo"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "fnatic-2022",
+  "team": "Fnatic",
+  "tag": "FNC",
+  "year": 2022,
+  "region": "EMEA",
+  "color": "#ff5900",
+  "events": [
+   "Masters Reykjavík 2022",
+   "Masters Copenhagen 2022",
+   "Champions 2022"
+  ],
+  "players": [
+   {
+    "name": "Enzo",
+    "role": "initiator",
+    "rating": 84,
+    "stats": {
+     "r": 0.99,
+     "acs": 173,
+     "rounds": 638,
+     "agents": [
+      "fade",
+      "sova",
+      "viper"
+     ]
+    }
+   },
+   {
+    "name": "Mistic",
+    "role": "initiator",
+    "rating": 83,
+    "stats": {
+     "r": 0.96,
+     "acs": 178,
+     "rounds": 638,
+     "agents": [
+      "skye",
+      "breach",
+      "kayo"
+     ]
+    }
+   },
+   {
+    "name": "Boaster",
+    "role": "controller",
+    "rating": 83,
+    "igl": true,
+    "stats": {
+     "r": 0.92,
+     "acs": 181,
+     "rounds": 638,
+     "agents": [
+      "omen",
+      "brimstone",
+      "astra"
+     ]
+    }
+   },
+   {
+    "name": "Alfajer",
+    "role": "duelist",
+    "rating": 86,
+    "stats": {
+     "r": 1.11,
+     "acs": 237,
+     "rounds": 553,
+     "agents": [
+      "raze",
+      "neon",
+      "killjoy"
+     ]
+    }
+   },
+   {
+    "name": "Derke",
+    "role": "sentinel",
+    "rating": 88,
+    "stats": {
+     "r": 1.16,
+     "acs": 245,
+     "rounds": 553,
+     "agents": [
+      "chamber",
+      "raze",
+      "jett"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "funplus-phoenix-2022",
+  "team": "FunPlus Phoenix",
+  "tag": "FPX",
+  "year": 2022,
+  "region": "EMEA",
+  "color": "#e8382f",
+  "events": [
+   "Masters Copenhagen 2022",
+   "Champions 2022"
+  ],
+  "titles": [
+   "Masters Copenhagen 2022"
+  ],
+  "players": [
+   {
+    "name": "Shao",
+    "role": "initiator",
+    "rating": 90,
+    "stats": {
+     "r": 1.18,
+     "acs": 209,
+     "rounds": 911,
+     "agents": [
+      "fade",
+      "sage",
+      "sova"
+     ]
+    }
+   },
+   {
+    "name": "ardiis",
+    "role": "sentinel",
+    "rating": 87,
+    "stats": {
+     "r": 1.11,
+     "acs": 232,
+     "rounds": 911,
+     "agents": [
+      "chamber",
+      "kayo",
+      "jett"
+     ]
+    }
+   },
+   {
+    "name": "Zyppan",
+    "role": "flex",
+    "rating": 86,
+    "stats": {
+     "r": 1.04,
+     "acs": 223,
+     "rounds": 911,
+     "agents": [
+      "raze",
+      "kayo",
+      "skye"
+     ]
+    }
+   },
+   {
+    "name": "ANGE1",
+    "role": "controller",
+    "rating": 78,
+    "igl": true,
+    "stats": {
+     "r": 0.76,
+     "acs": 167,
+     "rounds": 911,
+     "agents": [
+      "omen",
+      "fade",
+      "brimstone"
+     ]
+    }
+   },
+   {
+    "name": "SUYGETSU",
+    "role": "controller",
+    "rating": 89,
+    "stats": {
+     "r": 1.13,
+     "acs": 214,
+     "rounds": 697,
+     "agents": [
+      "viper",
+      "sage",
+      "cypher"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "furia-2022",
+  "team": "FURIA",
+  "tag": "FUR",
+  "year": 2022,
+  "region": "Americas",
+  "color": "#8a8f98",
+  "events": [
+   "Champions 2022"
+  ],
+  "players": [
+   {
+    "name": "dgzin",
+    "role": "sentinel",
+    "rating": 83,
+    "stats": {
+     "r": 1.02,
+     "acs": 225,
+     "rounds": 113,
+     "agents": [
+      "chamber",
+      "jett",
+      "kayo"
+     ]
+    }
+   },
+   {
+    "name": "nzr",
+    "role": "initiator",
+    "rating": 83,
+    "stats": {
+     "r": 0.99,
+     "acs": 190,
+     "rounds": 113,
+     "agents": [
+      "sova",
+      "fade"
+     ]
+    }
+   },
+   {
+    "name": "qck",
+    "role": "sentinel",
+    "rating": 83,
+    "stats": {
+     "r": 0.98,
+     "acs": 196,
+     "rounds": 113,
+     "agents": [
+      "killjoy",
+      "raze",
+      "sage"
+     ]
+    }
+   },
+   {
+    "name": "Khalil",
+    "role": "controller",
+    "rating": 80,
+    "stats": {
+     "r": 0.77,
+     "acs": 160,
+     "rounds": 113,
+     "agents": [
+      "omen",
+      "viper"
+     ]
+    }
+   },
+   {
+    "name": "mazin",
+    "role": "initiator",
+    "rating": 78,
+    "stats": {
+     "r": 0.7,
+     "acs": 159,
+     "rounds": 113,
+     "agents": [
+      "kayo",
+      "breach",
+      "jett"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "g2-esports-2022",
+  "team": "G2 Esports",
+  "tag": "G2",
+  "year": 2022,
+  "region": "EMEA",
+  "color": "#e5322d",
+  "events": [
+   "Masters Reykjavík 2022"
+  ],
+  "players": [
+   {
+    "name": "hoody",
+    "role": "flex",
+    "rating": 86,
+    "stats": {
+     "r": 1.15,
+     "acs": 241,
+     "rounds": 128,
+     "agents": [
+      "sage",
+      "skye",
+      "sova"
+     ]
+    }
+   },
+   {
+    "name": "Mixwell",
+    "role": "sentinel",
+    "rating": 84,
+    "stats": {
+     "r": 1.05,
+     "acs": 220,
+     "rounds": 128,
+     "agents": [
+      "chamber",
+      "jett"
+     ]
+    }
+   },
+   {
+    "name": "nukkye",
+    "role": "duelist",
+    "rating": 81,
+    "stats": {
+     "r": 0.9,
+     "acs": 211,
+     "rounds": 128,
+     "agents": [
+      "raze",
+      "sova",
+      "jett"
+     ]
+    }
+   },
+   {
+    "name": "AvovA",
+    "role": "controller",
+    "rating": 81,
+    "stats": {
+     "r": 0.83,
+     "acs": 168,
+     "rounds": 128,
+     "agents": [
+      "omen",
+      "kayo"
+     ]
+    }
+   },
+   {
+    "name": "Meddo",
+    "role": "flex",
+    "rating": 78,
+    "stats": {
+     "r": 0.73,
+     "acs": 150,
+     "rounds": 128,
+     "agents": [
+      "viper",
+      "breach",
+      "cypher"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "guild-esports-2022",
+  "team": "Guild Esports",
+  "tag": "GLD",
+  "year": 2022,
+  "region": "EMEA",
+  "color": "hsl(223 55% 45%)",
+  "events": [
+   "Masters Copenhagen 2022"
+  ],
+  "players": [
+   {
+    "name": "Sayf",
+    "role": "sentinel",
+    "rating": 88,
+    "stats": {
+     "r": 1.22,
+     "acs": 253,
+     "rounds": 229,
+     "agents": [
+      "chamber",
+      "skye",
+      "jett"
+     ]
+    }
+   },
+   {
+    "name": "Leo",
+    "role": "initiator",
+    "rating": 87,
+    "stats": {
+     "r": 1.16,
+     "acs": 217,
+     "rounds": 229,
+     "agents": [
+      "fade",
+      "breach",
+      "sova"
+     ]
+    }
+   },
+   {
+    "name": "trexx",
+    "role": "duelist",
+    "rating": 86,
+    "stats": {
+     "r": 1.16,
+     "acs": 240,
+     "rounds": 229,
+     "agents": [
+      "raze",
+      "kayo",
+      "cypher"
+     ]
+    }
+   },
+   {
+    "name": "koldamenta",
+    "role": "controller",
+    "rating": 84,
+    "stats": {
+     "r": 1,
+     "acs": 189,
+     "rounds": 229,
+     "agents": [
+      "astra",
+      "viper",
+      "brimstone"
+     ]
+    }
+   },
+   {
+    "name": "Russ",
+    "role": "flex",
+    "rating": 75,
+    "stats": {
+     "r": 0.66,
+     "acs": 147,
+     "rounds": 229,
+     "agents": [
+      "sage",
+      "kayo",
+      "viper"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "kru-esports-2022",
+  "team": "KRÜ Esports",
+  "tag": "KRÜ",
+  "year": 2022,
+  "region": "Americas",
+  "color": "#e6007e",
+  "events": [
+   "Masters Reykjavík 2022",
+   "Masters Copenhagen 2022",
+   "Champions 2022"
+  ],
+  "players": [
+   {
+    "name": "NagZ",
+    "role": "sentinel",
+    "rating": 83,
+    "stats": {
+     "r": 0.98,
+     "acs": 195,
+     "rounds": 415,
+     "agents": [
+      "chamber",
+      "jett",
+      "sage"
+     ]
+    }
+   },
+   {
+    "name": "keznit",
+    "role": "duelist",
+    "rating": 84,
+    "stats": {
+     "r": 1.06,
+     "acs": 230,
+     "rounds": 415,
+     "agents": [
+      "raze",
+      "kayo",
+      "jett"
+     ]
+    }
+   },
+   {
+    "name": "Klaus",
+    "role": "initiator",
+    "rating": 80,
+    "stats": {
+     "r": 0.85,
+     "acs": 171,
+     "rounds": 415,
+     "agents": [
+      "viper",
+      "breach",
+      "sova"
+     ]
+    }
+   },
+   {
+    "name": "delz1k",
+    "role": "controller",
+    "rating": 81,
+    "stats": {
+     "r": 0.86,
+     "acs": 165,
+     "rounds": 415,
+     "agents": [
+      "omen",
+      "brimstone",
+      "viper"
+     ]
+    }
+   },
+   {
+    "name": "Mazino",
+    "role": "flex",
+    "rating": 83,
+    "stats": {
+     "r": 0.96,
+     "acs": 206,
+     "rounds": 415,
+     "agents": [
+      "sage",
+      "skye",
+      "fade"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "leviatan-2022",
+  "team": "Leviatán",
+  "tag": "LEV",
+  "year": 2022,
+  "region": "Americas",
+  "color": "#2a9fd6",
+  "events": [
+   "Masters Copenhagen 2022",
+   "Champions 2022"
+  ],
+  "players": [
+   {
+    "name": "Tacolilla",
+    "role": "sentinel",
+    "rating": 85,
+    "stats": {
+     "r": 1.04,
+     "acs": 198,
+     "rounds": 401,
+     "agents": [
+      "chamber",
+      "skye"
+     ]
+    }
+   },
+   {
+    "name": "Melser",
+    "role": "controller",
+    "rating": 85,
+    "stats": {
+     "r": 1.02,
+     "acs": 189,
+     "rounds": 401,
+     "agents": [
+      "astra",
+      "omen",
+      "brimstone"
+     ]
+    }
+   },
+   {
+    "name": "adverso",
+    "role": "initiator",
+    "rating": 82,
+    "stats": {
+     "r": 0.94,
+     "acs": 200,
+     "rounds": 401,
+     "agents": [
+      "sova",
+      "breach",
+      "viper"
+     ]
+    }
+   },
+   {
+    "name": "Shyy",
+    "role": "initiator",
+    "rating": 83,
+    "stats": {
+     "r": 0.97,
+     "acs": 178,
+     "rounds": 401,
+     "agents": [
+      "fade",
+      "kayo",
+      "skye"
+     ]
+    }
+   },
+   {
+    "name": "kiNgg",
+    "role": "flex",
+    "rating": 85,
+    "igl": true,
+    "stats": {
+     "r": 1.04,
+     "acs": 223,
+     "rounds": 401,
+     "agents": [
+      "raze",
+      "kayo",
+      "neon"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "loud-2022",
+  "team": "LOUD",
+  "tag": "LOUD",
+  "year": 2022,
+  "region": "Americas",
+  "color": "#13d34e",
+  "events": [
+   "Masters Reykjavík 2022",
+   "Masters Copenhagen 2022",
+   "Champions 2022"
+  ],
+  "titles": [
+   "Champions 2022"
+  ],
+  "players": [
+   {
+    "name": "aspas",
+    "role": "duelist",
+    "rating": 85,
+    "stats": {
+     "r": 1.06,
+     "acs": 229,
+     "rounds": 742,
+     "agents": [
+      "jett",
+      "raze",
+      "chamber"
+     ]
+    }
+   },
+   {
+    "name": "Sacy",
+    "role": "initiator",
+    "rating": 86,
+    "stats": {
+     "r": 1.07,
+     "acs": 190,
+     "rounds": 742,
+     "agents": [
+      "sova",
+      "fade",
+      "breach"
+     ]
+    }
+   },
+   {
+    "name": "Less",
+    "role": "flex",
+    "rating": 86,
+    "stats": {
+     "r": 1.05,
+     "acs": 208,
+     "rounds": 742,
+     "agents": [
+      "viper",
+      "killjoy",
+      "chamber"
+     ]
+    }
+   },
+   {
+    "name": "pANcada",
+    "role": "controller",
+    "rating": 88,
+    "stats": {
+     "r": 1.08,
+     "acs": 199,
+     "rounds": 742,
+     "agents": [
+      "omen",
+      "brimstone",
+      "sage"
+     ]
+    }
+   },
+   {
+    "name": "saadhak",
+    "role": "initiator",
+    "rating": 83,
+    "igl": true,
+    "stats": {
+     "r": 0.98,
+     "acs": 199,
+     "rounds": 742,
+     "agents": [
+      "kayo",
+      "breach",
+      "skye"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "ninjas-in-pyjamas-2022",
+  "team": "Ninjas In Pyjamas",
+  "tag": "NIP",
+  "year": 2022,
+  "region": "Americas",
+  "color": "hsl(227 55% 45%)",
+  "events": [
+   "Masters Reykjavík 2022"
+  ],
+  "players": [
+   {
+    "name": "xand",
+    "role": "duelist",
+    "rating": 85,
+    "stats": {
+     "r": 1.13,
+     "acs": 238,
+     "rounds": 147,
+     "agents": [
+      "jett",
+      "raze",
+      "kayo"
+     ]
+    }
+   },
+   {
+    "name": "cauanzin",
+    "role": "initiator",
+    "rating": 84,
+    "stats": {
+     "r": 1.04,
+     "acs": 209,
+     "rounds": 147,
+     "agents": [
+      "sova",
+      "sage",
+      "kayo"
+     ]
+    }
+   },
+   {
+    "name": "bnj",
+    "role": "controller",
+    "rating": 83,
+    "stats": {
+     "r": 0.96,
+     "acs": 161,
+     "rounds": 147,
+     "agents": [
+      "omen",
+      "viper",
+      "brimstone"
+     ]
+    }
+   },
+   {
+    "name": "bezn1",
+    "role": "sentinel",
+    "rating": 81,
+    "stats": {
+     "r": 0.89,
+     "acs": 195,
+     "rounds": 147,
+     "agents": [
+      "cypher",
+      "sage",
+      "killjoy"
+     ]
+    }
+   },
+   {
+    "name": "Jonn",
+    "role": "duelist",
+    "rating": 79,
+    "stats": {
+     "r": 0.83,
+     "acs": 181,
+     "rounds": 147,
+     "agents": [
+      "jett",
+      "reyna",
+      "sage"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "northeption-2022",
+  "team": "NORTHEPTION",
+  "tag": "NTH",
+  "year": 2022,
+  "region": "Pacific",
+  "color": "hsl(204 55% 45%)",
+  "events": [
+   "Masters Copenhagen 2022"
+  ],
+  "players": [
+   {
+    "name": "Meteor",
+    "role": "flex",
+    "rating": 86,
+    "stats": {
+     "r": 1.11,
+     "acs": 235,
+     "rounds": 150,
+     "agents": [
+      "jett",
+      "chamber",
+      "neon"
+     ]
+    }
+   },
+   {
+    "name": "JoxJo",
+    "role": "initiator",
+    "rating": 83,
+    "stats": {
+     "r": 1,
+     "acs": 191,
+     "rounds": 150,
+     "agents": [
+      "breach",
+      "fade",
+      "skye"
+     ]
+    }
+   },
+   {
+    "name": "xnfri",
+    "role": "flex",
+    "rating": 80,
+    "stats": {
+     "r": 0.85,
+     "acs": 181,
+     "rounds": 150,
+     "agents": [
+      "kayo",
+      "chamber",
+      "raze"
+     ]
+    }
+   },
+   {
+    "name": "Derialy",
+    "role": "sentinel",
+    "rating": 80,
+    "stats": {
+     "r": 0.79,
+     "acs": 169,
+     "rounds": 150,
+     "agents": [
+      "killjoy",
+      "brimstone",
+      "sage"
+     ]
+    }
+   },
+   {
+    "name": "BlackWiz",
+    "role": "controller",
+    "rating": 79,
+    "stats": {
+     "r": 0.72,
+     "acs": 158,
+     "rounds": 150,
+     "agents": [
+      "astra",
+      "omen",
+      "fade"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "optic-gaming-2022",
+  "team": "OpTic Gaming",
+  "tag": "OPT",
+  "year": 2022,
+  "region": "Americas",
+  "color": "#5ab031",
+  "events": [
+   "Masters Reykjavík 2022",
+   "Masters Copenhagen 2022",
+   "Champions 2022"
+  ],
+  "titles": [
+   "Masters Reykjavík 2022"
+  ],
+  "players": [
+   {
+    "name": "yay",
+    "role": "sentinel",
+    "rating": 91,
+    "stats": {
+     "r": 1.22,
+     "acs": 249,
+     "rounds": 1353,
+     "agents": [
+      "chamber",
+      "jett"
+     ]
+    }
+   },
+   {
+    "name": "Marved",
+    "role": "controller",
+    "rating": 87,
+    "stats": {
+     "r": 1.06,
+     "acs": 210,
+     "rounds": 1353,
+     "agents": [
+      "brimstone",
+      "omen",
+      "astra"
+     ]
+    }
+   },
+   {
+    "name": "crashies",
+    "role": "initiator",
+    "rating": 85,
+    "stats": {
+     "r": 1.02,
+     "acs": 191,
+     "rounds": 1353,
+     "agents": [
+      "sova",
+      "skye",
+      "kayo"
+     ]
+    }
+   },
+   {
+    "name": "Victor",
+    "role": "duelist",
+    "rating": 81,
+    "stats": {
+     "r": 0.97,
+     "acs": 207,
+     "rounds": 1353,
+     "agents": [
+      "kayo",
+      "neon",
+      "raze"
+     ]
+    }
+   },
+   {
+    "name": "FiNESSE",
+    "role": "flex",
+    "rating": 78,
+    "igl": true,
+    "stats": {
+     "r": 0.84,
+     "acs": 162,
+     "rounds": 1353,
+     "agents": [
+      "viper",
+      "breach",
+      "killjoy"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "paper-rex-2022",
+  "team": "Paper Rex",
+  "tag": "PRX",
+  "year": 2022,
+  "region": "Pacific",
+  "color": "#a24bd6",
+  "events": [
+   "Masters Reykjavík 2022",
+   "Masters Copenhagen 2022",
+   "Champions 2022"
+  ],
+  "players": [
+   {
+    "name": "f0rsakeN",
+    "role": "duelist",
+    "rating": 83,
+    "stats": {
+     "r": 1.01,
+     "acs": 232,
+     "rounds": 627,
+     "agents": [
+      "jett",
+      "chamber",
+      "yoru"
+     ]
+    }
+   },
+   {
+    "name": "Jinggg",
+    "role": "duelist",
+    "rating": 83,
+    "stats": {
+     "r": 1.02,
+     "acs": 251,
+     "rounds": 627,
+     "agents": [
+      "raze",
+      "reyna",
+      "sage"
+     ]
+    }
+   },
+   {
+    "name": "Benkai",
+    "role": "initiator",
+    "rating": 83,
+    "igl": true,
+    "stats": {
+     "r": 0.97,
+     "acs": 172,
+     "rounds": 627,
+     "agents": [
+      "cypher",
+      "fade",
+      "breach"
+     ]
+    }
+   },
+   {
+    "name": "d4v41",
+    "role": "initiator",
+    "rating": 84,
+    "stats": {
+     "r": 1.02,
+     "acs": 189,
+     "rounds": 627,
+     "agents": [
+      "fade",
+      "skye",
+      "sage"
+     ]
+    }
+   },
+   {
+    "name": "mindfreak",
+    "role": "controller",
+    "rating": 84,
+    "stats": {
+     "r": 0.97,
+     "acs": 176,
+     "rounds": 627,
+     "agents": [
+      "astra",
+      "omen",
+      "brimstone"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "team-liquid-2022",
+  "team": "Team Liquid",
+  "tag": "TL",
+  "year": 2022,
+  "region": "EMEA",
+  "color": "#1e4f8a",
+  "events": [
+   "Masters Reykjavík 2022",
+   "Champions 2022"
+  ],
+  "players": [
+   {
+    "name": "ScreaM",
+    "role": "duelist",
+    "rating": 87,
+    "stats": {
+     "r": 1.15,
+     "acs": 239,
+     "rounds": 500,
+     "agents": [
+      "jett",
+      "raze",
+      "phoenix"
+     ]
+    }
+   },
+   {
+    "name": "Jamppi",
+    "role": "flex",
+    "rating": 87,
+    "stats": {
+     "r": 1.08,
+     "acs": 228,
+     "rounds": 500,
+     "agents": [
+      "chamber",
+      "breach",
+      "jett"
+     ]
+    }
+   },
+   {
+    "name": "Nivera",
+    "role": "flex",
+    "rating": 83,
+    "stats": {
+     "r": 0.98,
+     "acs": 188,
+     "rounds": 500,
+     "agents": [
+      "viper",
+      "killjoy",
+      "chamber"
+     ]
+    }
+   },
+   {
+    "name": "soulcas",
+    "role": "initiator",
+    "rating": 81,
+    "stats": {
+     "r": 0.89,
+     "acs": 185,
+     "rounds": 500,
+     "agents": [
+      "fade",
+      "sova",
+      "skye"
+     ]
+    }
+   },
+   {
+    "name": "dimasick",
+    "role": "controller",
+    "rating": 82,
+    "stats": {
+     "r": 0.9,
+     "acs": 166,
+     "rounds": 257,
+     "agents": [
+      "omen",
+      "brimstone",
+      "sova"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "the-guard-2022",
+  "team": "The Guard",
+  "tag": "TGRD",
+  "year": 2022,
+  "region": "Americas",
+  "color": "hsl(358 55% 45%)",
+  "events": [
+   "Masters Reykjavík 2022"
+  ],
+  "players": [
+   {
+    "name": "Sayaplayer",
+    "role": "duelist",
+    "rating": 85,
+    "stats": {
+     "r": 1.17,
+     "acs": 251,
+     "rounds": 108,
+     "agents": [
+      "jett",
+      "raze"
+     ]
+    }
+   },
+   {
+    "name": "valyn",
+    "role": "controller",
+    "rating": 83,
+    "igl": true,
+    "stats": {
+     "r": 0.95,
+     "acs": 179,
+     "rounds": 108,
+     "agents": [
+      "omen",
+      "viper",
+      "brimstone"
+     ]
+    }
+   },
+   {
+    "name": "JonahP",
+    "role": "flex",
+    "rating": 82,
+    "stats": {
+     "r": 0.94,
+     "acs": 200,
+     "rounds": 108,
+     "agents": [
+      "breach",
+      "omen",
+      "viper"
+     ]
+    }
+   },
+   {
+    "name": "neT",
+    "role": "sentinel",
+    "rating": 81,
+    "stats": {
+     "r": 0.86,
+     "acs": 179,
+     "rounds": 108,
+     "agents": [
+      "chamber",
+      "killjoy",
+      "cypher"
+     ]
+    }
+   },
+   {
+    "name": "trent",
+    "role": "initiator",
+    "rating": 81,
+    "stats": {
+     "r": 0.84,
+     "acs": 162,
+     "rounds": 108,
+     "agents": [
+      "breach",
+      "skye",
+      "sova"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "xerxia-esports-2022",
+  "team": "XERXIA Esports",
+  "tag": "XIA",
+  "year": 2022,
+  "region": "Pacific",
+  "color": "#e2b41e",
+  "events": [
+   "Masters Reykjavík 2022",
+   "Masters Copenhagen 2022",
+   "Champions 2022"
+  ],
+  "players": [
+   {
+    "name": "sScary",
+    "role": "controller",
+    "rating": 87,
+    "stats": {
+     "r": 1.08,
+     "acs": 205,
+     "rounds": 408,
+     "agents": [
+      "omen",
+      "viper",
+      "astra"
+     ]
+    }
+   },
+   {
+    "name": "Sushiboys",
+    "role": "sentinel",
+    "rating": 80,
+    "stats": {
+     "r": 0.86,
+     "acs": 182,
+     "rounds": 408,
+     "agents": [
+      "killjoy",
+      "raze",
+      "cypher"
+     ]
+    }
+   },
+   {
+    "name": "Surf",
+    "role": "duelist",
+    "rating": 80,
+    "stats": {
+     "r": 0.92,
+     "acs": 206,
+     "rounds": 408,
+     "agents": [
+      "jett",
+      "chamber"
+     ]
+    }
+   },
+   {
+    "name": "foxz",
+    "role": "initiator",
+    "rating": 81,
+    "stats": {
+     "r": 0.91,
+     "acs": 193,
+     "rounds": 408,
+     "agents": [
+      "sova",
+      "skye",
+      "fade"
+     ]
+    }
+   },
+   {
+    "name": "Crws",
+    "role": "flex",
+    "rating": 80,
+    "stats": {
+     "r": 0.89,
+     "acs": 182,
+     "rounds": 408,
+     "agents": [
+      "breach",
+      "sage",
+      "brimstone"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "xset-2022",
+  "team": "XSET",
+  "tag": "XSET",
+  "year": 2022,
+  "region": "Americas",
+  "color": "#8a8f98",
+  "events": [
+   "Masters Copenhagen 2022",
+   "Champions 2022"
+  ],
+  "players": [
+   {
+    "name": "Cryocells",
+    "role": "sentinel",
+    "rating": 88,
+    "stats": {
+     "r": 1.19,
+     "acs": 237,
+     "rounds": 404,
+     "agents": [
+      "chamber",
+      "jett"
+     ]
+    }
+   },
+   {
+    "name": "zekken",
+    "role": "duelist",
+    "rating": 83,
+    "stats": {
+     "r": 1.03,
+     "acs": 229,
+     "rounds": 404,
+     "agents": [
+      "neon",
+      "raze",
+      "sova"
+     ]
+    }
+   },
+   {
+    "name": "BcJ",
+    "role": "flex",
+    "rating": 83,
+    "stats": {
+     "r": 0.98,
+     "acs": 194,
+     "rounds": 404,
+     "agents": [
+      "omen",
+      "fade",
+      "skye"
+     ]
+    }
+   },
+   {
+    "name": "dephh",
+    "role": "initiator",
+    "rating": 80,
+    "igl": true,
+    "stats": {
+     "r": 0.86,
+     "acs": 169,
+     "rounds": 404,
+     "agents": [
+      "kayo",
+      "breach",
+      "brimstone"
+     ]
+    }
+   },
+   {
+    "name": "AYRIN",
+    "role": "controller",
+    "rating": 81,
+    "stats": {
+     "r": 0.87,
+     "acs": 166,
+     "rounds": 404,
+     "agents": [
+      "viper",
+      "astra",
+      "sage"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "zeta-division-2022",
+  "team": "ZETA DIVISION",
+  "tag": "ZETA",
+  "year": 2022,
+  "region": "Pacific",
+  "color": "#8a8f98",
+  "events": [
+   "Masters Reykjavík 2022",
+   "Champions 2022"
+  ],
+  "players": [
+   {
+    "name": "SugarZ3ro",
+    "role": "controller",
+    "rating": 88,
+    "stats": {
+     "r": 1.09,
+     "acs": 215,
+     "rounds": 579,
+     "agents": [
+      "astra",
+      "viper",
+      "brimstone"
+     ]
+    }
+   },
+   {
+    "name": "Laz",
+    "role": "sentinel",
+    "rating": 86,
+    "stats": {
+     "r": 1.08,
+     "acs": 223,
+     "rounds": 579,
+     "agents": [
+      "chamber",
+      "viper",
+      "killjoy"
+     ]
+    }
+   },
+   {
+    "name": "TENNN",
+    "role": "flex",
+    "rating": 82,
+    "stats": {
+     "r": 0.94,
+     "acs": 214,
+     "rounds": 579,
+     "agents": [
+      "raze",
+      "sage",
+      "skye"
+     ]
+    }
+   },
+   {
+    "name": "Dep",
+    "role": "flex",
+    "rating": 82,
+    "stats": {
+     "r": 0.94,
+     "acs": 203,
+     "rounds": 579,
+     "agents": [
+      "jett",
+      "sage",
+      "viper"
+     ]
+    }
+   },
+   {
+    "name": "crow",
+    "role": "initiator",
+    "rating": 78,
+    "stats": {
+     "r": 0.82,
+     "acs": 157,
+     "rounds": 579,
+     "agents": [
+      "breach",
+      "skye",
+      "sova"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "100-thieves-2023",
+  "team": "100 Thieves",
+  "tag": "100T",
+  "year": 2023,
+  "region": "Americas",
+  "color": "#c8102e",
+  "events": [
+   "LOCK//IN São Paulo 2023"
+  ],
+  "players": [
+   {
+    "name": "bang",
+    "role": "controller",
+    "rating": 85,
+    "stats": {
+     "r": 1.04,
+     "acs": 205,
+     "rounds": 175,
+     "agents": [
+      "viper",
+      "astra",
+      "omen"
+     ]
+    }
+   },
+   {
+    "name": "Cryocells",
+    "role": "duelist",
+    "rating": 83,
+    "stats": {
+     "r": 1.03,
+     "acs": 221,
+     "rounds": 175,
+     "agents": [
+      "omen",
+      "raze",
+      "jett"
+     ]
+    }
+   },
+   {
+    "name": "stellar",
+    "role": "sentinel",
+    "rating": 84,
+    "stats": {
+     "r": 1.01,
+     "acs": 196,
+     "rounds": 175,
+     "agents": [
+      "killjoy",
+      "cypher"
+     ]
+    }
+   },
+   {
+    "name": "Asuna",
+    "role": "initiator",
+    "rating": 83,
+    "stats": {
+     "r": 1,
+     "acs": 202,
+     "rounds": 175,
+     "agents": [
+      "kayo",
+      "sage",
+      "breach"
+     ]
+    }
+   },
+   {
+    "name": "Derrek",
+    "role": "initiator",
+    "rating": 82,
+    "stats": {
+     "r": 0.95,
+     "acs": 188,
+     "rounds": 175,
+     "agents": [
+      "sova",
+      "fade",
+      "breach"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "attacking-soul-esports-2023",
+  "team": "Attacking Soul Esports",
+  "tag": "ASE",
+  "year": 2023,
+  "region": "China",
+  "color": "hsl(85 55% 45%)",
+  "events": [
+   "Masters Tokyo 2023"
+  ],
+  "players": [
+   {
+    "name": "YHchen",
+    "role": "initiator",
+    "rating": 84,
+    "stats": {
+     "r": 1.08,
+     "acs": 206,
+     "rounds": 101,
+     "agents": [
+      "breach",
+      "kayo"
+     ]
+    }
+   },
+   {
+    "name": "monk",
+    "role": "sentinel",
+    "rating": 83,
+    "stats": {
+     "r": 1,
+     "acs": 218,
+     "rounds": 101,
+     "agents": [
+      "killjoy",
+      "viper"
+     ]
+    }
+   },
+   {
+    "name": "Life",
+    "role": "duelist",
+    "rating": 82,
+    "stats": {
+     "r": 0.98,
+     "acs": 222,
+     "rounds": 101,
+     "agents": [
+      "jett"
+     ]
+    }
+   },
+   {
+    "name": "bunt",
+    "role": "controller",
+    "rating": 81,
+    "stats": {
+     "r": 0.83,
+     "acs": 180,
+     "rounds": 101,
+     "agents": [
+      "omen",
+      "brimstone",
+      "harbor"
+     ]
+    }
+   },
+   {
+    "name": "zjc",
+    "role": "initiator",
+    "rating": 79,
+    "stats": {
+     "r": 0.73,
+     "acs": 154,
+     "rounds": 101,
+     "agents": [
+      "sova",
+      "skye",
+      "raze"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "bilibili-gaming-2023",
+  "team": "Bilibili Gaming",
+  "tag": "BLG",
+  "year": 2023,
+  "region": "China",
+  "color": "#3fa9e0",
+  "events": [
+   "Champions 2023"
+  ],
+  "players": [
+   {
+    "name": "whzy",
+    "role": "duelist",
+    "rating": 86,
+    "stats": {
+     "r": 1.13,
+     "acs": 256,
+     "rounds": 237,
+     "agents": [
+      "raze",
+      "jett"
+     ]
+    }
+   },
+   {
+    "name": "yosemite",
+    "role": "controller",
+    "rating": 85,
+    "stats": {
+     "r": 1.05,
+     "acs": 209,
+     "rounds": 237,
+     "agents": [
+      "viper",
+      "killjoy"
+     ]
+    }
+   },
+   {
+    "name": "Biank",
+    "role": "initiator",
+    "rating": 82,
+    "stats": {
+     "r": 0.95,
+     "acs": 195,
+     "rounds": 237,
+     "agents": [
+      "sova",
+      "skye",
+      "fade"
+     ]
+    }
+   },
+   {
+    "name": "Knight",
+    "role": "flex",
+    "rating": 81,
+    "stats": {
+     "r": 0.9,
+     "acs": 188,
+     "rounds": 237,
+     "agents": [
+      "cypher",
+      "omen",
+      "breach"
+     ]
+    }
+   },
+   {
+    "name": "DK",
+    "role": "controller",
+    "rating": 80,
+    "stats": {
+     "r": 0.79,
+     "acs": 147,
+     "rounds": 237,
+     "agents": [
+      "omen",
+      "killjoy",
+      "brimstone"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "cloud9-2023",
+  "team": "Cloud9",
+  "tag": "C9",
+  "year": 2023,
+  "region": "Americas",
+  "color": "#1aa3e1",
+  "events": [
+   "LOCK//IN São Paulo 2023"
+  ],
+  "players": [
+   {
+    "name": "leaf",
+    "role": "sentinel",
+    "rating": 85,
+    "stats": {
+     "r": 1.19,
+     "acs": 232,
+     "rounds": 89,
+     "agents": [
+      "cypher",
+      "killjoy",
+      "viper"
+     ]
+    }
+   },
+   {
+    "name": "Xeppaa",
+    "role": "initiator",
+    "rating": 85,
+    "stats": {
+     "r": 1.15,
+     "acs": 228,
+     "rounds": 89,
+     "agents": [
+      "skye",
+      "sova"
+     ]
+    }
+   },
+   {
+    "name": "yay",
+    "role": "sentinel",
+    "rating": 85,
+    "stats": {
+     "r": 1.12,
+     "acs": 205,
+     "rounds": 89,
+     "agents": [
+      "chamber",
+      "sage",
+      "jett"
+     ]
+    }
+   },
+   {
+    "name": "Zellsis",
+    "role": "duelist",
+    "rating": 82,
+    "stats": {
+     "r": 0.98,
+     "acs": 200,
+     "rounds": 89,
+     "agents": [
+      "phoenix",
+      "neon",
+      "sage"
+     ]
+    }
+   },
+   {
+    "name": "vanity",
+    "role": "controller",
+    "rating": 83,
+    "stats": {
+     "r": 0.96,
+     "acs": 168,
+     "rounds": 89,
+     "agents": [
+      "omen",
+      "astra",
+      "killjoy"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "drx-2023",
+  "team": "DRX",
+  "tag": "DRX",
+  "year": 2023,
+  "region": "Pacific",
+  "color": "#2c6fd1",
+  "events": [
+   "LOCK//IN São Paulo 2023",
+   "Masters Tokyo 2023",
+   "Champions 2023"
+  ],
+  "players": [
+   {
+    "name": "MaKo",
+    "role": "controller",
+    "rating": 90,
+    "stats": {
+     "r": 1.15,
+     "acs": 208,
+     "rounds": 790,
+     "agents": [
+      "omen",
+      "viper",
+      "brimstone"
+     ]
+    }
+   },
+   {
+    "name": "BuZz",
+    "role": "duelist",
+    "rating": 83,
+    "stats": {
+     "r": 1.01,
+     "acs": 229,
+     "rounds": 790,
+     "agents": [
+      "jett",
+      "raze",
+      "killjoy"
+     ]
+    }
+   },
+   {
+    "name": "Rb",
+    "role": "sentinel",
+    "rating": 84,
+    "stats": {
+     "r": 1.01,
+     "acs": 195,
+     "rounds": 790,
+     "agents": [
+      "killjoy",
+      "astra",
+      "yoru"
+     ]
+    }
+   },
+   {
+    "name": "stax",
+    "role": "initiator",
+    "rating": 82,
+    "igl": true,
+    "stats": {
+     "r": 0.93,
+     "acs": 179,
+     "rounds": 790,
+     "agents": [
+      "skye",
+      "breach",
+      "kayo"
+     ]
+    }
+   },
+   {
+    "name": "Zest",
+    "role": "flex",
+    "rating": 82,
+    "stats": {
+     "r": 0.95,
+     "acs": 181,
+     "rounds": 707,
+     "agents": [
+      "sova",
+      "viper",
+      "fade"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "edward-gaming-2023",
+  "team": "EDward Gaming",
+  "tag": "EDG",
+  "year": 2023,
+  "region": "China",
+  "color": "#6b6f75",
+  "events": [
+   "LOCK//IN São Paulo 2023",
+   "Masters Tokyo 2023",
+   "Champions 2023"
+  ],
+  "players": [
+   {
+    "name": "CHICHOO",
+    "role": "flex",
+    "rating": 87,
+    "stats": {
+     "r": 1.07,
+     "acs": 198,
+     "rounds": 770,
+     "agents": [
+      "viper",
+      "killjoy",
+      "cypher"
+     ]
+    }
+   },
+   {
+    "name": "ZmjjKK",
+    "role": "duelist",
+    "rating": 85,
+    "stats": {
+     "r": 1.08,
+     "acs": 248,
+     "rounds": 770,
+     "agents": [
+      "jett",
+      "raze",
+      "chamber"
+     ]
+    }
+   },
+   {
+    "name": "Smoggy",
+    "role": "flex",
+    "rating": 85,
+    "stats": {
+     "r": 1.02,
+     "acs": 200,
+     "rounds": 699,
+     "agents": [
+      "breach",
+      "jett",
+      "raze"
+     ]
+    }
+   },
+   {
+    "name": "Haodong",
+    "role": "controller",
+    "rating": 83,
+    "stats": {
+     "r": 0.93,
+     "acs": 178,
+     "rounds": 699,
+     "agents": [
+      "omen",
+      "brimstone",
+      "astra"
+     ]
+    }
+   },
+   {
+    "name": "nobody",
+    "role": "initiator",
+    "rating": 83,
+    "stats": {
+     "r": 0.97,
+     "acs": 195,
+     "rounds": 699,
+     "agents": [
+      "skye",
+      "sova",
+      "fade"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "evil-geniuses-2023",
+  "team": "Evil Geniuses",
+  "tag": "EG",
+  "year": 2023,
+  "region": "Americas",
+  "color": "#1a73c9",
+  "events": [
+   "LOCK//IN São Paulo 2023",
+   "Masters Tokyo 2023",
+   "Champions 2023"
+  ],
+  "titles": [
+   "Champions 2023"
+  ],
+  "players": [
+   {
+    "name": "Ethan",
+    "role": "initiator",
+    "rating": 87,
+    "stats": {
+     "r": 1.09,
+     "acs": 196,
+     "rounds": 949,
+     "agents": [
+      "skye",
+      "kayo",
+      "breach"
+     ]
+    }
+   },
+   {
+    "name": "jawgemo",
+    "role": "flex",
+    "rating": 86,
+    "stats": {
+     "r": 1.05,
+     "acs": 218,
+     "rounds": 949,
+     "agents": [
+      "raze",
+      "omen",
+      "astra"
+     ]
+    }
+   },
+   {
+    "name": "Boostio",
+    "role": "sentinel",
+    "rating": 82,
+    "igl": true,
+    "stats": {
+     "r": 0.95,
+     "acs": 203,
+     "rounds": 949,
+     "agents": [
+      "killjoy",
+      "brimstone",
+      "astra"
+     ]
+    }
+   },
+   {
+    "name": "Demon1",
+    "role": "duelist",
+    "rating": 89,
+    "stats": {
+     "r": 1.19,
+     "acs": 229,
+     "rounds": 860,
+     "agents": [
+      "jett",
+      "astra",
+      "chamber"
+     ]
+    }
+   },
+   {
+    "name": "C0M",
+    "role": "flex",
+    "rating": 86,
+    "stats": {
+     "r": 1.04,
+     "acs": 189,
+     "rounds": 860,
+     "agents": [
+      "sova",
+      "viper",
+      "breach"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "fnatic-2023",
+  "team": "Fnatic",
+  "tag": "FNC",
+  "year": 2023,
+  "region": "EMEA",
+  "color": "#ff5900",
+  "events": [
+   "LOCK//IN São Paulo 2023",
+   "Masters Tokyo 2023",
+   "Champions 2023"
+  ],
+  "titles": [
+   "LOCK//IN São Paulo 2023",
+   "Masters Tokyo 2023"
+  ],
+  "players": [
+   {
+    "name": "Leo",
+    "role": "initiator",
+    "rating": 93,
+    "stats": {
+     "r": 1.28,
+     "acs": 213,
+     "rounds": 787,
+     "agents": [
+      "sova",
+      "fade",
+      "skye"
+     ]
+    }
+   },
+   {
+    "name": "Derke",
+    "role": "duelist",
+    "rating": 85,
+    "stats": {
+     "r": 1.09,
+     "acs": 239,
+     "rounds": 787,
+     "agents": [
+      "raze",
+      "jett"
+     ]
+    }
+   },
+   {
+    "name": "Chronicle",
+    "role": "initiator",
+    "rating": 86,
+    "stats": {
+     "r": 1.07,
+     "acs": 199,
+     "rounds": 787,
+     "agents": [
+      "breach",
+      "viper",
+      "kayo"
+     ]
+    }
+   },
+   {
+    "name": "Alfajer",
+    "role": "sentinel",
+    "rating": 90,
+    "stats": {
+     "r": 1.2,
+     "acs": 219,
+     "rounds": 787,
+     "agents": [
+      "killjoy",
+      "cypher",
+      "chamber"
+     ]
+    }
+   },
+   {
+    "name": "Boaster",
+    "role": "controller",
+    "rating": 84,
+    "igl": true,
+    "stats": {
+     "r": 0.98,
+     "acs": 178,
+     "rounds": 787,
+     "agents": [
+      "astra",
+      "omen",
+      "brimstone"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "funplus-phoenix-2023",
+  "team": "FunPlus Phoenix",
+  "tag": "FPX",
+  "year": 2023,
+  "region": "China",
+  "color": "#e8382f",
+  "events": [
+   "LOCK//IN São Paulo 2023",
+   "Champions 2023"
+  ],
+  "players": [
+   {
+    "name": "Yuicaw",
+    "role": "duelist",
+    "rating": 82,
+    "stats": {
+     "r": 0.96,
+     "acs": 200,
+     "rounds": 144,
+     "agents": [
+      "jett",
+      "raze",
+      "killjoy"
+     ]
+    }
+   },
+   {
+    "name": "AAAAY",
+    "role": "initiator",
+    "rating": 86,
+    "stats": {
+     "r": 1.22,
+     "acs": 230,
+     "rounds": 85,
+     "agents": [
+      "skye",
+      "gekko"
+     ]
+    }
+   },
+   {
+    "name": "Lysoar",
+    "role": "sentinel",
+    "rating": 82,
+    "stats": {
+     "r": 0.94,
+     "acs": 208,
+     "rounds": 85,
+     "agents": [
+      "killjoy",
+      "viper"
+     ]
+    }
+   },
+   {
+    "name": "nizhaoTZH",
+    "role": "controller",
+    "rating": 80,
+    "stats": {
+     "r": 0.75,
+     "acs": 138,
+     "rounds": 85,
+     "agents": [
+      "astra",
+      "viper",
+      "harbor"
+     ]
+    }
+   },
+   {
+    "name": "BerLIN",
+    "role": "controller",
+    "rating": 79,
+    "stats": {
+     "r": 0.68,
+     "acs": 155,
+     "rounds": 85,
+     "agents": [
+      "omen",
+      "harbor",
+      "raze"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "fut-esports-2023",
+  "team": "FUT Esports",
+  "tag": "FUT",
+  "year": 2023,
+  "region": "EMEA",
+  "color": "#c62f3a",
+  "events": [
+   "LOCK//IN São Paulo 2023",
+   "Masters Tokyo 2023",
+   "Champions 2023"
+  ],
+  "players": [
+   {
+    "name": "qRaxs",
+    "role": "initiator",
+    "rating": 84,
+    "stats": {
+     "r": 1.01,
+     "acs": 204,
+     "rounds": 485,
+     "agents": [
+      "kayo",
+      "gekko",
+      "fade"
+     ]
+    }
+   },
+   {
+    "name": "qw1",
+    "role": "duelist",
+    "rating": 82,
+    "stats": {
+     "r": 0.98,
+     "acs": 218,
+     "rounds": 485,
+     "agents": [
+      "jett",
+      "neon",
+      "raze"
+     ]
+    }
+   },
+   {
+    "name": "MOJJ",
+    "role": "flex",
+    "rating": 83,
+    "stats": {
+     "r": 0.97,
+     "acs": 192,
+     "rounds": 485,
+     "agents": [
+      "killjoy",
+      "viper",
+      "cypher"
+     ]
+    }
+   },
+   {
+    "name": "AtaKaptan",
+    "role": "controller",
+    "rating": 85,
+    "stats": {
+     "r": 1,
+     "acs": 191,
+     "rounds": 378,
+     "agents": [
+      "brimstone",
+      "omen",
+      "breach"
+     ]
+    }
+   },
+   {
+    "name": "MrFaliN",
+    "role": "flex",
+    "rating": 86,
+    "stats": {
+     "r": 1.07,
+     "acs": 196,
+     "rounds": 378,
+     "agents": [
+      "killjoy",
+      "omen",
+      "breach"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "giants-gaming-2023",
+  "team": "Giants Gaming",
+  "tag": "GIA",
+  "year": 2023,
+  "region": "EMEA",
+  "color": "#e0452f",
+  "events": [
+   "LOCK//IN São Paulo 2023",
+   "Champions 2023"
+  ],
+  "players": [
+   {
+    "name": "Cloud",
+    "role": "initiator",
+    "rating": 88,
+    "stats": {
+     "r": 1.17,
+     "acs": 215,
+     "rounds": 258,
+     "agents": [
+      "sova",
+      "skye"
+     ]
+    }
+   },
+   {
+    "name": "nukkye",
+    "role": "sentinel",
+    "rating": 84,
+    "stats": {
+     "r": 1.01,
+     "acs": 193,
+     "rounds": 258,
+     "agents": [
+      "cypher",
+      "killjoy",
+      "breach"
+     ]
+    }
+   },
+   {
+    "name": "Fit1nho",
+    "role": "duelist",
+    "rating": 84,
+    "stats": {
+     "r": 1.04,
+     "acs": 227,
+     "rounds": 258,
+     "agents": [
+      "raze",
+      "jett"
+     ]
+    }
+   },
+   {
+    "name": "hoody",
+    "role": "flex",
+    "rating": 84,
+    "stats": {
+     "r": 1.03,
+     "acs": 200,
+     "rounds": 258,
+     "agents": [
+      "killjoy",
+      "omen",
+      "viper"
+     ]
+    }
+   },
+   {
+    "name": "rhyme",
+    "role": "flex",
+    "rating": 82,
+    "stats": {
+     "r": 0.94,
+     "acs": 174,
+     "rounds": 161,
+     "agents": [
+      "breach",
+      "omen",
+      "brimstone"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "kru-esports-2023",
+  "team": "KRÜ Esports",
+  "tag": "KRÜ",
+  "year": 2023,
+  "region": "Americas",
+  "color": "#e6007e",
+  "events": [
+   "Champions 2023"
+  ],
+  "players": [
+   {
+    "name": "keznit",
+    "role": "duelist",
+    "rating": 86,
+    "stats": {
+     "r": 1.21,
+     "acs": 268,
+     "rounds": 90,
+     "agents": [
+      "raze",
+      "jett"
+     ]
+    }
+   },
+   {
+    "name": "DaveeyS",
+    "role": "sentinel",
+    "rating": 84,
+    "stats": {
+     "r": 1.06,
+     "acs": 184,
+     "rounds": 90,
+     "agents": [
+      "killjoy",
+      "chamber"
+     ]
+    }
+   },
+   {
+    "name": "NagZ",
+    "role": "controller",
+    "rating": 81,
+    "stats": {
+     "r": 0.79,
+     "acs": 150,
+     "rounds": 90,
+     "agents": [
+      "viper"
+     ]
+    }
+   },
+   {
+    "name": "Klaus",
+    "role": "initiator",
+    "rating": 79,
+    "stats": {
+     "r": 0.74,
+     "acs": 156,
+     "rounds": 90,
+     "agents": [
+      "skye"
+     ]
+    }
+   },
+   {
+    "name": "Melser",
+    "role": "controller",
+    "rating": 79,
+    "stats": {
+     "r": 0.69,
+     "acs": 143,
+     "rounds": 90,
+     "agents": [
+      "harbor",
+      "astra",
+      "omen"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "loud-2023",
+  "team": "LOUD",
+  "tag": "LOUD",
+  "year": 2023,
+  "region": "Americas",
+  "color": "#13d34e",
+  "events": [
+   "LOCK//IN São Paulo 2023",
+   "Masters Tokyo 2023",
+   "Champions 2023"
+  ],
+  "players": [
+   {
+    "name": "Less",
+    "role": "sentinel",
+    "rating": 88,
+    "stats": {
+     "r": 1.15,
+     "acs": 224,
+     "rounds": 975,
+     "agents": [
+      "killjoy",
+      "viper"
+     ]
+    }
+   },
+   {
+    "name": "aspas",
+    "role": "duelist",
+    "rating": 87,
+    "stats": {
+     "r": 1.13,
+     "acs": 233,
+     "rounds": 975,
+     "agents": [
+      "jett",
+      "raze",
+      "neon"
+     ]
+    }
+   },
+   {
+    "name": "cauanzin",
+    "role": "initiator",
+    "rating": 86,
+    "stats": {
+     "r": 1.06,
+     "acs": 209,
+     "rounds": 975,
+     "agents": [
+      "skye",
+      "fade",
+      "breach"
+     ]
+    }
+   },
+   {
+    "name": "tuyz",
+    "role": "controller",
+    "rating": 84,
+    "stats": {
+     "r": 0.97,
+     "acs": 166,
+     "rounds": 975,
+     "agents": [
+      "omen",
+      "harbor",
+      "astra"
+     ]
+    }
+   },
+   {
+    "name": "saadhak",
+    "role": "initiator",
+    "rating": 81,
+    "igl": true,
+    "stats": {
+     "r": 0.9,
+     "acs": 178,
+     "rounds": 595,
+     "agents": [
+      "breach",
+      "viper",
+      "kayo"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "natus-vincere-2023",
+  "team": "Natus Vincere",
+  "tag": "NAVI",
+  "year": 2023,
+  "region": "EMEA",
+  "color": "#d7b52b",
+  "events": [
+   "LOCK//IN São Paulo 2023",
+   "Masters Tokyo 2023",
+   "Champions 2023"
+  ],
+  "players": [
+   {
+    "name": "cNed",
+    "role": "duelist",
+    "rating": 85,
+    "stats": {
+     "r": 1.08,
+     "acs": 232,
+     "rounds": 533,
+     "agents": [
+      "jett",
+      "raze",
+      "neon"
+     ]
+    }
+   },
+   {
+    "name": "SUYGETSU",
+    "role": "flex",
+    "rating": 87,
+    "stats": {
+     "r": 1.08,
+     "acs": 198,
+     "rounds": 533,
+     "agents": [
+      "viper",
+      "killjoy",
+      "cypher"
+     ]
+    }
+   },
+   {
+    "name": "Shao",
+    "role": "initiator",
+    "rating": 88,
+    "stats": {
+     "r": 1.15,
+     "acs": 189,
+     "rounds": 510,
+     "agents": [
+      "fade",
+      "skye",
+      "omen"
+     ]
+    }
+   },
+   {
+    "name": "Zyppan",
+    "role": "initiator",
+    "rating": 83,
+    "stats": {
+     "r": 0.98,
+     "acs": 191,
+     "rounds": 510,
+     "agents": [
+      "kayo",
+      "raze",
+      "skye"
+     ]
+    }
+   },
+   {
+    "name": "ANGE1",
+    "role": "controller",
+    "rating": 81,
+    "igl": true,
+    "stats": {
+     "r": 0.86,
+     "acs": 183,
+     "rounds": 510,
+     "agents": [
+      "omen",
+      "brimstone",
+      "sova"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "nrg-2023",
+  "team": "NRG",
+  "tag": "NRG",
+  "year": 2023,
+  "region": "Americas",
+  "color": "#ff6a13",
+  "events": [
+   "LOCK//IN São Paulo 2023",
+   "Masters Tokyo 2023",
+   "Champions 2023"
+  ],
+  "players": [
+   {
+    "name": "crashies",
+    "role": "initiator",
+    "rating": 85,
+    "stats": {
+     "r": 1.03,
+     "acs": 189,
+     "rounds": 665,
+     "agents": [
+      "skye",
+      "sova",
+      "killjoy"
+     ]
+    }
+   },
+   {
+    "name": "s0m",
+    "role": "controller",
+    "rating": 88,
+    "stats": {
+     "r": 1.11,
+     "acs": 205,
+     "rounds": 665,
+     "agents": [
+      "omen",
+      "harbor",
+      "astra"
+     ]
+    }
+   },
+   {
+    "name": "ardiis",
+    "role": "flex",
+    "rating": 86,
+    "stats": {
+     "r": 1.04,
+     "acs": 218,
+     "rounds": 665,
+     "agents": [
+      "jett",
+      "killjoy",
+      "sage"
+     ]
+    }
+   },
+   {
+    "name": "Victor",
+    "role": "flex",
+    "rating": 86,
+    "stats": {
+     "r": 1.07,
+     "acs": 219,
+     "rounds": 481,
+     "agents": [
+      "raze",
+      "killjoy",
+      "kayo"
+     ]
+    }
+   },
+   {
+    "name": "FiNESSE",
+    "role": "controller",
+    "rating": 82,
+    "igl": true,
+    "stats": {
+     "r": 0.9,
+     "acs": 177,
+     "rounds": 481,
+     "agents": [
+      "viper",
+      "killjoy",
+      "breach"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "paper-rex-2023",
+  "team": "Paper Rex",
+  "tag": "PRX",
+  "year": 2023,
+  "region": "Pacific",
+  "color": "#a24bd6",
+  "events": [
+   "LOCK//IN São Paulo 2023",
+   "Masters Tokyo 2023",
+   "Champions 2023"
+  ],
+  "players": [
+   {
+    "name": "Jinggg",
+    "role": "duelist",
+    "rating": 84,
+    "stats": {
+     "r": 1.04,
+     "acs": 244,
+     "rounds": 729,
+     "agents": [
+      "raze",
+      "phoenix",
+      "sage"
+     ]
+    }
+   },
+   {
+    "name": "d4v41",
+    "role": "initiator",
+    "rating": 86,
+    "igl": true,
+    "stats": {
+     "r": 1.08,
+     "acs": 192,
+     "rounds": 691,
+     "agents": [
+      "skye",
+      "viper",
+      "killjoy"
+     ]
+    }
+   },
+   {
+    "name": "mindfreak",
+    "role": "controller",
+    "rating": 85,
+    "stats": {
+     "r": 0.99,
+     "acs": 171,
+     "rounds": 691,
+     "agents": [
+      "astra",
+      "brimstone",
+      "omen"
+     ]
+    }
+   },
+   {
+    "name": "f0rsakeN",
+    "role": "flex",
+    "rating": 84,
+    "stats": {
+     "r": 0.99,
+     "acs": 213,
+     "rounds": 691,
+     "agents": [
+      "harbor",
+      "jett",
+      "killjoy"
+     ]
+    }
+   },
+   {
+    "name": "something",
+    "role": "duelist",
+    "rating": 85,
+    "stats": {
+     "r": 1.07,
+     "acs": 212,
+     "rounds": 358,
+     "agents": [
+      "jett",
+      "reyna",
+      "breach"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "t1-2023",
+  "team": "T1",
+  "tag": "T1",
+  "year": 2023,
+  "region": "Pacific",
+  "color": "#e2012d",
+  "events": [
+   "Masters Tokyo 2023",
+   "Champions 2023"
+  ],
+  "players": [
+   {
+    "name": "Munchkin",
+    "role": "sentinel",
+    "rating": 84,
+    "stats": {
+     "r": 1.01,
+     "acs": 210,
+     "rounds": 302,
+     "agents": [
+      "killjoy",
+      "skye",
+      "breach"
+     ]
+    }
+   },
+   {
+    "name": "Sayaplayer",
+    "role": "duelist",
+    "rating": 83,
+    "stats": {
+     "r": 1.01,
+     "acs": 223,
+     "rounds": 302,
+     "agents": [
+      "jett",
+      "raze"
+     ]
+    }
+   },
+   {
+    "name": "carpe",
+    "role": "initiator",
+    "rating": 79,
+    "stats": {
+     "r": 0.82,
+     "acs": 166,
+     "rounds": 302,
+     "agents": [
+      "skye",
+      "brimstone",
+      "breach"
+     ]
+    }
+   },
+   {
+    "name": "ban",
+    "role": "controller",
+    "rating": 81,
+    "stats": {
+     "r": 0.85,
+     "acs": 183,
+     "rounds": 302,
+     "agents": [
+      "harbor",
+      "omen",
+      "jett"
+     ]
+    }
+   },
+   {
+    "name": "xeta",
+    "role": "controller",
+    "rating": 82,
+    "stats": {
+     "r": 0.9,
+     "acs": 170,
+     "rounds": 302,
+     "agents": [
+      "viper",
+      "sova",
+      "breach"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "team-liquid-2023",
+  "team": "Team Liquid",
+  "tag": "TL",
+  "year": 2023,
+  "region": "EMEA",
+  "color": "#1e4f8a",
+  "events": [
+   "LOCK//IN São Paulo 2023",
+   "Masters Tokyo 2023",
+   "Champions 2023"
+  ],
+  "players": [
+   {
+    "name": "nAts",
+    "role": "sentinel",
+    "rating": 85,
+    "stats": {
+     "r": 1.07,
+     "acs": 223,
+     "rounds": 302,
+     "agents": [
+      "viper",
+      "cypher",
+      "killjoy"
+     ]
+    }
+   },
+   {
+    "name": "Jamppi",
+    "role": "flex",
+    "rating": 80,
+    "stats": {
+     "r": 0.87,
+     "acs": 185,
+     "rounds": 302,
+     "agents": [
+      "breach",
+      "skye",
+      "neon"
+     ]
+    }
+   },
+   {
+    "name": "Sayf",
+    "role": "duelist",
+    "rating": 85,
+    "stats": {
+     "r": 1.1,
+     "acs": 239,
+     "rounds": 261,
+     "agents": [
+      "jett",
+      "raze",
+      "breach"
+     ]
+    }
+   },
+   {
+    "name": "soulcas",
+    "role": "initiator",
+    "rating": 81,
+    "stats": {
+     "r": 0.91,
+     "acs": 162,
+     "rounds": 261,
+     "agents": [
+      "skye",
+      "sage",
+      "astra"
+     ]
+    }
+   },
+   {
+    "name": "Redgar",
+    "role": "controller",
+    "rating": 79,
+    "stats": {
+     "r": 0.75,
+     "acs": 149,
+     "rounds": 261,
+     "agents": [
+      "omen",
+      "astra",
+      "sova"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "zeta-division-2023",
+  "team": "ZETA DIVISION",
+  "tag": "ZETA",
+  "year": 2023,
+  "region": "Pacific",
+  "color": "#8a8f98",
+  "events": [
+   "LOCK//IN São Paulo 2023",
+   "Champions 2023"
+  ],
+  "players": [
+   {
+    "name": "SugarZ3ro",
+    "role": "controller",
+    "rating": 80,
+    "stats": {
+     "r": 0.74,
+     "acs": 145,
+     "rounds": 120,
+     "agents": [
+      "astra",
+      "brimstone",
+      "omen"
+     ]
+    }
+   },
+   {
+    "name": "Dep",
+    "role": "flex",
+    "rating": 83,
+    "stats": {
+     "r": 0.96,
+     "acs": 248,
+     "rounds": 79,
+     "agents": [
+      "neon",
+      "killjoy"
+     ]
+    }
+   },
+   {
+    "name": "Laz",
+    "role": "sentinel",
+    "rating": 79,
+    "stats": {
+     "r": 0.66,
+     "acs": 147,
+     "rounds": 79,
+     "agents": [
+      "chamber",
+      "viper"
+     ]
+    }
+   },
+   {
+    "name": "TENNN",
+    "role": "duelist",
+    "rating": 78,
+    "stats": {
+     "r": 0.66,
+     "acs": 165,
+     "rounds": 79,
+     "agents": [
+      "raze"
+     ]
+    }
+   },
+   {
+    "name": "crow",
+    "role": "initiator",
+    "rating": 76,
+    "stats": {
+     "r": 0.47,
+     "acs": 107,
+     "rounds": 79,
+     "agents": [
+      "skye",
+      "breach"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "100-thieves-2024",
+  "team": "100 Thieves",
+  "tag": "100T",
+  "year": 2024,
+  "region": "Americas",
+  "color": "#c8102e",
+  "events": [
+   "Masters Shanghai 2024"
+  ],
+  "players": [
+   {
+    "name": "Asuna",
+    "role": "flex",
+    "rating": 68,
+    "stats": {
+     "r": 0,
+     "acs": 206,
+     "rounds": 188,
+     "agents": [
+      "raze",
+      "gekko",
+      "kayo"
+     ]
+    }
+   },
+   {
+    "name": "Boostio",
+    "role": "sentinel",
+    "rating": 68,
+    "igl": true,
+    "stats": {
+     "r": 0,
+     "acs": 189,
+     "rounds": 188,
+     "agents": [
+      "killjoy",
+      "cypher",
+      "gekko"
+     ]
+    }
+   },
+   {
+    "name": "eeiu",
+    "role": "initiator",
+    "rating": 68,
+    "stats": {
+     "r": 0,
+     "acs": 184,
+     "rounds": 188,
+     "agents": [
+      "sova",
+      "fade"
+     ]
+    }
+   },
+   {
+    "name": "bang",
+    "role": "controller",
+    "rating": 68,
+    "stats": {
+     "r": 0,
+     "acs": 202,
+     "rounds": 188,
+     "agents": [
+      "viper",
+      "omen"
+     ]
+    }
+   },
+   {
+    "name": "Cryocells",
+    "role": "flex",
+    "rating": 68,
+    "stats": {
+     "r": 0,
+     "acs": 218,
+     "rounds": 188,
+     "agents": [
+      "jett",
+      "brimstone",
+      "gekko"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "bilibili-gaming-2024",
+  "team": "Bilibili Gaming",
+  "tag": "BLG",
+  "year": 2024,
+  "region": "China",
+  "color": "#3fa9e0",
+  "events": [
+   "Champions 2024"
+  ],
+  "players": [
+   {
+    "name": "Flex1n",
+    "role": "controller",
+    "rating": 83,
+    "stats": {
+     "r": 0.93,
+     "acs": 184,
+     "rounds": 78,
+     "agents": [
+      "omen",
+      "brimstone",
+      "viper"
+     ]
+    }
+   },
+   {
+    "name": "whzy",
+    "role": "duelist",
+    "rating": 81,
+    "stats": {
+     "r": 0.92,
+     "acs": 249,
+     "rounds": 78,
+     "agents": [
+      "neon",
+      "raze",
+      "jett"
+     ]
+    }
+   },
+   {
+    "name": "Knight",
+    "role": "flex",
+    "rating": 80,
+    "stats": {
+     "r": 0.8,
+     "acs": 150,
+     "rounds": 78,
+     "agents": [
+      "breach",
+      "cypher",
+      "sage"
+     ]
+    }
+   },
+   {
+    "name": "nephh",
+    "role": "initiator",
+    "rating": 80,
+    "stats": {
+     "r": 0.77,
+     "acs": 168,
+     "rounds": 78,
+     "agents": [
+      "fade",
+      "skye",
+      "kayo"
+     ]
+    }
+   },
+   {
+    "name": "yosemite",
+    "role": "flex",
+    "rating": 77,
+    "stats": {
+     "r": 0.61,
+     "acs": 123,
+     "rounds": 78,
+     "agents": [
+      "viper",
+      "cypher",
+      "killjoy"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "dragon-ranger-gaming-2024",
+  "team": "Dragon Ranger Gaming",
+  "tag": "DRG",
+  "year": 2024,
+  "region": "China",
+  "color": "#d4552f",
+  "events": [
+   "Masters Shanghai 2024"
+  ],
+  "players": [
+   {
+    "name": "vo0kashu",
+    "role": "sentinel",
+    "rating": 71,
+    "stats": {
+     "r": 0,
+     "acs": 225,
+     "rounds": 85,
+     "agents": [
+      "cypher",
+      "killjoy"
+     ]
+    }
+   },
+   {
+    "name": "nizhaoTZH",
+    "role": "controller",
+    "rating": 70,
+    "stats": {
+     "r": 0,
+     "acs": 218,
+     "rounds": 85,
+     "agents": [
+      "omen",
+      "viper",
+      "brimstone"
+     ]
+    }
+   },
+   {
+    "name": "TvirusLuke",
+    "role": "duelist",
+    "rating": 68,
+    "stats": {
+     "r": 0,
+     "acs": 211,
+     "rounds": 85,
+     "agents": [
+      "jett",
+      "raze"
+     ]
+    }
+   },
+   {
+    "name": "Nicc",
+    "role": "initiator",
+    "rating": 69,
+    "stats": {
+     "r": 0,
+     "acs": 176,
+     "rounds": 85,
+     "agents": [
+      "kayo",
+      "sova",
+      "skye"
+     ]
+    }
+   },
+   {
+    "name": "Shion7",
+    "role": "flex",
+    "rating": 68,
+    "stats": {
+     "r": 0,
+     "acs": 126,
+     "rounds": 85,
+     "agents": [
+      "harbor",
+      "gekko",
+      "sova"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "drx-2024",
+  "team": "DRX",
+  "tag": "DRX",
+  "year": 2024,
+  "region": "Pacific",
+  "color": "#2c6fd1",
+  "events": [
+   "Champions 2024"
+  ],
+  "players": [
+   {
+    "name": "Flashback",
+    "role": "sentinel",
+    "rating": 84,
+    "stats": {
+     "r": 1.04,
+     "acs": 202,
+     "rounds": 238,
+     "agents": [
+      "cypher",
+      "viper",
+      "killjoy"
+     ]
+    }
+   },
+   {
+    "name": "MaKo",
+    "role": "controller",
+    "rating": 85,
+    "stats": {
+     "r": 1.02,
+     "acs": 194,
+     "rounds": 238,
+     "agents": [
+      "omen",
+      "brimstone",
+      "viper"
+     ]
+    }
+   },
+   {
+    "name": "BuZz",
+    "role": "duelist",
+    "rating": 83,
+    "stats": {
+     "r": 1.01,
+     "acs": 240,
+     "rounds": 238,
+     "agents": [
+      "jett",
+      "raze",
+      "neon"
+     ]
+    }
+   },
+   {
+    "name": "BeYN",
+    "role": "initiator",
+    "rating": 82,
+    "stats": {
+     "r": 0.95,
+     "acs": 175,
+     "rounds": 238,
+     "agents": [
+      "sova",
+      "fade"
+     ]
+    }
+   },
+   {
+    "name": "Foxy9",
+    "role": "initiator",
+    "rating": 82,
+    "stats": {
+     "r": 0.93,
+     "acs": 181,
+     "rounds": 238,
+     "agents": [
+      "kayo",
+      "breach",
+      "chamber"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "edward-gaming-2024",
+  "team": "EDward Gaming",
+  "tag": "EDG",
+  "year": 2024,
+  "region": "China",
+  "color": "#6b6f75",
+  "events": [
+   "Masters Madrid 2024",
+   "Masters Shanghai 2024",
+   "Champions 2024"
+  ],
+  "titles": [
+   "Champions 2024"
+  ],
+  "players": [
+   {
+    "name": "ZmjjKK",
+    "role": "duelist",
+    "rating": 81,
+    "stats": {
+     "r": 0.97,
+     "acs": 252,
+     "rounds": 681,
+     "agents": [
+      "neon",
+      "raze",
+      "jett"
+     ]
+    }
+   },
+   {
+    "name": "Smoggy",
+    "role": "controller",
+    "rating": 85,
+    "stats": {
+     "r": 0.98,
+     "acs": 210,
+     "rounds": 681,
+     "agents": [
+      "omen",
+      "clove",
+      "kayo"
+     ]
+    }
+   },
+   {
+    "name": "CHICHOO",
+    "role": "flex",
+    "rating": 83,
+    "stats": {
+     "r": 0.98,
+     "acs": 206,
+     "rounds": 681,
+     "agents": [
+      "cypher",
+      "viper",
+      "omen"
+     ]
+    }
+   },
+   {
+    "name": "nobody",
+    "role": "initiator",
+    "rating": 78,
+    "igl": true,
+    "stats": {
+     "r": 0.81,
+     "acs": 176,
+     "rounds": 681,
+     "agents": [
+      "sova",
+      "gekko",
+      "fade"
+     ]
+    }
+   },
+   {
+    "name": "S1Mon",
+    "role": "initiator",
+    "rating": 83,
+    "stats": {
+     "r": 0.99,
+     "acs": 164,
+     "rounds": 449,
+     "agents": [
+      "kayo",
+      "breach",
+      "fade"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "fnatic-2024",
+  "team": "Fnatic",
+  "tag": "FNC",
+  "year": 2024,
+  "region": "EMEA",
+  "color": "#ff5900",
+  "events": [
+   "Masters Shanghai 2024",
+   "Champions 2024"
+  ],
+  "players": [
+   {
+    "name": "Boaster",
+    "role": "controller",
+    "rating": 71,
+    "igl": true,
+    "stats": {
+     "r": 0.5,
+     "acs": 128,
+     "rounds": 418,
+     "agents": [
+      "omen",
+      "astra",
+      "brimstone"
+     ]
+    }
+   },
+   {
+    "name": "Chronicle",
+    "role": "flex",
+    "rating": 79,
+    "stats": {
+     "r": 0.85,
+     "acs": 212,
+     "rounds": 418,
+     "agents": [
+      "viper",
+      "sova",
+      "kayo"
+     ]
+    }
+   },
+   {
+    "name": "Derke",
+    "role": "duelist",
+    "rating": 78,
+    "stats": {
+     "r": 0.86,
+     "acs": 254,
+     "rounds": 418,
+     "agents": [
+      "raze",
+      "yoru",
+      "jett"
+     ]
+    }
+   },
+   {
+    "name": "Alfajer",
+    "role": "sentinel",
+    "rating": 78,
+    "stats": {
+     "r": 0.76,
+     "acs": 214,
+     "rounds": 418,
+     "agents": [
+      "killjoy",
+      "gekko",
+      "breach"
+     ]
+    }
+   },
+   {
+    "name": "hiro",
+    "role": "flex",
+    "rating": 83,
+    "stats": {
+     "r": 0.98,
+     "acs": 183,
+     "rounds": 293,
+     "agents": [
+      "fade",
+      "cypher",
+      "viper"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "funplus-phoenix-2024",
+  "team": "FunPlus Phoenix",
+  "tag": "FPX",
+  "year": 2024,
+  "region": "China",
+  "color": "#e8382f",
+  "events": [
+   "Masters Madrid 2024",
+   "Masters Shanghai 2024",
+   "Champions 2024"
+  ],
+  "players": [
+   {
+    "name": "Autumn",
+    "role": "flex",
+    "rating": 69,
+    "stats": {
+     "r": 0.52,
+     "acs": 207,
+     "rounds": 412,
+     "agents": [
+      "viper",
+      "cypher",
+      "chamber"
+     ]
+    }
+   },
+   {
+    "name": "Life",
+    "role": "duelist",
+    "rating": 68,
+    "stats": {
+     "r": 0.41,
+     "acs": 219,
+     "rounds": 412,
+     "agents": [
+      "yoru",
+      "raze",
+      "clove"
+     ]
+    }
+   },
+   {
+    "name": "Lysoar",
+    "role": "controller",
+    "rating": 69,
+    "stats": {
+     "r": 0.4,
+     "acs": 157,
+     "rounds": 412,
+     "agents": [
+      "omen",
+      "viper",
+      "killjoy"
+     ]
+    }
+   },
+   {
+    "name": "BerLIN",
+    "role": "controller",
+    "rating": 69,
+    "stats": {
+     "r": 0.42,
+     "acs": 191,
+     "rounds": 412,
+     "agents": [
+      "harbor",
+      "omen",
+      "astra"
+     ]
+    }
+   },
+   {
+    "name": "AAAAY",
+    "role": "initiator",
+    "rating": 68,
+    "stats": {
+     "r": 0.42,
+     "acs": 187,
+     "rounds": 412,
+     "agents": [
+      "gekko",
+      "fade",
+      "sova"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "fut-esports-2024",
+  "team": "FUT Esports",
+  "tag": "FUT",
+  "year": 2024,
+  "region": "EMEA",
+  "color": "#c62f3a",
+  "events": [
+   "Masters Shanghai 2024",
+   "Champions 2024"
+  ],
+  "players": [
+   {
+    "name": "cNed",
+    "role": "duelist",
+    "rating": 68,
+    "stats": {
+     "r": 0.22,
+     "acs": 222,
+     "rounds": 393,
+     "agents": [
+      "raze",
+      "jett",
+      "chamber"
+     ]
+    }
+   },
+   {
+    "name": "qRaxs",
+    "role": "initiator",
+    "rating": 68,
+    "stats": {
+     "r": 0.21,
+     "acs": 176,
+     "rounds": 393,
+     "agents": [
+      "kayo",
+      "gekko",
+      "breach"
+     ]
+    }
+   },
+   {
+    "name": "AtaKaptan",
+    "role": "controller",
+    "rating": 68,
+    "stats": {
+     "r": 0.18,
+     "acs": 185,
+     "rounds": 393,
+     "agents": [
+      "omen",
+      "viper",
+      "brimstone"
+     ]
+    }
+   },
+   {
+    "name": "MrFaliN",
+    "role": "initiator",
+    "rating": 68,
+    "stats": {
+     "r": 0.17,
+     "acs": 175,
+     "rounds": 393,
+     "agents": [
+      "breach",
+      "sova",
+      "skye"
+     ]
+    }
+   },
+   {
+    "name": "yetujey",
+    "role": "sentinel",
+    "rating": 68,
+    "stats": {
+     "r": 0.24,
+     "acs": 198,
+     "rounds": 393,
+     "agents": [
+      "cypher",
+      "viper",
+      "killjoy"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "g2-esports-2024",
+  "team": "G2 Esports",
+  "tag": "G2",
+  "year": 2024,
+  "region": "Americas",
+  "color": "#e5322d",
+  "events": [
+   "Masters Shanghai 2024",
+   "Champions 2024"
+  ],
+  "players": [
+   {
+    "name": "valyn",
+    "role": "controller",
+    "rating": 68,
+    "igl": true,
+    "stats": {
+     "r": 0.36,
+     "acs": 187,
+     "rounds": 544,
+     "agents": [
+      "omen",
+      "harbor",
+      "brimstone"
+     ]
+    }
+   },
+   {
+    "name": "JonahP",
+    "role": "controller",
+    "rating": 68,
+    "stats": {
+     "r": 0.32,
+     "acs": 194,
+     "rounds": 544,
+     "agents": [
+      "viper",
+      "skye",
+      "breach"
+     ]
+    }
+   },
+   {
+    "name": "leaf",
+    "role": "sentinel",
+    "rating": 68,
+    "stats": {
+     "r": 0.36,
+     "acs": 208,
+     "rounds": 544,
+     "agents": [
+      "killjoy",
+      "viper",
+      "cypher"
+     ]
+    }
+   },
+   {
+    "name": "icy",
+    "role": "duelist",
+    "rating": 68,
+    "stats": {
+     "r": 0.34,
+     "acs": 194,
+     "rounds": 544,
+     "agents": [
+      "raze",
+      "gekko",
+      "yoru"
+     ]
+    }
+   },
+   {
+    "name": "trent",
+    "role": "initiator",
+    "rating": 68,
+    "stats": {
+     "r": 0.35,
+     "acs": 189,
+     "rounds": 544,
+     "agents": [
+      "sova",
+      "fade",
+      "gekko"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "gen-g-2024",
+  "team": "Gen.G",
+  "tag": "GEN",
+  "year": 2024,
+  "region": "Pacific",
+  "color": "#aa8a00",
+  "events": [
+   "Masters Madrid 2024",
+   "Masters Shanghai 2024",
+   "Champions 2024"
+  ],
+  "titles": [
+   "Masters Shanghai 2024"
+  ],
+  "players": [
+   {
+    "name": "Munchkin",
+    "role": "controller",
+    "rating": 72,
+    "stats": {
+     "r": 0.57,
+     "acs": 185,
+     "rounds": 869,
+     "agents": [
+      "viper",
+      "kayo"
+     ]
+    }
+   },
+   {
+    "name": "Meteor",
+    "role": "sentinel",
+    "rating": 73,
+    "stats": {
+     "r": 0.61,
+     "acs": 231,
+     "rounds": 869,
+     "agents": [
+      "killjoy",
+      "yoru",
+      "cypher"
+     ]
+    }
+   },
+   {
+    "name": "Karon",
+    "role": "controller",
+    "rating": 72,
+    "stats": {
+     "r": 0.57,
+     "acs": 196,
+     "rounds": 869,
+     "agents": [
+      "omen",
+      "astra",
+      "viper"
+     ]
+    }
+   },
+   {
+    "name": "t3xture",
+    "role": "duelist",
+    "rating": 68,
+    "stats": {
+     "r": 0.59,
+     "acs": 233,
+     "rounds": 869,
+     "agents": [
+      "jett",
+      "raze"
+     ]
+    }
+   },
+   {
+    "name": "Lakia",
+    "role": "initiator",
+    "rating": 68,
+    "igl": true,
+    "stats": {
+     "r": 0.41,
+     "acs": 163,
+     "rounds": 869,
+     "agents": [
+      "sova",
+      "fade",
+      "skye"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "karmine-corp-2024",
+  "team": "Karmine Corp",
+  "tag": "KC",
+  "year": 2024,
+  "region": "EMEA",
+  "color": "#2f7fd9",
+  "events": [
+   "Masters Madrid 2024"
+  ],
+  "players": [
+   {
+    "name": "N4RRATE",
+    "role": "initiator",
+    "rating": 89,
+    "stats": {
+     "r": 1.29,
+     "acs": 244,
+     "rounds": 157,
+     "agents": [
+      "fade",
+      "raze",
+      "gekko"
+     ]
+    }
+   },
+   {
+    "name": "MAGNUM",
+    "role": "sentinel",
+    "rating": 84,
+    "stats": {
+     "r": 1.04,
+     "acs": 195,
+     "rounds": 157,
+     "agents": [
+      "killjoy",
+      "fade",
+      "skye"
+     ]
+    }
+   },
+   {
+    "name": "marteen",
+    "role": "duelist",
+    "rating": 83,
+    "stats": {
+     "r": 1.03,
+     "acs": 216,
+     "rounds": 157,
+     "agents": [
+      "raze",
+      "jett",
+      "yoru"
+     ]
+    }
+   },
+   {
+    "name": "sh1n",
+    "role": "controller",
+    "rating": 83,
+    "stats": {
+     "r": 0.96,
+     "acs": 177,
+     "rounds": 157,
+     "agents": [
+      "omen",
+      "sage",
+      "astra"
+     ]
+    }
+   },
+   {
+    "name": "tomaszy",
+    "role": "controller",
+    "rating": 79,
+    "stats": {
+     "r": 0.75,
+     "acs": 140,
+     "rounds": 157,
+     "agents": [
+      "viper",
+      "omen",
+      "fade"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "kru-esports-2024",
+  "team": "KRÜ Esports",
+  "tag": "KRÜ",
+  "year": 2024,
+  "region": "Americas",
+  "color": "#e6007e",
+  "events": [
+   "Champions 2024"
+  ],
+  "players": [
+   {
+    "name": "keznit",
+    "role": "duelist",
+    "rating": 86,
+    "stats": {
+     "r": 1.18,
+     "acs": 248,
+     "rounds": 156,
+     "agents": [
+      "neon",
+      "raze",
+      "omen"
+     ]
+    }
+   },
+   {
+    "name": "Shyy",
+    "role": "sentinel",
+    "rating": 84,
+    "stats": {
+     "r": 1.07,
+     "acs": 212,
+     "rounds": 156,
+     "agents": [
+      "cypher",
+      "killjoy",
+      "viper"
+     ]
+    }
+   },
+   {
+    "name": "heat",
+    "role": "initiator",
+    "rating": 84,
+    "stats": {
+     "r": 1.03,
+     "acs": 191,
+     "rounds": 156,
+     "agents": [
+      "breach",
+      "fade",
+      "sova"
+     ]
+    }
+   },
+   {
+    "name": "Melser",
+    "role": "controller",
+    "rating": 82,
+    "stats": {
+     "r": 0.91,
+     "acs": 173,
+     "rounds": 156,
+     "agents": [
+      "omen",
+      "harbor",
+      "brimstone"
+     ]
+    }
+   },
+   {
+    "name": "mta",
+    "role": "initiator",
+    "rating": 81,
+    "stats": {
+     "r": 0.88,
+     "acs": 173,
+     "rounds": 156,
+     "agents": [
+      "sova",
+      "viper",
+      "kayo"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "leviatan-2024",
+  "team": "Leviatán",
+  "tag": "LEV",
+  "year": 2024,
+  "region": "Americas",
+  "color": "#2a9fd6",
+  "events": [
+   "Masters Shanghai 2024",
+   "Champions 2024"
+  ],
+  "players": [
+   {
+    "name": "C0M",
+    "role": "initiator",
+    "rating": 75,
+    "stats": {
+     "r": 0.7,
+     "acs": 180,
+     "rounds": 569,
+     "agents": [
+      "sova",
+      "fade",
+      "viper"
+     ]
+    }
+   },
+   {
+    "name": "tex",
+    "role": "sentinel",
+    "rating": 74,
+    "stats": {
+     "r": 0.63,
+     "acs": 201,
+     "rounds": 569,
+     "agents": [
+      "cypher",
+      "killjoy",
+      "gekko"
+     ]
+    }
+   },
+   {
+    "name": "Mazino",
+    "role": "flex",
+    "rating": 73,
+    "stats": {
+     "r": 0.68,
+     "acs": 198,
+     "rounds": 569,
+     "agents": [
+      "harbor",
+      "breach",
+      "skye"
+     ]
+    }
+   },
+   {
+    "name": "aspas",
+    "role": "duelist",
+    "rating": 77,
+    "stats": {
+     "r": 0.82,
+     "acs": 227,
+     "rounds": 569,
+     "agents": [
+      "jett",
+      "raze",
+      "neon"
+     ]
+    }
+   },
+   {
+    "name": "kiNgg",
+    "role": "controller",
+    "rating": 78,
+    "igl": true,
+    "stats": {
+     "r": 0.74,
+     "acs": 194,
+     "rounds": 569,
+     "agents": [
+      "omen",
+      "viper",
+      "brimstone"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "loud-2024",
+  "team": "LOUD",
+  "tag": "LOUD",
+  "year": 2024,
+  "region": "Americas",
+  "color": "#13d34e",
+  "events": [
+   "Masters Madrid 2024"
+  ],
+  "players": [
+   {
+    "name": "Less",
+    "role": "controller",
+    "rating": 89,
+    "stats": {
+     "r": 1.22,
+     "acs": 218,
+     "rounds": 250,
+     "agents": [
+      "viper",
+      "cypher"
+     ]
+    }
+   },
+   {
+    "name": "tuyz",
+    "role": "controller",
+    "rating": 89,
+    "stats": {
+     "r": 1.21,
+     "acs": 192,
+     "rounds": 250,
+     "agents": [
+      "omen",
+      "harbor",
+      "viper"
+     ]
+    }
+   },
+   {
+    "name": "cauanzin",
+    "role": "initiator",
+    "rating": 85,
+    "stats": {
+     "r": 1.05,
+     "acs": 218,
+     "rounds": 250,
+     "agents": [
+      "breach",
+      "sova"
+     ]
+    }
+   },
+   {
+    "name": "saadhak",
+    "role": "initiator",
+    "rating": 84,
+    "stats": {
+     "r": 1.01,
+     "acs": 194,
+     "rounds": 250,
+     "agents": [
+      "sova",
+      "kayo",
+      "killjoy"
+     ]
+    }
+   },
+   {
+    "name": "qck",
+    "role": "duelist",
+    "rating": 81,
+    "stats": {
+     "r": 0.94,
+     "acs": 215,
+     "rounds": 250,
+     "agents": [
+      "jett",
+      "phoenix",
+      "yoru"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "paper-rex-2024",
+  "team": "Paper Rex",
+  "tag": "PRX",
+  "year": 2024,
+  "region": "Pacific",
+  "color": "#a24bd6",
+  "events": [
+   "Masters Madrid 2024",
+   "Masters Shanghai 2024",
+   "Champions 2024"
+  ],
+  "players": [
+   {
+    "name": "something",
+    "role": "flex",
+    "rating": 76,
+    "stats": {
+     "r": 0.77,
+     "acs": 218,
+     "rounds": 677,
+     "agents": [
+      "jett",
+      "gekko",
+      "reyna"
+     ]
+    }
+   },
+   {
+    "name": "f0rsakeN",
+    "role": "flex",
+    "rating": 76,
+    "stats": {
+     "r": 0.76,
+     "acs": 202,
+     "rounds": 677,
+     "agents": [
+      "kayo",
+      "breach",
+      "cypher"
+     ]
+    }
+   },
+   {
+    "name": "d4v41",
+    "role": "flex",
+    "rating": 74,
+    "igl": true,
+    "stats": {
+     "r": 0.72,
+     "acs": 183,
+     "rounds": 677,
+     "agents": [
+      "skye",
+      "sage",
+      "omen"
+     ]
+    }
+   },
+   {
+    "name": "mindfreak",
+    "role": "controller",
+    "rating": 75,
+    "stats": {
+     "r": 0.67,
+     "acs": 178,
+     "rounds": 677,
+     "agents": [
+      "omen",
+      "viper",
+      "brimstone"
+     ]
+    }
+   },
+   {
+    "name": "Monyet",
+    "role": "flex",
+    "rating": 80,
+    "stats": {
+     "r": 0.87,
+     "acs": 198,
+     "rounds": 366,
+     "agents": [
+      "raze",
+      "omen",
+      "astra"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "sentinels-2024",
+  "team": "Sentinels",
+  "tag": "SEN",
+  "year": 2024,
+  "region": "Americas",
+  "color": "#ce0037",
+  "events": [
+   "Masters Madrid 2024",
+   "Champions 2024"
+  ],
+  "titles": [
+   "Masters Madrid 2024"
+  ],
+  "players": [
+   {
+    "name": "zekken",
+    "role": "duelist",
+    "rating": 87,
+    "stats": {
+     "r": 1.14,
+     "acs": 256,
+     "rounds": 782,
+     "agents": [
+      "raze",
+      "jett",
+      "neon"
+     ]
+    }
+   },
+   {
+    "name": "johnqt",
+    "role": "flex",
+    "rating": 86,
+    "igl": true,
+    "stats": {
+     "r": 1.06,
+     "acs": 182,
+     "rounds": 782,
+     "agents": [
+      "cypher",
+      "viper",
+      "killjoy"
+     ]
+    }
+   },
+   {
+    "name": "TenZ",
+    "role": "controller",
+    "rating": 88,
+    "stats": {
+     "r": 1.08,
+     "acs": 210,
+     "rounds": 782,
+     "agents": [
+      "omen",
+      "kayo",
+      "gekko"
+     ]
+    }
+   },
+   {
+    "name": "Zellsis",
+    "role": "flex",
+    "rating": 83,
+    "stats": {
+     "r": 0.98,
+     "acs": 182,
+     "rounds": 782,
+     "agents": [
+      "killjoy",
+      "viper",
+      "breach"
+     ]
+    }
+   },
+   {
+    "name": "Sacy",
+    "role": "initiator",
+    "rating": 83,
+    "stats": {
+     "r": 0.97,
+     "acs": 180,
+     "rounds": 782,
+     "agents": [
+      "fade",
+      "sova",
+      "skye"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "t1-2024",
+  "team": "T1",
+  "tag": "T1",
+  "year": 2024,
+  "region": "Pacific",
+  "color": "#e2012d",
+  "events": [
+   "Masters Shanghai 2024"
+  ],
+  "players": [
+   {
+    "name": "Rossy",
+    "role": "controller",
+    "rating": 69,
+    "stats": {
+     "r": 0,
+     "acs": 205,
+     "rounds": 103,
+     "agents": [
+      "viper",
+      "breach"
+     ]
+    }
+   },
+   {
+    "name": "Sayaplayer",
+    "role": "duelist",
+    "rating": 68,
+    "stats": {
+     "r": 0,
+     "acs": 171,
+     "rounds": 103,
+     "agents": [
+      "jett",
+      "sage",
+      "raze"
+     ]
+    }
+   },
+   {
+    "name": "xccurate",
+    "role": "sentinel",
+    "rating": 69,
+    "stats": {
+     "r": 0,
+     "acs": 178,
+     "rounds": 103,
+     "agents": [
+      "harbor",
+      "chamber",
+      "sage"
+     ]
+    }
+   },
+   {
+    "name": "iZu",
+    "role": "duelist",
+    "rating": 68,
+    "stats": {
+     "r": 0,
+     "acs": 211,
+     "rounds": 103,
+     "agents": [
+      "yoru",
+      "reyna",
+      "omen"
+     ]
+    }
+   },
+   {
+    "name": "carpe",
+    "role": "initiator",
+    "rating": 68,
+    "stats": {
+     "r": 0,
+     "acs": 198,
+     "rounds": 103,
+     "agents": [
+      "sova",
+      "fade",
+      "omen"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "talon-2024",
+  "team": "TALON",
+  "tag": "TLN",
+  "year": 2024,
+  "region": "Pacific",
+  "color": "#d1453b",
+  "events": [
+   "Champions 2024"
+  ],
+  "players": [
+   {
+    "name": "primmie",
+    "role": "flex",
+    "rating": 87,
+    "stats": {
+     "r": 1.22,
+     "acs": 244,
+     "rounds": 85,
+     "agents": [
+      "yoru",
+      "sage",
+      "clove"
+     ]
+    }
+   },
+   {
+    "name": "ban",
+    "role": "flex",
+    "rating": 83,
+    "stats": {
+     "r": 0.98,
+     "acs": 184,
+     "rounds": 85,
+     "agents": [
+      "skye",
+      "phoenix",
+      "deadlock"
+     ]
+    }
+   },
+   {
+    "name": "JitBoyS",
+    "role": "controller",
+    "rating": 80,
+    "stats": {
+     "r": 0.76,
+     "acs": 183,
+     "rounds": 85,
+     "agents": [
+      "omen",
+      "viper",
+      "clove"
+     ]
+    }
+   },
+   {
+    "name": "Governor",
+    "role": "duelist",
+    "rating": 79,
+    "stats": {
+     "r": 0.75,
+     "acs": 186,
+     "rounds": 85,
+     "agents": [
+      "neon",
+      "sova",
+      "raze"
+     ]
+    }
+   },
+   {
+    "name": "Crws",
+    "role": "initiator",
+    "rating": 76,
+    "stats": {
+     "r": 0.51,
+     "acs": 134,
+     "rounds": 85,
+     "agents": [
+      "fade",
+      "omen",
+      "kayo"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "team-heretics-2024",
+  "team": "Team Heretics",
+  "tag": "TH",
+  "year": 2024,
+  "region": "EMEA",
+  "color": "#c9a227",
+  "events": [
+   "Masters Madrid 2024",
+   "Masters Shanghai 2024",
+   "Champions 2024"
+  ],
+  "players": [
+   {
+    "name": "RieNs",
+    "role": "initiator",
+    "rating": 73,
+    "igl": true,
+    "stats": {
+     "r": 0.67,
+     "acs": 214,
+     "rounds": 1174,
+     "agents": [
+      "sova",
+      "viper",
+      "gekko"
+     ]
+    }
+   },
+   {
+    "name": "benjyfishy",
+    "role": "sentinel",
+    "rating": 71,
+    "stats": {
+     "r": 0.57,
+     "acs": 196,
+     "rounds": 1174,
+     "agents": [
+      "cypher",
+      "killjoy",
+      "viper"
+     ]
+    }
+   },
+   {
+    "name": "Boo",
+    "role": "controller",
+    "rating": 71,
+    "stats": {
+     "r": 0.56,
+     "acs": 177,
+     "rounds": 1174,
+     "agents": [
+      "omen",
+      "viper",
+      "astra"
+     ]
+    }
+   },
+   {
+    "name": "Wo0t",
+    "role": "flex",
+    "rating": 68,
+    "stats": {
+     "r": 0.52,
+     "acs": 216,
+     "rounds": 1044,
+     "agents": [
+      "raze",
+      "gekko",
+      "jett"
+     ]
+    }
+   },
+   {
+    "name": "MiniBoo",
+    "role": "duelist",
+    "rating": 83,
+    "stats": {
+     "r": 1.01,
+     "acs": 212,
+     "rounds": 682,
+     "agents": [
+      "raze",
+      "neon",
+      "jett"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "team-vitality-2024",
+  "team": "Team Vitality",
+  "tag": "VIT",
+  "year": 2024,
+  "region": "EMEA",
+  "color": "#e5c42a",
+  "events": [
+   "Champions 2024"
+  ],
+  "players": [
+   {
+    "name": "trexx",
+    "role": "initiator",
+    "rating": 88,
+    "stats": {
+     "r": 1.23,
+     "acs": 230,
+     "rounds": 151,
+     "agents": [
+      "sova",
+      "fade"
+     ]
+    }
+   },
+   {
+    "name": "Kicks",
+    "role": "initiator",
+    "rating": 84,
+    "stats": {
+     "r": 1.05,
+     "acs": 185,
+     "rounds": 151,
+     "agents": [
+      "kayo",
+      "gekko",
+      "breach"
+     ]
+    }
+   },
+   {
+    "name": "Sayf",
+    "role": "duelist",
+    "rating": 83,
+    "stats": {
+     "r": 1.01,
+     "acs": 206,
+     "rounds": 151,
+     "agents": [
+      "neon",
+      "jett",
+      "raze"
+     ]
+    }
+   },
+   {
+    "name": "runneR",
+    "role": "sentinel",
+    "rating": 82,
+    "stats": {
+     "r": 0.91,
+     "acs": 206,
+     "rounds": 151,
+     "agents": [
+      "cypher",
+      "killjoy",
+      "viper"
+     ]
+    }
+   },
+   {
+    "name": "ceNder",
+    "role": "controller",
+    "rating": 82,
+    "stats": {
+     "r": 0.88,
+     "acs": 169,
+     "rounds": 151,
+     "agents": [
+      "omen",
+      "viper"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "trace-esports-2024",
+  "team": "Trace Esports",
+  "tag": "TE",
+  "year": 2024,
+  "region": "China",
+  "color": "#4aa3b8",
+  "events": [
+   "Champions 2024"
+  ],
+  "players": [
+   {
+    "name": "Kai",
+    "role": "sentinel",
+    "rating": 85,
+    "stats": {
+     "r": 1.1,
+     "acs": 216,
+     "rounds": 208,
+     "agents": [
+      "cypher",
+      "jett",
+      "killjoy"
+     ]
+    }
+   },
+   {
+    "name": "LuoK1ng",
+    "role": "controller",
+    "rating": 85,
+    "stats": {
+     "r": 1.04,
+     "acs": 204,
+     "rounds": 208,
+     "agents": [
+      "omen",
+      "brimstone",
+      "astra"
+     ]
+    }
+   },
+   {
+    "name": "FengF",
+    "role": "duelist",
+    "rating": 81,
+    "stats": {
+     "r": 0.95,
+     "acs": 199,
+     "rounds": 208,
+     "agents": [
+      "raze",
+      "killjoy",
+      "cypher"
+     ]
+    }
+   },
+   {
+    "name": "heybay",
+    "role": "initiator",
+    "rating": 80,
+    "stats": {
+     "r": 0.86,
+     "acs": 164,
+     "rounds": 208,
+     "agents": [
+      "kayo",
+      "breach",
+      "deadlock"
+     ]
+    }
+   },
+   {
+    "name": "Biank",
+    "role": "initiator",
+    "rating": 79,
+    "stats": {
+     "r": 0.82,
+     "acs": 167,
+     "rounds": 208,
+     "agents": [
+      "sova",
+      "skye",
+      "fade"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "bilibili-gaming-2025",
+  "team": "Bilibili Gaming",
+  "tag": "BLG",
+  "year": 2025,
+  "region": "China",
+  "color": "#3fa9e0",
+  "events": [
+   "Masters Toronto 2025",
+   "Champions 2025"
+  ],
+  "players": [
+   {
+    "name": "whzy",
+    "role": "duelist",
+    "rating": 81,
+    "stats": {
+     "r": 0.96,
+     "acs": 220,
+     "rounds": 274,
+     "agents": [
+      "neon",
+      "raze",
+      "jett"
+     ]
+    }
+   },
+   {
+    "name": "rushia",
+    "role": "controller",
+    "rating": 83,
+    "stats": {
+     "r": 0.92,
+     "acs": 185,
+     "rounds": 274,
+     "agents": [
+      "omen",
+      "harbor",
+      "viper"
+     ]
+    }
+   },
+   {
+    "name": "nephh",
+    "role": "flex",
+    "rating": 82,
+    "stats": {
+     "r": 0.93,
+     "acs": 177,
+     "rounds": 274,
+     "agents": [
+      "viper",
+      "kayo",
+      "breach"
+     ]
+    }
+   },
+   {
+    "name": "Levius",
+    "role": "sentinel",
+    "rating": 82,
+    "stats": {
+     "r": 0.91,
+     "acs": 172,
+     "rounds": 274,
+     "agents": [
+      "cypher",
+      "killjoy",
+      "vyse"
+     ]
+    }
+   },
+   {
+    "name": "Knight",
+    "role": "initiator",
+    "rating": 82,
+    "stats": {
+     "r": 0.92,
+     "acs": 166,
+     "rounds": 274,
+     "agents": [
+      "sova",
+      "fade",
+      "cypher"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "dragon-ranger-gaming-2025",
+  "team": "Dragon Ranger Gaming",
+  "tag": "DRG",
+  "year": 2025,
+  "region": "Pacific",
+  "color": "#d4552f",
+  "events": [
+   "Champions 2025"
+  ],
+  "players": [
+   {
+    "name": "SpiritZ1",
+    "role": "duelist",
+    "rating": 83,
+    "stats": {
+     "r": 1.06,
+     "acs": 243,
+     "rounds": 98,
+     "agents": [
+      "yoru"
+     ]
+    }
+   },
+   {
+    "name": "Demon1",
+    "role": "sentinel",
+    "rating": 83,
+    "stats": {
+     "r": 1.01,
+     "acs": 175,
+     "rounds": 98,
+     "agents": [
+      "vyse",
+      "cypher"
+     ]
+    }
+   },
+   {
+    "name": "Nicc",
+    "role": "initiator",
+    "rating": 82,
+    "stats": {
+     "r": 0.93,
+     "acs": 183,
+     "rounds": 98,
+     "agents": [
+      "breach",
+      "fade",
+      "sova"
+     ]
+    }
+   },
+   {
+    "name": "Flex1n",
+    "role": "controller",
+    "rating": 81,
+    "stats": {
+     "r": 0.85,
+     "acs": 181,
+     "rounds": 98,
+     "agents": [
+      "omen"
+     ]
+    }
+   },
+   {
+    "name": "Akeman",
+    "role": "duelist",
+    "rating": 80,
+    "stats": {
+     "r": 0.85,
+     "acs": 194,
+     "rounds": 98,
+     "agents": [
+      "waylay",
+      "neon"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "drx-2025",
+  "team": "DRX",
+  "tag": "DRX",
+  "year": 2025,
+  "region": "Pacific",
+  "color": "#2c6fd1",
+  "events": [
+   "Masters Bangkok 2025",
+   "Champions 2025"
+  ],
+  "players": [
+   {
+    "name": "free1ng",
+    "role": "flex",
+    "rating": 81,
+    "stats": {
+     "r": 0.92,
+     "acs": 176,
+     "rounds": 626,
+     "agents": [
+      "vyse",
+      "cypher",
+      "tejo"
+     ]
+    }
+   },
+   {
+    "name": "BeYN",
+    "role": "initiator",
+    "rating": 84,
+    "stats": {
+     "r": 1,
+     "acs": 176,
+     "rounds": 626,
+     "agents": [
+      "sova",
+      "fade",
+      "breach"
+     ]
+    }
+   },
+   {
+    "name": "Flashback",
+    "role": "duelist",
+    "rating": 84,
+    "stats": {
+     "r": 1.03,
+     "acs": 214,
+     "rounds": 626,
+     "agents": [
+      "yoru",
+      "cypher",
+      "neon"
+     ]
+    }
+   },
+   {
+    "name": "MaKo",
+    "role": "controller",
+    "rating": 85,
+    "stats": {
+     "r": 0.99,
+     "acs": 172,
+     "rounds": 626,
+     "agents": [
+      "omen",
+      "brimstone",
+      "astra"
+     ]
+    }
+   },
+   {
+    "name": "HYUNMIN",
+    "role": "duelist",
+    "rating": 82,
+    "stats": {
+     "r": 0.99,
+     "acs": 212,
+     "rounds": 626,
+     "agents": [
+      "waylay",
+      "yoru",
+      "raze"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "edward-gaming-2025",
+  "team": "EDward Gaming",
+  "tag": "EDG",
+  "year": 2025,
+  "region": "China",
+  "color": "#6b6f75",
+  "events": [
+   "Masters Bangkok 2025",
+   "Champions 2025"
+  ],
+  "players": [
+   {
+    "name": "CHICHOO",
+    "role": "sentinel",
+    "rating": 87,
+    "stats": {
+     "r": 1.14,
+     "acs": 220,
+     "rounds": 432,
+     "agents": [
+      "viper",
+      "vyse",
+      "cypher"
+     ]
+    }
+   },
+   {
+    "name": "ZmjjKK",
+    "role": "duelist",
+    "rating": 83,
+    "stats": {
+     "r": 1.02,
+     "acs": 236,
+     "rounds": 432,
+     "agents": [
+      "yoru",
+      "jett",
+      "raze"
+     ]
+    }
+   },
+   {
+    "name": "Smoggy",
+    "role": "controller",
+    "rating": 86,
+    "stats": {
+     "r": 1.04,
+     "acs": 195,
+     "rounds": 432,
+     "agents": [
+      "omen",
+      "brimstone",
+      "astra"
+     ]
+    }
+   },
+   {
+    "name": "nobody",
+    "role": "initiator",
+    "rating": 82,
+    "stats": {
+     "r": 0.95,
+     "acs": 178,
+     "rounds": 432,
+     "agents": [
+      "tejo",
+      "sova",
+      "fade"
+     ]
+    }
+   },
+   {
+    "name": "S1Mon",
+    "role": "initiator",
+    "rating": 79,
+    "stats": {
+     "r": 0.83,
+     "acs": 152,
+     "rounds": 313,
+     "agents": [
+      "breach",
+      "kayo",
+      "fade"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "fnatic-2025",
+  "team": "Fnatic",
+  "tag": "FNC",
+  "year": 2025,
+  "region": "EMEA",
+  "color": "#ff5900",
+  "events": [
+   "Masters Toronto 2025",
+   "Champions 2025"
+  ],
+  "players": [
+   {
+    "name": "Chronicle",
+    "role": "flex",
+    "rating": 88,
+    "stats": {
+     "r": 1.1,
+     "acs": 205,
+     "rounds": 872,
+     "agents": [
+      "viper",
+      "vyse",
+      "breach"
+     ]
+    }
+   },
+   {
+    "name": "kaajak",
+    "role": "duelist",
+    "rating": 86,
+    "stats": {
+     "r": 1.11,
+     "acs": 224,
+     "rounds": 872,
+     "agents": [
+      "yoru",
+      "raze",
+      "waylay"
+     ]
+    }
+   },
+   {
+    "name": "crashies",
+    "role": "initiator",
+    "rating": 84,
+    "stats": {
+     "r": 1.01,
+     "acs": 180,
+     "rounds": 872,
+     "agents": [
+      "sova",
+      "fade"
+     ]
+    }
+   },
+   {
+    "name": "Boaster",
+    "role": "controller",
+    "rating": 81,
+    "igl": true,
+    "stats": {
+     "r": 0.87,
+     "acs": 144,
+     "rounds": 872,
+     "agents": [
+      "omen",
+      "astra",
+      "viper"
+     ]
+    }
+   },
+   {
+    "name": "Alfajer",
+    "role": "sentinel",
+    "rating": 87,
+    "stats": {
+     "r": 1.12,
+     "acs": 235,
+     "rounds": 810,
+     "agents": [
+      "killjoy",
+      "cypher",
+      "sage"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "g2-esports-2025",
+  "team": "G2 Esports",
+  "tag": "G2",
+  "year": 2025,
+  "region": "Americas",
+  "color": "#e5322d",
+  "events": [
+   "Masters Bangkok 2025",
+   "Masters Toronto 2025",
+   "Champions 2025"
+  ],
+  "players": [
+   {
+    "name": "trent",
+    "role": "initiator",
+    "rating": 88,
+    "stats": {
+     "r": 1.13,
+     "acs": 203,
+     "rounds": 826,
+     "agents": [
+      "tejo",
+      "sova",
+      "fade"
+     ]
+    }
+   },
+   {
+    "name": "valyn",
+    "role": "controller",
+    "rating": 86,
+    "igl": true,
+    "stats": {
+     "r": 1.03,
+     "acs": 186,
+     "rounds": 826,
+     "agents": [
+      "omen",
+      "astra",
+      "brimstone"
+     ]
+    }
+   },
+   {
+    "name": "leaf",
+    "role": "flex",
+    "rating": 88,
+    "stats": {
+     "r": 1.1,
+     "acs": 217,
+     "rounds": 826,
+     "agents": [
+      "viper",
+      "chamber",
+      "vyse"
+     ]
+    }
+   },
+   {
+    "name": "jawgemo",
+    "role": "duelist",
+    "rating": 83,
+    "stats": {
+     "r": 1.02,
+     "acs": 220,
+     "rounds": 826,
+     "agents": [
+      "yoru",
+      "raze",
+      "sage"
+     ]
+    }
+   },
+   {
+    "name": "JonahP",
+    "role": "initiator",
+    "rating": 82,
+    "stats": {
+     "r": 0.95,
+     "acs": 180,
+     "rounds": 826,
+     "agents": [
+      "breach",
+      "fade",
+      "viper"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "gen-g-2025",
+  "team": "Gen.G",
+  "tag": "GEN",
+  "year": 2025,
+  "region": "Pacific",
+  "color": "#aa8a00",
+  "events": [
+   "Masters Toronto 2025"
+  ],
+  "players": [
+   {
+    "name": "t3xture",
+    "role": "duelist",
+    "rating": 88,
+    "stats": {
+     "r": 1.23,
+     "acs": 254,
+     "rounds": 255,
+     "agents": [
+      "neon",
+      "jett",
+      "raze"
+     ]
+    }
+   },
+   {
+    "name": "Karon",
+    "role": "controller",
+    "rating": 85,
+    "stats": {
+     "r": 1.03,
+     "acs": 190,
+     "rounds": 255,
+     "agents": [
+      "omen"
+     ]
+    }
+   },
+   {
+    "name": "Ash",
+    "role": "initiator",
+    "rating": 84,
+    "stats": {
+     "r": 1.02,
+     "acs": 172,
+     "rounds": 255,
+     "agents": [
+      "sova",
+      "tejo",
+      "fade"
+     ]
+    }
+   },
+   {
+    "name": "Munchkin",
+    "role": "controller",
+    "rating": 84,
+    "stats": {
+     "r": 0.99,
+     "acs": 206,
+     "rounds": 255,
+     "agents": [
+      "viper",
+      "kayo"
+     ]
+    }
+   },
+   {
+    "name": "Foxy9",
+    "role": "sentinel",
+    "rating": 81,
+    "stats": {
+     "r": 0.88,
+     "acs": 174,
+     "rounds": 255,
+     "agents": [
+      "killjoy",
+      "deadlock",
+      "vyse"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "giantx-2025",
+  "team": "GIANTX",
+  "tag": "GX",
+  "year": 2025,
+  "region": "EMEA",
+  "color": "#9b5de5",
+  "events": [
+   "Champions 2025"
+  ],
+  "players": [
+   {
+    "name": "Cloud",
+    "role": "initiator",
+    "rating": 85,
+    "stats": {
+     "r": 1.07,
+     "acs": 203,
+     "rounds": 261,
+     "agents": [
+      "sova",
+      "fade",
+      "gekko"
+     ]
+    }
+   },
+   {
+    "name": "westside",
+    "role": "sentinel",
+    "rating": 84,
+    "stats": {
+     "r": 1,
+     "acs": 189,
+     "rounds": 261,
+     "agents": [
+      "cypher",
+      "deadlock",
+      "vyse"
+     ]
+    }
+   },
+   {
+    "name": "ara",
+    "role": "duelist",
+    "rating": 82,
+    "stats": {
+     "r": 0.97,
+     "acs": 207,
+     "rounds": 261,
+     "agents": [
+      "raze",
+      "neon",
+      "jett"
+     ]
+    }
+   },
+   {
+    "name": "Flickless",
+    "role": "flex",
+    "rating": 81,
+    "stats": {
+     "r": 0.92,
+     "acs": 173,
+     "rounds": 261,
+     "agents": [
+      "viper",
+      "breach",
+      "kayo"
+     ]
+    }
+   },
+   {
+    "name": "grubinho",
+    "role": "controller",
+    "rating": 80,
+    "stats": {
+     "r": 0.83,
+     "acs": 170,
+     "rounds": 261,
+     "agents": [
+      "omen",
+      "astra"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "mibr-2025",
+  "team": "MIBR",
+  "tag": "MIBR",
+  "year": 2025,
+  "region": "Americas",
+  "color": "#2d6cdf",
+  "events": [
+   "Masters Toronto 2025",
+   "Champions 2025"
+  ],
+  "players": [
+   {
+    "name": "Verno",
+    "role": "initiator",
+    "rating": 86,
+    "stats": {
+     "r": 1.07,
+     "acs": 202,
+     "rounds": 401,
+     "agents": [
+      "sova",
+      "fade"
+     ]
+    }
+   },
+   {
+    "name": "xenom",
+    "role": "controller",
+    "rating": 83,
+    "stats": {
+     "r": 0.92,
+     "acs": 155,
+     "rounds": 401,
+     "agents": [
+      "omen",
+      "astra",
+      "brimstone"
+     ]
+    }
+   },
+   {
+    "name": "cortezia",
+    "role": "sentinel",
+    "rating": 84,
+    "stats": {
+     "r": 1.01,
+     "acs": 189,
+     "rounds": 401,
+     "agents": [
+      "cypher",
+      "viper",
+      "killjoy"
+     ]
+    }
+   },
+   {
+    "name": "aspas",
+    "role": "duelist",
+    "rating": 88,
+    "stats": {
+     "r": 1.19,
+     "acs": 237,
+     "rounds": 401,
+     "agents": [
+      "neon",
+      "jett",
+      "waylay"
+     ]
+    }
+   },
+   {
+    "name": "artzin",
+    "role": "flex",
+    "rating": 81,
+    "stats": {
+     "r": 0.91,
+     "acs": 185,
+     "rounds": 401,
+     "agents": [
+      "kayo",
+      "viper",
+      "yoru"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "nrg-2025",
+  "team": "NRG",
+  "tag": "NRG",
+  "year": 2025,
+  "region": "Americas",
+  "color": "#ff6a13",
+  "events": [
+   "Champions 2025"
+  ],
+  "titles": [
+   "Champions 2025"
+  ],
+  "players": [
+   {
+    "name": "brawk",
+    "role": "initiator",
+    "rating": 88,
+    "stats": {
+     "r": 1.16,
+     "acs": 220,
+     "rounds": 377,
+     "agents": [
+      "sova",
+      "vyse"
+     ]
+    }
+   },
+   {
+    "name": "skuba",
+    "role": "flex",
+    "rating": 87,
+    "stats": {
+     "r": 1.09,
+     "acs": 193,
+     "rounds": 377,
+     "agents": [
+      "viper",
+      "vyse",
+      "killjoy"
+     ]
+    }
+   },
+   {
+    "name": "mada",
+    "role": "duelist",
+    "rating": 83,
+    "stats": {
+     "r": 1,
+     "acs": 211,
+     "rounds": 377,
+     "agents": [
+      "yoru",
+      "waylay",
+      "neon"
+     ]
+    }
+   },
+   {
+    "name": "s0m",
+    "role": "controller",
+    "rating": 84,
+    "stats": {
+     "r": 0.99,
+     "acs": 194,
+     "rounds": 377,
+     "agents": [
+      "omen",
+      "harbor",
+      "viper"
+     ]
+    }
+   },
+   {
+    "name": "Ethan",
+    "role": "flex",
+    "rating": 83,
+    "igl": true,
+    "stats": {
+     "r": 0.98,
+     "acs": 178,
+     "rounds": 377,
+     "agents": [
+      "omen",
+      "kayo",
+      "fade"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "paper-rex-2025",
+  "team": "Paper Rex",
+  "tag": "PRX",
+  "year": 2025,
+  "region": "Pacific",
+  "color": "#a24bd6",
+  "events": [
+   "Masters Toronto 2025",
+   "Champions 2025"
+  ],
+  "titles": [
+   "Masters Toronto 2025"
+  ],
+  "players": [
+   {
+    "name": "f0rsakeN",
+    "role": "controller",
+    "rating": 87,
+    "stats": {
+     "r": 1.08,
+     "acs": 210,
+     "rounds": 743,
+     "agents": [
+      "omen",
+      "sova",
+      "brimstone"
+     ]
+    }
+   },
+   {
+    "name": "Jinggg",
+    "role": "duelist",
+    "rating": 85,
+    "stats": {
+     "r": 1.08,
+     "acs": 227,
+     "rounds": 743,
+     "agents": [
+      "raze",
+      "omen",
+      "sage"
+     ]
+    }
+   },
+   {
+    "name": "d4v41",
+    "role": "sentinel",
+    "rating": 85,
+    "igl": true,
+    "stats": {
+     "r": 1.04,
+     "acs": 190,
+     "rounds": 743,
+     "agents": [
+      "vyse",
+      "viper",
+      "sage"
+     ]
+    }
+   },
+   {
+    "name": "PatMen",
+    "role": "initiator",
+    "rating": 82,
+    "stats": {
+     "r": 0.93,
+     "acs": 175,
+     "rounds": 743,
+     "agents": [
+      "fade",
+      "viper",
+      "sova"
+     ]
+    }
+   },
+   {
+    "name": "something",
+    "role": "duelist",
+    "rating": 83,
+    "stats": {
+     "r": 1.03,
+     "acs": 204,
+     "rounds": 743,
+     "agents": [
+      "yoru",
+      "sova",
+      "jett"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "rex-regum-qeon-2025",
+  "team": "Rex Regum Qeon",
+  "tag": "RRQ",
+  "year": 2025,
+  "region": "Pacific",
+  "color": "#e3a31b",
+  "events": [
+   "Masters Toronto 2025",
+   "Champions 2025"
+  ],
+  "players": [
+   {
+    "name": "Monyet",
+    "role": "controller",
+    "rating": 83,
+    "stats": {
+     "r": 0.94,
+     "acs": 184,
+     "rounds": 237,
+     "agents": [
+      "omen",
+      "neon",
+      "viper"
+     ]
+    }
+   },
+   {
+    "name": "xffero",
+    "role": "sentinel",
+    "rating": 81,
+    "stats": {
+     "r": 0.87,
+     "acs": 173,
+     "rounds": 237,
+     "agents": [
+      "cypher",
+      "viper",
+      "killjoy"
+     ]
+    }
+   },
+   {
+    "name": "Kushy",
+    "role": "initiator",
+    "rating": 81,
+    "stats": {
+     "r": 0.9,
+     "acs": 180,
+     "rounds": 237,
+     "agents": [
+      "sova",
+      "fade",
+      "kayo"
+     ]
+    }
+   },
+   {
+    "name": "Jemkin",
+    "role": "duelist",
+    "rating": 81,
+    "stats": {
+     "r": 0.92,
+     "acs": 208,
+     "rounds": 237,
+     "agents": [
+      "jett",
+      "yoru",
+      "waylay"
+     ]
+    }
+   },
+   {
+    "name": "crazyguy",
+    "role": "initiator",
+    "rating": 79,
+    "stats": {
+     "r": 0.79,
+     "acs": 149,
+     "rounds": 237,
+     "agents": [
+      "omen",
+      "sova",
+      "kayo"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "sentinels-2025",
+  "team": "Sentinels",
+  "tag": "SEN",
+  "year": 2025,
+  "region": "Americas",
+  "color": "#ce0037",
+  "events": [
+   "Masters Bangkok 2025",
+   "Masters Toronto 2025",
+   "Champions 2025"
+  ],
+  "players": [
+   {
+    "name": "N4RRATE",
+    "role": "initiator",
+    "rating": 85,
+    "stats": {
+     "r": 1.04,
+     "acs": 212,
+     "rounds": 478,
+     "agents": [
+      "fade",
+      "breach",
+      "gekko"
+     ]
+    }
+   },
+   {
+    "name": "bang",
+    "role": "controller",
+    "rating": 83,
+    "stats": {
+     "r": 0.92,
+     "acs": 174,
+     "rounds": 478,
+     "agents": [
+      "omen",
+      "viper",
+      "astra"
+     ]
+    }
+   },
+   {
+    "name": "zekken",
+    "role": "duelist",
+    "rating": 85,
+    "stats": {
+     "r": 1.07,
+     "acs": 227,
+     "rounds": 478,
+     "agents": [
+      "neon",
+      "raze",
+      "jett"
+     ]
+    }
+   },
+   {
+    "name": "johnqt",
+    "role": "flex",
+    "rating": 84,
+    "igl": true,
+    "stats": {
+     "r": 0.99,
+     "acs": 171,
+     "rounds": 478,
+     "agents": [
+      "viper",
+      "breach",
+      "kayo"
+     ]
+    }
+   },
+   {
+    "name": "Zellsis",
+    "role": "sentinel",
+    "rating": 81,
+    "stats": {
+     "r": 0.89,
+     "acs": 167,
+     "rounds": 478,
+     "agents": [
+      "vyse",
+      "cypher",
+      "viper"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "t1-2025",
+  "team": "T1",
+  "tag": "T1",
+  "year": 2025,
+  "region": "Pacific",
+  "color": "#e2012d",
+  "events": [
+   "Masters Bangkok 2025",
+   "Champions 2025"
+  ],
+  "titles": [
+   "Masters Bangkok 2025"
+  ],
+  "players": [
+   {
+    "name": "iZu",
+    "role": "flex",
+    "rating": 88,
+    "stats": {
+     "r": 1.11,
+     "acs": 204,
+     "rounds": 601,
+     "agents": [
+      "yoru",
+      "cypher",
+      "fade"
+     ]
+    }
+   },
+   {
+    "name": "BuZz",
+    "role": "duelist",
+    "rating": 83,
+    "stats": {
+     "r": 1.02,
+     "acs": 227,
+     "rounds": 601,
+     "agents": [
+      "raze",
+      "neon",
+      "yoru"
+     ]
+    }
+   },
+   {
+    "name": "Meteor",
+    "role": "flex",
+    "rating": 85,
+    "stats": {
+     "r": 1.04,
+     "acs": 228,
+     "rounds": 601,
+     "agents": [
+      "vyse",
+      "iso",
+      "viper"
+     ]
+    }
+   },
+   {
+    "name": "stax",
+    "role": "initiator",
+    "rating": 82,
+    "igl": true,
+    "stats": {
+     "r": 0.95,
+     "acs": 167,
+     "rounds": 601,
+     "agents": [
+      "sova",
+      "fade",
+      "kayo"
+     ]
+    }
+   },
+   {
+    "name": "Sylvan",
+    "role": "controller",
+    "rating": 85,
+    "stats": {
+     "r": 1.02,
+     "acs": 187,
+     "rounds": 408,
+     "agents": [
+      "omen",
+      "brimstone",
+      "astra"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "team-heretics-2025",
+  "team": "Team Heretics",
+  "tag": "TH",
+  "year": 2025,
+  "region": "EMEA",
+  "color": "#c9a227",
+  "events": [
+   "Masters Toronto 2025",
+   "Champions 2025"
+  ],
+  "players": [
+   {
+    "name": "Wo0t",
+    "role": "flex",
+    "rating": 84,
+    "stats": {
+     "r": 1.01,
+     "acs": 208,
+     "rounds": 337,
+     "agents": [
+      "chamber",
+      "viper",
+      "jett"
+     ]
+    }
+   },
+   {
+    "name": "RieNs",
+    "role": "initiator",
+    "rating": 86,
+    "igl": true,
+    "stats": {
+     "r": 1.09,
+     "acs": 218,
+     "rounds": 337,
+     "agents": [
+      "fade",
+      "sova",
+      "viper"
+     ]
+    }
+   },
+   {
+    "name": "benjyfishy",
+    "role": "sentinel",
+    "rating": 81,
+    "stats": {
+     "r": 0.88,
+     "acs": 176,
+     "rounds": 337,
+     "agents": [
+      "deadlock",
+      "cypher",
+      "vyse"
+     ]
+    }
+   },
+   {
+    "name": "Boo",
+    "role": "controller",
+    "rating": 81,
+    "stats": {
+     "r": 0.85,
+     "acs": 145,
+     "rounds": 337,
+     "agents": [
+      "omen",
+      "astra",
+      "brimstone"
+     ]
+    }
+   },
+   {
+    "name": "MiniBoo",
+    "role": "duelist",
+    "rating": 79,
+    "stats": {
+     "r": 0.88,
+     "acs": 198,
+     "rounds": 337,
+     "agents": [
+      "yoru",
+      "raze",
+      "waylay"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "team-liquid-2025",
+  "team": "Team Liquid",
+  "tag": "TL",
+  "year": 2025,
+  "region": "EMEA",
+  "color": "#1e4f8a",
+  "events": [
+   "Masters Bangkok 2025",
+   "Masters Toronto 2025",
+   "Champions 2025"
+  ],
+  "players": [
+   {
+    "name": "keiko",
+    "role": "controller",
+    "rating": 87,
+    "stats": {
+     "r": 1.07,
+     "acs": 204,
+     "rounds": 490,
+     "agents": [
+      "omen",
+      "raze",
+      "harbor"
+     ]
+    }
+   },
+   {
+    "name": "kamo",
+    "role": "duelist",
+    "rating": 81,
+    "stats": {
+     "r": 0.96,
+     "acs": 210,
+     "rounds": 490,
+     "agents": [
+      "yoru",
+      "jett",
+      "neon"
+     ]
+    }
+   },
+   {
+    "name": "paTiTek",
+    "role": "initiator",
+    "rating": 79,
+    "stats": {
+     "r": 0.82,
+     "acs": 163,
+     "rounds": 490,
+     "agents": [
+      "sova",
+      "fade",
+      "kayo"
+     ]
+    }
+   },
+   {
+    "name": "nAts",
+    "role": "flex",
+    "rating": 86,
+    "stats": {
+     "r": 1.05,
+     "acs": 210,
+     "rounds": 414,
+     "agents": [
+      "cypher",
+      "viper",
+      "chamber"
+     ]
+    }
+   },
+   {
+    "name": "kamyk",
+    "role": "initiator",
+    "rating": 81,
+    "stats": {
+     "r": 0.86,
+     "acs": 177,
+     "rounds": 155,
+     "agents": [
+      "tejo",
+      "sova",
+      "astra"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "team-vitality-2025",
+  "team": "Team Vitality",
+  "tag": "VIT",
+  "year": 2025,
+  "region": "EMEA",
+  "color": "#e5c42a",
+  "events": [
+   "Masters Bangkok 2025"
+  ],
+  "players": [
+   {
+    "name": "Derke",
+    "role": "duelist",
+    "rating": 87,
+    "stats": {
+     "r": 1.18,
+     "acs": 261,
+     "rounds": 225,
+     "agents": [
+      "raze",
+      "yoru",
+      "jett"
+     ]
+    }
+   },
+   {
+    "name": "trexx",
+    "role": "initiator",
+    "rating": 85,
+    "stats": {
+     "r": 1.09,
+     "acs": 206,
+     "rounds": 225,
+     "agents": [
+      "fade",
+      "brimstone",
+      "sova"
+     ]
+    }
+   },
+   {
+    "name": "Less",
+    "role": "controller",
+    "rating": 85,
+    "stats": {
+     "r": 1.03,
+     "acs": 202,
+     "rounds": 225,
+     "agents": [
+      "viper",
+      "cypher",
+      "brimstone"
+     ]
+    }
+   },
+   {
+    "name": "Kicks",
+    "role": "initiator",
+    "rating": 82,
+    "stats": {
+     "r": 0.94,
+     "acs": 178,
+     "rounds": 225,
+     "agents": [
+      "breach",
+      "skye",
+      "omen"
+     ]
+    }
+   },
+   {
+    "name": "Sayf",
+    "role": "flex",
+    "rating": 77,
+    "stats": {
+     "r": 0.75,
+     "acs": 155,
+     "rounds": 225,
+     "agents": [
+      "tejo",
+      "vyse",
+      "omen"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "trace-esports-2025",
+  "team": "Trace Esports",
+  "tag": "TE",
+  "year": 2025,
+  "region": "China",
+  "color": "#4aa3b8",
+  "events": [
+   "Masters Bangkok 2025"
+  ],
+  "players": [
+   {
+    "name": "Kai",
+    "role": "flex",
+    "rating": 82,
+    "stats": {
+     "r": 0.92,
+     "acs": 205,
+     "rounds": 74,
+     "agents": [
+      "vyse",
+      "jett"
+     ]
+    }
+   },
+   {
+    "name": "Biank",
+    "role": "initiator",
+    "rating": 81,
+    "stats": {
+     "r": 0.85,
+     "acs": 170,
+     "rounds": 74,
+     "agents": [
+      "fade",
+      "sova"
+     ]
+    }
+   },
+   {
+    "name": "LuoK1ng",
+    "role": "controller",
+    "rating": 80,
+    "stats": {
+     "r": 0.74,
+     "acs": 158,
+     "rounds": 74,
+     "agents": [
+      "omen",
+      "astra"
+     ]
+    }
+   },
+   {
+    "name": "heybay",
+    "role": "flex",
+    "rating": 79,
+    "stats": {
+     "r": 0.69,
+     "acs": 137,
+     "rounds": 74,
+     "agents": [
+      "viper",
+      "kayo",
+      "breach"
+     ]
+    }
+   },
+   {
+    "name": "FengF",
+    "role": "flex",
+    "rating": 77,
+    "stats": {
+     "r": 0.55,
+     "acs": 152,
+     "rounds": 74,
+     "agents": [
+      "raze",
+      "omen",
+      "cypher"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "wolves-esports-2025",
+  "team": "Wolves Esports",
+  "tag": "WOL",
+  "year": 2025,
+  "region": "Pacific",
+  "color": "#d9a62e",
+  "events": [
+   "Masters Toronto 2025"
+  ],
+  "players": [
+   {
+    "name": "Spring",
+    "role": "controller",
+    "rating": 90,
+    "stats": {
+     "r": 1.21,
+     "acs": 244,
+     "rounds": 349,
+     "agents": [
+      "viper",
+      "omen",
+      "astra"
+     ]
+    }
+   },
+   {
+    "name": "Juicy",
+    "role": "duelist",
+    "rating": 81,
+    "stats": {
+     "r": 0.95,
+     "acs": 215,
+     "rounds": 349,
+     "agents": [
+      "raze",
+      "yoru",
+      "jett"
+     ]
+    }
+   },
+   {
+    "name": "SiuFatBB",
+    "role": "initiator",
+    "rating": 81,
+    "stats": {
+     "r": 0.91,
+     "acs": 151,
+     "rounds": 349,
+     "agents": [
+      "fade",
+      "sova"
+     ]
+    }
+   },
+   {
+    "name": "Lysoar",
+    "role": "flex",
+    "rating": 81,
+    "stats": {
+     "r": 0.91,
+     "acs": 174,
+     "rounds": 349,
+     "agents": [
+      "omen",
+      "deadlock",
+      "killjoy"
+     ]
+    }
+   },
+   {
+    "name": "Yuicaw",
+    "role": "sentinel",
+    "rating": 81,
+    "stats": {
+     "r": 0.89,
+     "acs": 176,
+     "rounds": 349,
+     "agents": [
+      "cypher",
+      "killjoy",
+      "gekko"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "xi-lai-gaming-2025",
+  "team": "Xi Lai Gaming",
+  "tag": "XLG",
+  "year": 2025,
+  "region": "Pacific",
+  "color": "#d6403a",
+  "events": [
+   "Masters Toronto 2025",
+   "Champions 2025"
+  ],
+  "players": [
+   {
+    "name": "happywei",
+    "role": "sentinel",
+    "rating": 84,
+    "stats": {
+     "r": 1.04,
+     "acs": 220,
+     "rounds": 232,
+     "agents": [
+      "cypher",
+      "viper",
+      "omen"
+     ]
+    }
+   },
+   {
+    "name": "Rarga",
+    "role": "duelist",
+    "rating": 81,
+    "stats": {
+     "r": 0.93,
+     "acs": 213,
+     "rounds": 232,
+     "agents": [
+      "yoru",
+      "neon",
+      "raze"
+     ]
+    }
+   },
+   {
+    "name": "Viva",
+    "role": "initiator",
+    "rating": 81,
+    "stats": {
+     "r": 0.9,
+     "acs": 163,
+     "rounds": 232,
+     "agents": [
+      "sova",
+      "brimstone",
+      "fade"
+     ]
+    }
+   },
+   {
+    "name": "coconut",
+    "role": "controller",
+    "rating": 78,
+    "stats": {
+     "r": 0.73,
+     "acs": 142,
+     "rounds": 232,
+     "agents": [
+      "omen",
+      "gekko",
+      "astra"
+     ]
+    }
+   },
+   {
+    "name": "NoMan",
+    "role": "flex",
+    "rating": 85,
+    "stats": {
+     "r": 1.08,
+     "acs": 217,
+     "rounds": 157,
+     "agents": [
+      "skye",
+      "neon",
+      "jett"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "100-thieves-2026",
+  "team": "100 Thieves",
+  "tag": "100T",
+  "year": 2026,
+  "region": "Americas",
+  "color": "#c8102e",
+  "events": [
+   "Champions 2026"
+  ],
+  "players": [
+   {
+    "name": "Cryocells",
+    "role": "sentinel",
+    "rating": 88,
+    "stats": {
+     "r": 1.17,
+     "acs": 221,
+     "rounds": 376,
+     "agents": [
+      "chamber",
+      "cypher"
+     ]
+    }
+   },
+   {
+    "name": "Timotino",
+    "role": "duelist",
+    "rating": 85,
+    "stats": {
+     "r": 1.09,
+     "acs": 238,
+     "rounds": 376,
+     "agents": [
+      "neon",
+      "jett"
+     ]
+    }
+   },
+   {
+    "name": "Asuna",
+    "role": "flex",
+    "rating": 86,
+    "stats": {
+     "r": 1.07,
+     "acs": 203,
+     "rounds": 376,
+     "agents": [
+      "phoenix",
+      "omen",
+      "sage"
+     ]
+    }
+   },
+   {
+    "name": "bang",
+    "role": "controller",
+    "rating": 87,
+    "stats": {
+     "r": 1.07,
+     "acs": 198,
+     "rounds": 376,
+     "agents": [
+      "omen",
+      "harbor",
+      "viper"
+     ]
+    }
+   },
+   {
+    "name": "vora",
+    "role": "initiator",
+    "rating": 83,
+    "stats": {
+     "r": 0.98,
+     "acs": 175,
+     "rounds": 376,
+     "agents": [
+      "sova",
+      "fade",
+      "skye"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "all-gamers-2026",
+  "team": "All Gamers",
+  "tag": "AG",
+  "year": 2026,
+  "region": "China",
+  "color": "#3fb5a0",
+  "events": [
+   "Masters Santiago 2026"
+  ],
+  "players": [
+   {
+    "name": "f4ngeer",
+    "role": "duelist",
+    "rating": 82,
+    "stats": {
+     "r": 0.98,
+     "acs": 210,
+     "rounds": 152,
+     "agents": [
+      "yoru",
+      "waylay",
+      "chamber"
+     ]
+    }
+   },
+   {
+    "name": "K1ra",
+    "role": "flex",
+    "rating": 82,
+    "stats": {
+     "r": 0.95,
+     "acs": 192,
+     "rounds": 152,
+     "agents": [
+      "raze",
+      "astra",
+      "omen"
+     ]
+    }
+   },
+   {
+    "name": "Shr1mp",
+    "role": "initiator",
+    "rating": 81,
+    "stats": {
+     "r": 0.9,
+     "acs": 160,
+     "rounds": 152,
+     "agents": [
+      "fade",
+      "skye",
+      "sova"
+     ]
+    }
+   },
+   {
+    "name": "Au1",
+    "role": "controller",
+    "rating": 82,
+    "stats": {
+     "r": 0.88,
+     "acs": 193,
+     "rounds": 152,
+     "agents": [
+      "viper",
+      "killjoy",
+      "harbor"
+     ]
+    }
+   },
+   {
+    "name": "iamgrq",
+    "role": "flex",
+    "rating": 80,
+    "stats": {
+     "r": 0.83,
+     "acs": 176,
+     "rounds": 152,
+     "agents": [
+      "omen",
+      "waylay",
+      "neon"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "bbl-esports-2026",
+  "team": "BBL Esports",
+  "tag": "BBL",
+  "year": 2026,
+  "region": "EMEA",
+  "color": "#3aa0d8",
+  "events": [
+   "Masters Santiago 2026"
+  ],
+  "players": [
+   {
+    "name": "Lar0k",
+    "role": "duelist",
+    "rating": 84,
+    "stats": {
+     "r": 1.07,
+     "acs": 219,
+     "rounds": 176,
+     "agents": [
+      "neon",
+      "waylay",
+      "jett"
+     ]
+    }
+   },
+   {
+    "name": "Loita",
+    "role": "controller",
+    "rating": 85,
+    "stats": {
+     "r": 1.05,
+     "acs": 192,
+     "rounds": 176,
+     "agents": [
+      "omen",
+      "viper",
+      "astra"
+     ]
+    }
+   },
+   {
+    "name": "lovers rock",
+    "role": "duelist",
+    "rating": 81,
+    "stats": {
+     "r": 0.93,
+     "acs": 197,
+     "rounds": 176,
+     "agents": [
+      "yoru"
+     ]
+    }
+   },
+   {
+    "name": "Crewen",
+    "role": "sentinel",
+    "rating": 82,
+    "stats": {
+     "r": 0.92,
+     "acs": 189,
+     "rounds": 176,
+     "agents": [
+      "cypher",
+      "viper"
+     ]
+    }
+   },
+   {
+    "name": "Rosé",
+    "role": "initiator",
+    "rating": 78,
+    "stats": {
+     "r": 0.74,
+     "acs": 157,
+     "rounds": 176,
+     "agents": [
+      "sova",
+      "fade"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "dragon-ranger-gaming-2026",
+  "team": "Dragon Ranger Gaming",
+  "tag": "DRG",
+  "year": 2026,
+  "region": "Pacific",
+  "color": "#d4552f",
+  "events": [
+   "Masters London 2026"
+  ],
+  "players": [
+   {
+    "name": "vo0kashu",
+    "role": "sentinel",
+    "rating": 86,
+    "stats": {
+     "r": 1.21,
+     "acs": 245,
+     "rounds": 97,
+     "agents": [
+      "cypher",
+      "viper",
+      "vyse"
+     ]
+    }
+   },
+   {
+    "name": "Nicc",
+    "role": "initiator",
+    "rating": 84,
+    "stats": {
+     "r": 1.08,
+     "acs": 191,
+     "rounds": 97,
+     "agents": [
+      "skye",
+      "fade",
+      "sova"
+     ]
+    }
+   },
+   {
+    "name": "SpiritZ1",
+    "role": "duelist",
+    "rating": 80,
+    "stats": {
+     "r": 0.84,
+     "acs": 197,
+     "rounds": 97,
+     "agents": [
+      "waylay",
+      "jett"
+     ]
+    }
+   },
+   {
+    "name": "Flex1n",
+    "role": "controller",
+    "rating": 81,
+    "stats": {
+     "r": 0.8,
+     "acs": 151,
+     "rounds": 97,
+     "agents": [
+      "omen",
+      "astra",
+      "brimstone"
+     ]
+    }
+   },
+   {
+    "name": "Life",
+    "role": "duelist",
+    "rating": 78,
+    "stats": {
+     "r": 0.75,
+     "acs": 172,
+     "rounds": 97,
+     "agents": [
+      "chamber",
+      "phoenix",
+      "neon"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "edward-gaming-2026",
+  "team": "EDward Gaming",
+  "tag": "EDG",
+  "year": 2026,
+  "region": "China",
+  "color": "#6b6f75",
+  "events": [
+   "Masters Santiago 2026",
+   "Masters London 2026",
+   "Champions 2026"
+  ],
+  "players": [
+   {
+    "name": "ZmjjKK",
+    "role": "duelist",
+    "rating": 83,
+    "stats": {
+     "r": 1,
+     "acs": 216,
+     "rounds": 417,
+     "agents": [
+      "jett",
+      "neon",
+      "chamber"
+     ]
+    }
+   },
+   {
+    "name": "CHICHOO",
+    "role": "controller",
+    "rating": 83,
+    "stats": {
+     "r": 0.95,
+     "acs": 175,
+     "rounds": 417,
+     "agents": [
+      "viper",
+      "omen",
+      "astra"
+     ]
+    }
+   },
+   {
+    "name": "Smoggy",
+    "role": "flex",
+    "rating": 80,
+    "stats": {
+     "r": 0.88,
+     "acs": 183,
+     "rounds": 417,
+     "agents": [
+      "raze",
+      "omen",
+      "phoenix"
+     ]
+    }
+   },
+   {
+    "name": "nobody",
+    "role": "initiator",
+    "rating": 80,
+    "stats": {
+     "r": 0.85,
+     "acs": 176,
+     "rounds": 417,
+     "agents": [
+      "skye",
+      "sova",
+      "fade"
+     ]
+    }
+   },
+   {
+    "name": "Jieni7",
+    "role": "sentinel",
+    "rating": 82,
+    "stats": {
+     "r": 0.91,
+     "acs": 180,
+     "rounds": 260,
+     "agents": [
+      "vyse",
+      "omen",
+      "cypher"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "full-sense-2026",
+  "team": "FULL SENSE",
+  "tag": "FS",
+  "year": 2026,
+  "region": "Pacific",
+  "color": "#e94b3c",
+  "events": [
+   "Masters London 2026"
+  ],
+  "players": [
+   {
+    "name": "primmie",
+    "role": "duelist",
+    "rating": 89,
+    "stats": {
+     "r": 1.4,
+     "acs": 281,
+     "rounds": 100,
+     "agents": [
+      "jett",
+      "phoenix"
+     ]
+    }
+   },
+   {
+    "name": "Crws",
+    "role": "controller",
+    "rating": 81,
+    "stats": {
+     "r": 0.82,
+     "acs": 161,
+     "rounds": 100,
+     "agents": [
+      "viper",
+      "brimstone",
+      "omen"
+     ]
+    }
+   },
+   {
+    "name": "Killua",
+    "role": "initiator",
+    "rating": 79,
+    "stats": {
+     "r": 0.75,
+     "acs": 152,
+     "rounds": 100,
+     "agents": [
+      "fade",
+      "sova"
+     ]
+    }
+   },
+   {
+    "name": "JitBoyS",
+    "role": "duelist",
+    "rating": 78,
+    "stats": {
+     "r": 0.71,
+     "acs": 160,
+     "rounds": 100,
+     "agents": [
+      "neon",
+      "sage",
+      "phoenix"
+     ]
+    }
+   },
+   {
+    "name": "Leviathan",
+    "role": "flex",
+    "rating": 77,
+    "stats": {
+     "r": 0.65,
+     "acs": 146,
+     "rounds": 100,
+     "agents": [
+      "omen",
+      "cypher",
+      "chamber"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "furia-2026",
+  "team": "FURIA",
+  "tag": "FUR",
+  "year": 2026,
+  "region": "Americas",
+  "color": "#8a8f98",
+  "events": [
+   "Masters Santiago 2026"
+  ],
+  "players": [
+   {
+    "name": "eeiu",
+    "role": "initiator",
+    "rating": 87,
+    "stats": {
+     "r": 1.24,
+     "acs": 244,
+     "rounds": 126,
+     "agents": [
+      "sova",
+      "fade"
+     ]
+    }
+   },
+   {
+    "name": "koalanoob",
+    "role": "flex",
+    "rating": 81,
+    "stats": {
+     "r": 0.9,
+     "acs": 190,
+     "rounds": 126,
+     "agents": [
+      "omen",
+      "yoru"
+     ]
+    }
+   },
+   {
+    "name": "artzin",
+    "role": "controller",
+    "rating": 82,
+    "stats": {
+     "r": 0.89,
+     "acs": 186,
+     "rounds": 126,
+     "agents": [
+      "omen",
+      "killjoy",
+      "astra"
+     ]
+    }
+   },
+   {
+    "name": "nerve",
+    "role": "controller",
+    "rating": 82,
+    "stats": {
+     "r": 0.87,
+     "acs": 172,
+     "rounds": 126,
+     "agents": [
+      "viper",
+      "tejo"
+     ]
+    }
+   },
+   {
+    "name": "alym",
+    "role": "duelist",
+    "rating": 78,
+    "stats": {
+     "r": 0.76,
+     "acs": 181,
+     "rounds": 126,
+     "agents": [
+      "neon",
+      "waylay"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "fut-esports-2026",
+  "team": "FUT Esports",
+  "tag": "FUT",
+  "year": 2026,
+  "region": "EMEA",
+  "color": "#c62f3a",
+  "events": [
+   "Masters London 2026",
+   "Champions 2026"
+  ],
+  "players": [
+   {
+    "name": "xeus",
+    "role": "duelist",
+    "rating": 83,
+    "stats": {
+     "r": 1.01,
+     "acs": 216,
+     "rounds": 441,
+     "agents": [
+      "raze",
+      "waylay",
+      "jett"
+     ]
+    }
+   },
+   {
+    "name": "s0pp",
+    "role": "duelist",
+    "rating": 83,
+    "stats": {
+     "r": 1.01,
+     "acs": 223,
+     "rounds": 441,
+     "agents": [
+      "jett",
+      "neon",
+      "chamber"
+     ]
+    }
+   },
+   {
+    "name": "yetujey",
+    "role": "sentinel",
+    "rating": 85,
+    "stats": {
+     "r": 1.03,
+     "acs": 196,
+     "rounds": 441,
+     "agents": [
+      "cypher",
+      "vyse",
+      "astra"
+     ]
+    }
+   },
+   {
+    "name": "sociablEE",
+    "role": "controller",
+    "rating": 84,
+    "stats": {
+     "r": 0.99,
+     "acs": 182,
+     "rounds": 441,
+     "agents": [
+      "omen",
+      "brimstone",
+      "fade"
+     ]
+    }
+   },
+   {
+    "name": "KROSTALY",
+    "role": "initiator",
+    "rating": 84,
+    "stats": {
+     "r": 1,
+     "acs": 182,
+     "rounds": 441,
+     "agents": [
+      "fade",
+      "sova",
+      "kayo"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "g2-esports-2026",
+  "team": "G2 Esports",
+  "tag": "G2",
+  "year": 2026,
+  "region": "Americas",
+  "color": "#e5322d",
+  "events": [
+   "Masters Santiago 2026",
+   "Masters London 2026",
+   "Champions 2026"
+  ],
+  "players": [
+   {
+    "name": "trent",
+    "role": "initiator",
+    "rating": 88,
+    "stats": {
+     "r": 1.12,
+     "acs": 199,
+     "rounds": 797,
+     "agents": [
+      "sova",
+      "fade",
+      "skye"
+     ]
+    }
+   },
+   {
+    "name": "valyn",
+    "role": "controller",
+    "rating": 86,
+    "igl": true,
+    "stats": {
+     "r": 1.02,
+     "acs": 191,
+     "rounds": 797,
+     "agents": [
+      "omen",
+      "astra",
+      "harbor"
+     ]
+    }
+   },
+   {
+    "name": "jawgemo",
+    "role": "duelist",
+    "rating": 82,
+    "stats": {
+     "r": 0.98,
+     "acs": 216,
+     "rounds": 797,
+     "agents": [
+      "neon",
+      "raze",
+      "phoenix"
+     ]
+    }
+   },
+   {
+    "name": "leaf",
+    "role": "controller",
+    "rating": 85,
+    "stats": {
+     "r": 0.98,
+     "acs": 203,
+     "rounds": 797,
+     "agents": [
+      "viper",
+      "astra",
+      "vyse"
+     ]
+    }
+   },
+   {
+    "name": "BABYBAY",
+    "role": "flex",
+    "rating": 83,
+    "stats": {
+     "r": 0.97,
+     "acs": 193,
+     "rounds": 797,
+     "agents": [
+      "chamber",
+      "waylay",
+      "vyse"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "gentle-mates-2026",
+  "team": "Gentle Mates",
+  "tag": "M8",
+  "year": 2026,
+  "region": "EMEA",
+  "color": "#5a6ad6",
+  "events": [
+   "Masters Santiago 2026"
+  ],
+  "players": [
+   {
+    "name": "marteen",
+    "role": "duelist",
+    "rating": 92,
+    "stats": {
+     "r": 1.41,
+     "acs": 268,
+     "rounds": 186,
+     "agents": [
+      "yoru",
+      "phoenix"
+     ]
+    }
+   },
+   {
+    "name": "starxo",
+    "role": "initiator",
+    "rating": 85,
+    "stats": {
+     "r": 1.06,
+     "acs": 186,
+     "rounds": 186,
+     "agents": [
+      "fade",
+      "sova"
+     ]
+    }
+   },
+   {
+    "name": "Minny",
+    "role": "flex",
+    "rating": 82,
+    "stats": {
+     "r": 0.94,
+     "acs": 182,
+     "rounds": 186,
+     "agents": [
+      "cypher",
+      "viper",
+      "kayo"
+     ]
+    }
+   },
+   {
+    "name": "GLYPH",
+    "role": "controller",
+    "rating": 83,
+    "stats": {
+     "r": 0.93,
+     "acs": 168,
+     "rounds": 186,
+     "agents": [
+      "astra"
+     ]
+    }
+   },
+   {
+    "name": "bipo",
+    "role": "duelist",
+    "rating": 78,
+    "stats": {
+     "r": 0.78,
+     "acs": 167,
+     "rounds": 186,
+     "agents": [
+      "neon",
+      "waylay",
+      "raze"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "global-esports-2026",
+  "team": "Global Esports",
+  "tag": "GE",
+  "year": 2026,
+  "region": "Pacific",
+  "color": "#3f7fe0",
+  "events": [
+   "Masters London 2026",
+   "Champions 2026"
+  ],
+  "players": [
+   {
+    "name": "Kr1stal",
+    "role": "initiator",
+    "rating": 86,
+    "stats": {
+     "r": 1.09,
+     "acs": 200,
+     "rounds": 344,
+     "agents": [
+      "fade",
+      "sova",
+      "killjoy"
+     ]
+    }
+   },
+   {
+    "name": "UdoTan",
+    "role": "duelist",
+    "rating": 82,
+    "stats": {
+     "r": 0.99,
+     "acs": 230,
+     "rounds": 344,
+     "agents": [
+      "neon",
+      "raze",
+      "chamber"
+     ]
+    }
+   },
+   {
+    "name": "Autumn",
+    "role": "flex",
+    "rating": 80,
+    "stats": {
+     "r": 0.88,
+     "acs": 181,
+     "rounds": 344,
+     "agents": [
+      "chamber",
+      "yoru",
+      "phoenix"
+     ]
+    }
+   },
+   {
+    "name": "xavi8k",
+    "role": "flex",
+    "rating": 82,
+    "stats": {
+     "r": 0.94,
+     "acs": 174,
+     "rounds": 344,
+     "agents": [
+      "sage",
+      "astra",
+      "omen"
+     ]
+    }
+   },
+   {
+    "name": "PatMen",
+    "role": "controller",
+    "rating": 83,
+    "stats": {
+     "r": 0.93,
+     "acs": 203,
+     "rounds": 344,
+     "agents": [
+      "omen",
+      "chamber",
+      "fade"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "jd-gaming-2026",
+  "team": "JD Gaming",
+  "tag": "JDG",
+  "year": 2026,
+  "region": "China",
+  "color": "#c9353b",
+  "events": [
+   "Champions 2026"
+  ],
+  "players": [
+   {
+    "name": "crownfisher",
+    "role": "controller",
+    "rating": 83,
+    "stats": {
+     "r": 0.95,
+     "acs": 177,
+     "rounds": 95,
+     "agents": [
+      "omen"
+     ]
+    }
+   },
+   {
+    "name": "jkuro",
+    "role": "duelist",
+    "rating": 82,
+    "stats": {
+     "r": 0.94,
+     "acs": 188,
+     "rounds": 95,
+     "agents": [
+      "waylay",
+      "deadlock",
+      "raze"
+     ]
+    }
+   },
+   {
+    "name": "BerLIN",
+    "role": "initiator",
+    "rating": 82,
+    "stats": {
+     "r": 0.9,
+     "acs": 171,
+     "rounds": 95,
+     "agents": [
+      "sova",
+      "fade",
+      "harbor"
+     ]
+    }
+   },
+   {
+    "name": "zhe",
+    "role": "duelist",
+    "rating": 80,
+    "stats": {
+     "r": 0.86,
+     "acs": 178,
+     "rounds": 95,
+     "agents": [
+      "yoru",
+      "chamber",
+      "neon"
+     ]
+    }
+   },
+   {
+    "name": "Yuicaw",
+    "role": "sentinel",
+    "rating": 80,
+    "stats": {
+     "r": 0.74,
+     "acs": 138,
+     "rounds": 95,
+     "agents": [
+      "cypher",
+      "vyse",
+      "sova"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "karmine-corp-2026",
+  "team": "Karmine Corp",
+  "tag": "KC",
+  "year": 2026,
+  "region": "EMEA",
+  "color": "#2f7fd9",
+  "events": [
+   "Champions 2026"
+  ],
+  "players": [
+   {
+    "name": "N4RRATE",
+    "role": "flex",
+    "rating": 86,
+    "stats": {
+     "r": 1.12,
+     "acs": 227,
+     "rounds": 160,
+     "agents": [
+      "chamber",
+      "phoenix",
+      "yoru"
+     ]
+    }
+   },
+   {
+    "name": "SUYGETSU",
+    "role": "flex",
+    "rating": 83,
+    "stats": {
+     "r": 1,
+     "acs": 183,
+     "rounds": 160,
+     "agents": [
+      "viper",
+      "cypher"
+     ]
+    }
+   },
+   {
+    "name": "Avez",
+    "role": "initiator",
+    "rating": 83,
+    "stats": {
+     "r": 1,
+     "acs": 199,
+     "rounds": 160,
+     "agents": [
+      "fade",
+      "sova"
+     ]
+    }
+   },
+   {
+    "name": "dos9",
+    "role": "controller",
+    "rating": 83,
+    "stats": {
+     "r": 0.92,
+     "acs": 146,
+     "rounds": 160,
+     "agents": [
+      "omen"
+     ]
+    }
+   },
+   {
+    "name": "LewN",
+    "role": "duelist",
+    "rating": 81,
+    "stats": {
+     "r": 0.91,
+     "acs": 204,
+     "rounds": 160,
+     "agents": [
+      "neon",
+      "waylay"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "leviatan-2026",
+  "team": "Leviatán",
+  "tag": "LEV",
+  "year": 2026,
+  "region": "Americas",
+  "color": "#2a9fd6",
+  "events": [
+   "Masters London 2026"
+  ],
+  "titles": [
+   "Masters London 2026"
+  ],
+  "players": [
+   {
+    "name": "Neon",
+    "role": "flex",
+    "rating": 91,
+    "stats": {
+     "r": 1.21,
+     "acs": 226,
+     "rounds": 451,
+     "agents": [
+      "chamber",
+      "jett",
+      "omen"
+     ]
+    }
+   },
+   {
+    "name": "spike",
+    "role": "duelist",
+    "rating": 87,
+    "stats": {
+     "r": 1.15,
+     "acs": 238,
+     "rounds": 451,
+     "agents": [
+      "neon",
+      "omen"
+     ]
+    }
+   },
+   {
+    "name": "blowz",
+    "role": "initiator",
+    "rating": 87,
+    "stats": {
+     "r": 1.1,
+     "acs": 182,
+     "rounds": 451,
+     "agents": [
+      "sova",
+      "skye",
+      "fade"
+     ]
+    }
+   },
+   {
+    "name": "Sato",
+    "role": "duelist",
+    "rating": 86,
+    "stats": {
+     "r": 1.1,
+     "acs": 229,
+     "rounds": 451,
+     "agents": [
+      "phoenix",
+      "raze",
+      "waylay"
+     ]
+    }
+   },
+   {
+    "name": "kiNgg",
+    "role": "controller",
+    "rating": 85,
+    "igl": true,
+    "stats": {
+     "r": 1,
+     "acs": 168,
+     "rounds": 451,
+     "agents": [
+      "vyse",
+      "astra",
+      "viper"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "loud-2026",
+  "team": "LOUD",
+  "tag": "LOUD",
+  "year": 2026,
+  "region": "Americas",
+  "color": "#13d34e",
+  "events": [
+   "Champions 2026"
+  ],
+  "titles": [
+   "Champions 2026"
+  ],
+  "players": [
+   {
+    "name": "lukxo",
+    "role": "sentinel",
+    "rating": 89,
+    "stats": {
+     "r": 1.22,
+     "acs": 244,
+     "rounds": 398,
+     "agents": [
+      "chamber",
+      "yoru",
+      "viper"
+     ]
+    }
+   },
+   {
+    "name": "erde",
+    "role": "flex",
+    "rating": 90,
+    "stats": {
+     "r": 1.21,
+     "acs": 224,
+     "rounds": 398,
+     "agents": [
+      "omen",
+      "sage"
+     ]
+    }
+   },
+   {
+    "name": "tkzin",
+    "role": "duelist",
+    "rating": 83,
+    "stats": {
+     "r": 1.02,
+     "acs": 229,
+     "rounds": 398,
+     "agents": [
+      "neon",
+      "waylay"
+     ]
+    }
+   },
+   {
+    "name": "DaviH",
+    "role": "initiator",
+    "rating": 83,
+    "stats": {
+     "r": 0.98,
+     "acs": 161,
+     "rounds": 398,
+     "agents": [
+      "fade",
+      "sova"
+     ]
+    }
+   },
+   {
+    "name": "Darker",
+    "role": "controller",
+    "rating": 83,
+    "stats": {
+     "r": 0.92,
+     "acs": 175,
+     "rounds": 398,
+     "agents": [
+      "omen",
+      "viper",
+      "vyse"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "nongshim-redforce-2026",
+  "team": "Nongshim RedForce",
+  "tag": "NS",
+  "year": 2026,
+  "region": "Pacific",
+  "color": "#e2252c",
+  "events": [
+   "Masters Santiago 2026",
+   "Champions 2026"
+  ],
+  "titles": [
+   "Masters Santiago 2026"
+  ],
+  "players": [
+   {
+    "name": "Xross",
+    "role": "initiator",
+    "rating": 86,
+    "stats": {
+     "r": 1.07,
+     "acs": 193,
+     "rounds": 481,
+     "agents": [
+      "fade",
+      "sova"
+     ]
+    }
+   },
+   {
+    "name": "Dambi",
+    "role": "duelist",
+    "rating": 81,
+    "stats": {
+     "r": 0.96,
+     "acs": 215,
+     "rounds": 481,
+     "agents": [
+      "neon",
+      "waylay"
+     ]
+    }
+   },
+   {
+    "name": "Ivy",
+    "role": "flex",
+    "rating": 85,
+    "stats": {
+     "r": 1.03,
+     "acs": 194,
+     "rounds": 481,
+     "agents": [
+      "viper",
+      "cypher",
+      "sage"
+     ]
+    }
+   },
+   {
+    "name": "Francis",
+    "role": "duelist",
+    "rating": 83,
+    "stats": {
+     "r": 1.02,
+     "acs": 218,
+     "rounds": 481,
+     "agents": [
+      "yoru",
+      "chamber"
+     ]
+    }
+   },
+   {
+    "name": "Rb",
+    "role": "controller",
+    "rating": 83,
+    "stats": {
+     "r": 0.93,
+     "acs": 165,
+     "rounds": 481,
+     "agents": [
+      "omen",
+      "harbor",
+      "brimstone"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "nrg-2026",
+  "team": "NRG",
+  "tag": "NRG",
+  "year": 2026,
+  "region": "Americas",
+  "color": "#ff6a13",
+  "events": [
+   "Masters Santiago 2026",
+   "Masters London 2026",
+   "Champions 2026"
+  ],
+  "players": [
+   {
+    "name": "keiko",
+    "role": "flex",
+    "rating": 89,
+    "stats": {
+     "r": 1.14,
+     "acs": 217,
+     "rounds": 828,
+     "agents": [
+      "omen",
+      "chamber",
+      "killjoy"
+     ]
+    }
+   },
+   {
+    "name": "skuba",
+    "role": "controller",
+    "rating": 86,
+    "stats": {
+     "r": 1.04,
+     "acs": 188,
+     "rounds": 828,
+     "agents": [
+      "viper",
+      "astra",
+      "cypher"
+     ]
+    }
+   },
+   {
+    "name": "mada",
+    "role": "duelist",
+    "rating": 81,
+    "stats": {
+     "r": 0.95,
+     "acs": 204,
+     "rounds": 828,
+     "agents": [
+      "neon",
+      "waylay",
+      "raze"
+     ]
+    }
+   },
+   {
+    "name": "brawk",
+    "role": "initiator",
+    "rating": 84,
+    "stats": {
+     "r": 1,
+     "acs": 189,
+     "rounds": 828,
+     "agents": [
+      "sova",
+      "vyse",
+      "brimstone"
+     ]
+    }
+   },
+   {
+    "name": "Ethan",
+    "role": "initiator",
+    "rating": 81,
+    "igl": true,
+    "stats": {
+     "r": 0.92,
+     "acs": 172,
+     "rounds": 828,
+     "agents": [
+      "tejo",
+      "fade",
+      "kayo"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "paper-rex-2026",
+  "team": "Paper Rex",
+  "tag": "PRX",
+  "year": 2026,
+  "region": "Pacific",
+  "color": "#a24bd6",
+  "events": [
+   "Masters Santiago 2026",
+   "Masters London 2026",
+   "Champions 2026"
+  ],
+  "players": [
+   {
+    "name": "d4v41",
+    "role": "flex",
+    "rating": 86,
+    "igl": true,
+    "stats": {
+     "r": 1.04,
+     "acs": 196,
+     "rounds": 985,
+     "agents": [
+      "viper",
+      "vyse",
+      "chamber"
+     ]
+    }
+   },
+   {
+    "name": "invy",
+    "role": "initiator",
+    "rating": 87,
+    "stats": {
+     "r": 1.09,
+     "acs": 201,
+     "rounds": 985,
+     "agents": [
+      "fade",
+      "sova",
+      "skye"
+     ]
+    }
+   },
+   {
+    "name": "something",
+    "role": "duelist",
+    "rating": 85,
+    "stats": {
+     "r": 1.07,
+     "acs": 208,
+     "rounds": 985,
+     "agents": [
+      "yoru",
+      "jett",
+      "waylay"
+     ]
+    }
+   },
+   {
+    "name": "Jinggg",
+    "role": "duelist",
+    "rating": 85,
+    "stats": {
+     "r": 1.06,
+     "acs": 218,
+     "rounds": 985,
+     "agents": [
+      "raze",
+      "omen",
+      "phoenix"
+     ]
+    }
+   },
+   {
+    "name": "f0rsakeN",
+    "role": "controller",
+    "rating": 83,
+    "stats": {
+     "r": 0.94,
+     "acs": 196,
+     "rounds": 985,
+     "agents": [
+      "omen",
+      "viper",
+      "yoru"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "t1-2026",
+  "team": "T1",
+  "tag": "T1",
+  "year": 2026,
+  "region": "Pacific",
+  "color": "#e2012d",
+  "events": [
+   "Masters Santiago 2026",
+   "Champions 2026"
+  ],
+  "players": [
+   {
+    "name": "iZu",
+    "role": "initiator",
+    "rating": 86,
+    "stats": {
+     "r": 1.08,
+     "acs": 206,
+     "rounds": 455,
+     "agents": [
+      "fade",
+      "sova",
+      "yoru"
+     ]
+    }
+   },
+   {
+    "name": "stax",
+    "role": "controller",
+    "rating": 82,
+    "igl": true,
+    "stats": {
+     "r": 0.91,
+     "acs": 160,
+     "rounds": 455,
+     "agents": [
+      "omen",
+      "sova",
+      "fade"
+     ]
+    }
+   },
+   {
+    "name": "Munchkin",
+    "role": "flex",
+    "rating": 83,
+    "stats": {
+     "r": 0.96,
+     "acs": 192,
+     "rounds": 455,
+     "agents": [
+      "sage",
+      "viper",
+      "omen"
+     ]
+    }
+   },
+   {
+    "name": "BuZz",
+    "role": "duelist",
+    "rating": 79,
+    "stats": {
+     "r": 0.87,
+     "acs": 210,
+     "rounds": 455,
+     "agents": [
+      "neon",
+      "waylay",
+      "jett"
+     ]
+    }
+   },
+   {
+    "name": "Meteor",
+    "role": "sentinel",
+    "rating": 81,
+    "stats": {
+     "r": 0.9,
+     "acs": 196,
+     "rounds": 455,
+     "agents": [
+      "chamber",
+      "killjoy",
+      "astra"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "team-heretics-2026",
+  "team": "Team Heretics",
+  "tag": "TH",
+  "year": 2026,
+  "region": "EMEA",
+  "color": "#c9a227",
+  "events": [
+   "Masters London 2026"
+  ],
+  "players": [
+   {
+    "name": "koshmaras",
+    "role": "duelist",
+    "rating": 82,
+    "stats": {
+     "r": 0.94,
+     "acs": 206,
+     "rounds": 98,
+     "agents": [
+      "neon"
+     ]
+    }
+   },
+   {
+    "name": "benjyfishy",
+    "role": "sentinel",
+    "rating": 82,
+    "stats": {
+     "r": 0.89,
+     "acs": 181,
+     "rounds": 98,
+     "agents": [
+      "vyse",
+      "viper",
+      "cypher"
+     ]
+    }
+   },
+   {
+    "name": "RieNs",
+    "role": "initiator",
+    "rating": 81,
+    "igl": true,
+    "stats": {
+     "r": 0.84,
+     "acs": 178,
+     "rounds": 98,
+     "agents": [
+      "fade",
+      "sova"
+     ]
+    }
+   },
+   {
+    "name": "Boo",
+    "role": "controller",
+    "rating": 79,
+    "stats": {
+     "r": 0.71,
+     "acs": 136,
+     "rounds": 98,
+     "agents": [
+      "omen",
+      "sage",
+      "astra"
+     ]
+    }
+   },
+   {
+    "name": "Wo0t",
+    "role": "duelist",
+    "rating": 77,
+    "stats": {
+     "r": 0.67,
+     "acs": 163,
+     "rounds": 98,
+     "agents": [
+      "raze",
+      "chamber",
+      "jett"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "team-liquid-2026",
+  "team": "Team Liquid",
+  "tag": "TL",
+  "year": 2026,
+  "region": "EMEA",
+  "color": "#1e4f8a",
+  "events": [
+   "Masters Santiago 2026",
+   "Champions 2026"
+  ],
+  "players": [
+   {
+    "name": "nAts",
+    "role": "controller",
+    "rating": 82,
+    "stats": {
+     "r": 0.91,
+     "acs": 185,
+     "rounds": 289,
+     "agents": [
+      "viper",
+      "cypher",
+      "astra"
+     ]
+    }
+   },
+   {
+    "name": "kamo",
+    "role": "duelist",
+    "rating": 83,
+    "stats": {
+     "r": 1.03,
+     "acs": 224,
+     "rounds": 289,
+     "agents": [
+      "raze",
+      "waylay",
+      "yoru"
+     ]
+    }
+   },
+   {
+    "name": "Kicks",
+    "role": "controller",
+    "rating": 85,
+    "stats": {
+     "r": 1.03,
+     "acs": 186,
+     "rounds": 159,
+     "agents": [
+      "omen",
+      "harbor",
+      "astra"
+     ]
+    }
+   },
+   {
+    "name": "GSR",
+    "role": "duelist",
+    "rating": 83,
+    "stats": {
+     "r": 1.03,
+     "acs": 210,
+     "rounds": 159,
+     "agents": [
+      "yoru",
+      "jett"
+     ]
+    }
+   },
+   {
+    "name": "trexx",
+    "role": "initiator",
+    "rating": 83,
+    "stats": {
+     "r": 1,
+     "acs": 186,
+     "rounds": 159,
+     "agents": [
+      "fade",
+      "sova"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "team-vitality-2026",
+  "team": "Team Vitality",
+  "tag": "VIT",
+  "year": 2026,
+  "region": "EMEA",
+  "color": "#e5c42a",
+  "events": [
+   "Masters London 2026",
+   "Champions 2026"
+  ],
+  "players": [
+   {
+    "name": "Derke",
+    "role": "duelist",
+    "rating": 84,
+    "stats": {
+     "r": 1.05,
+     "acs": 228,
+     "rounds": 726,
+     "agents": [
+      "chamber",
+      "jett",
+      "yoru"
+     ]
+    }
+   },
+   {
+    "name": "Chronicle",
+    "role": "flex",
+    "rating": 84,
+    "stats": {
+     "r": 0.99,
+     "acs": 207,
+     "rounds": 726,
+     "agents": [
+      "neon",
+      "viper",
+      "vyse"
+     ]
+    }
+   },
+   {
+    "name": "PROFEK",
+    "role": "controller",
+    "rating": 85,
+    "stats": {
+     "r": 1,
+     "acs": 179,
+     "rounds": 726,
+     "agents": [
+      "omen",
+      "harbor",
+      "astra"
+     ]
+    }
+   },
+   {
+    "name": "Sayonara",
+    "role": "initiator",
+    "rating": 86,
+    "stats": {
+     "r": 1.06,
+     "acs": 203,
+     "rounds": 726,
+     "agents": [
+      "sova",
+      "viper",
+      "fade"
+     ]
+    }
+   },
+   {
+    "name": "Jamppi",
+    "role": "flex",
+    "rating": 82,
+    "stats": {
+     "r": 0.95,
+     "acs": 193,
+     "rounds": 726,
+     "agents": [
+      "fade",
+      "yoru",
+      "phoenix"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "tyloo-2026",
+  "team": "TYLOO",
+  "tag": "TYL",
+  "year": 2026,
+  "region": "China",
+  "color": "#d23c2f",
+  "events": [
+   "Champions 2026"
+  ],
+  "players": [
+   {
+    "name": "slowly",
+    "role": "sentinel",
+    "rating": 82,
+    "stats": {
+     "r": 0.93,
+     "acs": 212,
+     "rounds": 91,
+     "agents": [
+      "chamber",
+      "jett",
+      "waylay"
+     ]
+    }
+   },
+   {
+    "name": "Erv",
+    "role": "controller",
+    "rating": 81,
+    "stats": {
+     "r": 0.81,
+     "acs": 152,
+     "rounds": 91,
+     "agents": [
+      "omen"
+     ]
+    }
+   },
+   {
+    "name": "SiuFatBB",
+    "role": "initiator",
+    "rating": 80,
+    "stats": {
+     "r": 0.78,
+     "acs": 125,
+     "rounds": 91,
+     "agents": [
+      "fade",
+      "skye"
+     ]
+    }
+   },
+   {
+    "name": "splash",
+    "role": "duelist",
+    "rating": 79,
+    "stats": {
+     "r": 0.78,
+     "acs": 197,
+     "rounds": 91,
+     "agents": [
+      "neon",
+      "raze",
+      "phoenix"
+     ]
+    }
+   },
+   {
+    "name": "Scales",
+    "role": "controller",
+    "rating": 80,
+    "stats": {
+     "r": 0.71,
+     "acs": 161,
+     "rounds": 91,
+     "agents": [
+      "viper",
+      "sage",
+      "cypher"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "xi-lai-gaming-2026",
+  "team": "Xi Lai Gaming",
+  "tag": "XLG",
+  "year": 2026,
+  "region": "Pacific",
+  "color": "#d6403a",
+  "events": [
+   "Masters Santiago 2026",
+   "Masters London 2026",
+   "Champions 2026"
+  ],
+  "players": [
+   {
+    "name": "happywei",
+    "role": "flex",
+    "rating": 85,
+    "stats": {
+     "r": 1.05,
+     "acs": 208,
+     "rounds": 489,
+     "agents": [
+      "cypher",
+      "viper",
+      "astra"
+     ]
+    }
+   },
+   {
+    "name": "Lysoar",
+    "role": "controller",
+    "rating": 83,
+    "stats": {
+     "r": 0.92,
+     "acs": 185,
+     "rounds": 489,
+     "agents": [
+      "omen",
+      "astra",
+      "brimstone"
+     ]
+    }
+   },
+   {
+    "name": "Rarga",
+    "role": "duelist",
+    "rating": 79,
+    "stats": {
+     "r": 0.89,
+     "acs": 193,
+     "rounds": 489,
+     "agents": [
+      "phoenix",
+      "sage",
+      "yoru"
+     ]
+    }
+   },
+   {
+    "name": "NoMan",
+    "role": "duelist",
+    "rating": 76,
+    "stats": {
+     "r": 0.78,
+     "acs": 167,
+     "rounds": 489,
+     "agents": [
+      "jett",
+      "waylay",
+      "deadlock"
+     ]
+    }
+   },
+   {
+    "name": "WsLeo",
+    "role": "initiator",
+    "rating": 78,
+    "stats": {
+     "r": 0.82,
+     "acs": 163,
+     "rounds": 489,
+     "agents": [
+      "sova",
+      "fade",
+      "skye"
+     ]
+    }
+   }
+  ]
+ }
+]
