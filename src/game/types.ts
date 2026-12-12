@@ -1,0 +1,48 @@
+export type Role = 'duelist' | 'initiator' | 'controller' | 'sentinel' | 'flex'
+
+export const ROLES: Role[] = ['duelist', 'initiator', 'controller', 'sentinel', 'flex']
+
+export const ROLE_LABEL: Record<Role, string> = {
+  duelist: 'Duelista',
+  initiator: 'Iniciador',
+  controller: 'Controlador',
+  sentinel: 'Sentinela',
+  flex: 'Flex',
+}
+
+export const ROLE_ICON: Record<Role, string> = {
+  duelist: '⚔',
+  initiator: '◎',
+  controller: '☁',
+  sentinel: '⛨',
+  flex: '✦',
+}
+
+export type Region = 'Americas' | 'EMEA' | 'Pacific' | 'China'
+
+export interface Player {
+  name: string
+  role: Role
+  /** 0–100, escondido durante o draft */
+  rating: number
+  igl?: boolean
+}
+
+export interface TeamSeason {
+  id: string
+  team: string
+  tag: string
+  year: number
+  region: Region
+  color: string
+  /** títulos internacionais conquistados naquele ano */
+  titles?: string[]
+  players: Player[]
+}
+
+/** Um jogador já escalado, ligado à temporada de onde veio */
+export interface Pick {
+  player: Player
+  team: TeamSeason
+  slot: Role
+}
