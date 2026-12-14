@@ -3,6 +3,7 @@ import Mayhem from './modes/mayhem/Mayhem'
 import Classic from './modes/classic/Classic'
 import RoleIcon from './components/RoleIcon'
 import type { Role } from './game/types'
+import { trackMode } from './game/analytics'
 
 type Mode = 'mayhem' | 'classic' | 'ability' | 'quote' | 'emoji'
 
@@ -13,7 +14,12 @@ const SOON: { id: Mode; name: string; desc: string; icon: Role }[] = [
 ]
 
 export default function App() {
-  const [mode, setMode] = useState<Mode | null>(null)
+  const [mode, setModeState] = useState<Mode | null>(null)
+  function setMode(next: Mode | null) {
+    if (next === 'mayhem') trackMode('/mayhem', 'Champions Mayhem')
+    if (next === 'classic') trackMode('/pro', 'Adivinhe o Pro')
+    setModeState(next)
+  }
 
   return (
     <div className="app">

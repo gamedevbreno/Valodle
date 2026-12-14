@@ -48,6 +48,8 @@ Para adicionar um evento novo, inclua o id/slug dele na lista `EVENTS` de `scrip
 
 O site é publicado no GitHub Pages (https://gamedevbreno.github.io/Valodle/) pelo workflow `.github/workflows/deploy.yml` a cada push na `main`. O `base` do Vite é `/Valodle/` no build; com domínio próprio, troque para `/`.
 
+Visitas: GoatCounter (sem cookies), painel em https://brenoh1810.goatcounter.com. Além da abertura do site, cada modo aberto conta como uma página (`/pro` e `/mayhem`). Acessos em localhost não são contados.
+
 ## Estrutura
 
 - `scripts/build-data.ts` — coleta e cálculo da base de times
