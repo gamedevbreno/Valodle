@@ -291,7 +291,10 @@ function GuessTable({ guesses, answer }: { guesses: ProPlayer[]; answer: ProPlay
               <Cell clue={c.region} delay={2}>{g.region}</Cell>
               <Cell clue={c.role} delay={3}><RoleIcon role={g.mainRole} size={20} />{ROLE_LABEL[g.mainRole]}</Cell>
               <Cell clue={c.team} delay={4}><CurrentTeamLabel current={g.current} /></Cell>
-              <Cell clue={c.agent} delay={5}>{g.agents[0] ? agentName(g.agents[0]) : '?'}</Cell>
+              <Cell clue={c.agent} delay={5}>
+                {g.agents[0] ? agentName(g.agents[0]) : '?'}
+                {g.agentUse[0] && <small className="team-status">{g.agentUse[0][1]}% dos mapas</small>}
+              </Cell>
               <Cell clue={c.debut} delay={6}>{g.debut}</Cell>
               <Cell clue={c.titles} delay={7}>{g.titles}</Cell>
             </div>
@@ -313,7 +316,8 @@ function Legend() {
       </div>
       <ul className="hint">
         <li><b>Time</b>: o time de hoje (ou “Sem time”). Parcial = o jogador secreto já passou por esse time (vale qualquer time do perfil dele no vlr.gg). <b>Região</b>: a do time de hoje. Parcial = ele já jogou nessa região.</li>
-        <li><b>Função</b> e <b>Agente</b>: os que ele mais jogou. Parcial = o jogador secreto também já jogou nessa função, ou tem esse agente entre os 3 mais jogados.</li>
+        <li><b>Função</b>: a que ele mais jogou em Masters e Champions. Parcial = o jogador secreto também já jogou nessa função.</li>
+        <li><b>Agente</b>: o mais jogado na carreira toda (todos os jogos no vlr.gg). Parcial = está entre os 3 mais jogados da carreira do jogador secreto.</li>
         <li><b>Estreia</b>: primeiro ano dele num Masters ou Champions. <b>Títulos</b>: Masters e Champions que ganhou.</li>
       </ul>
       <p className="hint center">Times atuais lidos do vlr.gg em {new Date(CURRENT_UPDATED + 'T12:00').toLocaleDateString('pt-BR')}.</p>
@@ -345,6 +349,9 @@ function Victory({ answer, tries, gaveUp, practice, countdown, onNext }: {
           <div className="victory-name">{answer.name}</div>
           <div className="team-meta">{countryName(answer.country)} · {ROLE_LABEL[answer.mainRole]}</div>
           <div className="victory-now">Hoje: <CurrentTeamLabel current={answer.current} inline /></div>
+          {answer.agentUse.length > 0 && (
+            <div className="victory-now">Na carreira: {answer.agentUse.slice(0, 3).map(([ag, pct]) => `${agentName(ag)} ${pct}%`).join(' · ')}</div>
+          )}
         </div>
       </div>
       <div className="career">

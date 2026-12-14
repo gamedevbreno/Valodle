@@ -2,7 +2,7 @@ import { TEAMS } from '../data/teams'
 import currentData from '../data/current.json'
 import type { CurrentTeam, Player, Region, Role, TeamSeason } from './types'
 
-const CURRENT = currentData as { updated: string; players: Record<string, CurrentTeam | null>; past: Record<string, string[]> }
+const CURRENT = currentData as { updated: string; players: Record<string, CurrentTeam | null>; past: Record<string, string[]>; agents?: Record<string, [string, number][]> }
 
 /** Região mais recente de cada time da base, pra situar os times antigos do perfil */
 const TEAM_REGION = new Map(TEAMS.map((t) => [t.team, t.region]))
@@ -27,8 +27,10 @@ export interface ProPlayer {
   /** todas as regiões e times da carreira: eventos internacionais, time de hoje e times antigos do perfil */
   regions: Set<Region>
   teams: Set<string>
-  /** agentes por rounds jogados, do mais jogado pro menos */
+  /** agentes do mais jogado pro menos: da carreira toda no vlr.gg; sem perfil, dos eventos internacionais */
   agents: string[]
+  /** % dos mapas de cada agente na carreira (vazio sem perfil) */
+  agentUse: [string, number][]
   debut: number
   titles: number
 }
@@ -70,7 +72,8 @@ function build(): ProPlayer[] {
       roles: new Set(roleCount.keys()),
       regions: new Set([...seasons.map((s) => s.team.region), region, ...allTeams.flatMap((t) => TEAM_REGION.get(t) ?? [])]),
       teams: new Set(allTeams),
-      agents: [...agentRounds].sort((a, b) => b[1] - a[1]).map(([a]) => a),
+      agents: CURRENT.agents?.[key]?.map(([a]) => a) ?? [...agentRounds].sort((a, b) => b[1] - a[1]).map(([a]) => a),
+      agentUse: CURRENT.agents?.[key] ?? [],
       debut: seasons[0].team.year,
       titles: seasons.reduce((n, s) => n + (s.team.titles?.length ?? 0), 0),
     }

@@ -10,7 +10,8 @@
  * há um intervalo entre requisições para não sobrecarregar o site.
  *
  * O que vem do vlr.gg: elencos, agentes, rounds, rating e ACS; e, do perfil de
- * cada jogador, a foto, o time atual e os times antigos (src/data/current.json).
+ * cada jogador, a foto, o time atual, os times antigos e os agentes da carreira
+ * (src/data/current.json).
  * O que é calculado aqui: função (pelos agentes) e rating 0–100.
  * O que é manual: cores e nomes curtos (scripts/data/overrides.json) e IGLs com fonte (scripts/data/igls.json).
  */
@@ -182,6 +183,13 @@ function parsePastTeams(html: string): string[] {
   const end = html.indexOf('<h2', a)
   const block = html.slice(a, end < 0 ? undefined : end)
   return [...block.matchAll(/<a class="wf-module-item[\s\S]*?font-weight: 500;">\s*([^<]+?)\s*<\/div>/g)].map((m) => decode(m[1]))
+}
+
+/** Agentes da carreira (perfil com timespan=all): [agente, % dos mapas], do mais jogado pro menos. */
+function parseAgentUsage(html: string): [string, number][] {
+  return [...html.matchAll(/<td class="mod-agent">\s*<img[^>]*alt="([^"]+)"[^>]*>\s*<\/td>\s*<td class="mod-use">\(\d+\)\s*(\d+)%/g)]
+    .map((m) => [m[1].toLowerCase().replace(/[^a-z0-9]/g, ''), Number(m[2])] as [string, number])
+    .sort((a, b) => b[1] - a[1])
 }
 
 function parsePlayerPhoto(html: string): string | undefined {
@@ -545,6 +553,7 @@ async function main() {
     console.log(`\n▸ Time atual de ${ids.length} jogadores`)
     const players: Record<string, { team: string; region?: Region; logo?: string; status?: TeamStatus } | null> = {}
     const past: Record<string, string[]> = {}
+    const agents: Record<string, [string, number][]> = {}
     let oldest = Date.now()
     for (const id of ids) {
       const url = `https://www.vlr.gg/player/${id}`
@@ -553,6 +562,10 @@ async function main() {
         const cur = parseCurrentTeam(html)
         const pastNames = [...new Set(parsePastTeams(html).map((n) => known.get(norm(n))?.team ?? n))]
         if (pastNames.length) past[id] = pastNames
+        // a página padrão mostra só os últimos 60 dias; os agentes da carreira vêm do timespan=all
+        const nick = html.match(new RegExp(`href="/player/${id}/([^/"]+)/\\?timespan=all"`))?.[1]
+        const usage = parseAgentUsage(await get(`https://www.vlr.gg/player/${id}/${nick ? nick + '/' : ''}?timespan=all`, REFRESH_PLAYERS))
+        if (usage.length) agents[id] = usage.slice(0, 5)
         oldest = Math.min(oldest, statSync(cacheFile(url)).mtimeMs)
         if (!cur) { players[id] = null; continue }
         const match = known.get(norm(cur.name))
@@ -567,7 +580,7 @@ async function main() {
       }
     }
     const updated = new Date(oldest).toISOString().slice(0, 10)
-    writeFileSync(OUT_CURRENT, JSON.stringify({ updated, players, past }, null, 1) + '\n')
+    writeFileSync(OUT_CURRENT, JSON.stringify({ updated, players, past, agents }, null, 1) + '\n')
     const withTeam = Object.values(players).filter(Boolean).length
     console.log(`✔ ${withTeam} com time, ${ids.length - withTeam} sem time (perfis de ${updated}) em ${OUT_CURRENT}`)
   }
