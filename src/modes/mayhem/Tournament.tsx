@@ -1,6 +1,7 @@
 import { useMemo, useState } from 'react'
 import { TeamBadge } from '../../components/Media'
 import { PHASE, PLACEMENT_LABEL } from '../../game/simulate'
+import { shareText } from '../../game/share'
 import type { Entrant, Group, Match, Placement, TournamentResult } from '../../game/simulate'
 import { ROLES, ROLE_LABEL } from '../../game/types'
 import type { Pick } from '../../game/types'
@@ -285,9 +286,9 @@ function Finale({ placement }: { placement: Placement }) {
 }
 
 function ShareButton({ picks, result }: { picks: Pick[]; result: TournamentResult }) {
-  const [copied, setCopied] = useState(false)
-  function share() {
-    const lines = [
+  const [state, setState] = useState<'idle' | 'copied' | 'failed'>('idle')
+  async function share() {
+    const text = [
       `Valodle · Champions Mayhem`,
       `${result.placement === 'champion' ? '🏆' : '❌'} ${PLACEMENT_LABEL[result.placement]}`,
       result.userMatches.map((m) => (m.winner.isUser ? '🟩' : '🟥')).join(''),
@@ -295,11 +296,15 @@ function ShareButton({ picks, result }: { picks: Pick[]; result: TournamentResul
         const p = picks.find((x) => x.slot === r)!
         return `${ROLE_LABEL[r]}: ${p.player.name} (${p.team.tag} ${p.team.year})`
       }),
-    ]
-    navigator.clipboard.writeText(lines.join('\n')).then(() => {
-      setCopied(true)
-      setTimeout(() => setCopied(false), 1500)
-    })
+    ].join('\n')
+    const r = await shareText(text)
+    if (r === 'shared') return
+    setState(r)
+    setTimeout(() => setState('idle'), 1800)
   }
-  return <button className="btn ghost" onClick={share}>{copied ? 'Copiado!' : 'Compartilhar'}</button>
+  return (
+    <button className="btn ghost" onClick={share}>
+      {state === 'copied' ? 'Copiado!' : state === 'failed' ? 'Não deu pra copiar' : 'Compartilhar'}
+    </button>
+  )
 }

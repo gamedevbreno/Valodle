@@ -7,9 +7,17 @@ import {
 } from '../../game/players'
 import type { Clue, ProPlayer } from '../../game/players'
 import RoleIcon from '../../components/RoleIcon'
+import { shareText } from '../../game/share'
 import { Avatar, TeamBadge, asset } from '../../components/Media'
 
 const SAVE_KEY = 'valodle.classic'
+/** Dia 1 do jogador do dia, pra numerar os desafios no compartilhar */
+const LAUNCH = new Date(2026, 11, 13)
+const dayNumber = (date: string) => {
+  const [y, m, d] = date.split('-').map(Number)
+  return Math.round((new Date(y, m - 1, d).getTime() - LAUNCH.getTime()) / 86_400_000) + 1
+}
+const SQUARE = { hit: '🟩', close: '🟨', miss: '🟥' } as const
 const BY_KEY = new Map(PRO_PLAYERS.map((p) => [p.key, p]))
 
 interface Save {
@@ -114,6 +122,8 @@ export default function Classic() {
         <Victory
           answer={answer}
           tries={guesses.length}
+          guesses={guesses}
+          day={practice ? null : dayNumber(save.date)}
           gaveUp={!!practice?.gaveUp}
           practice={!!practice}
           countdown={countdown}
@@ -337,8 +347,8 @@ function CurrentTeamLabel({ current, inline }: { current: CurrentTeam | null; in
   )
 }
 
-function Victory({ answer, tries, gaveUp, practice, countdown, onNext }: {
-  answer: ProPlayer; tries: number; gaveUp: boolean; practice: boolean; countdown: string; onNext: () => void
+function Victory({ answer, tries, guesses, day, gaveUp, practice, countdown, onNext }: {
+  answer: ProPlayer; tries: number; guesses: ProPlayer[]; day: number | null; gaveUp: boolean; practice: boolean; countdown: string; onNext: () => void
 }) {
   return (
     <div className="panel victory">
@@ -366,6 +376,7 @@ function Victory({ answer, tries, gaveUp, practice, countdown, onNext }: {
         ))}
       </div>
       <div className="tournament-actions">
+        {!gaveUp && <ShareResult guesses={guesses} answer={answer} day={day} />}
         {practice ? (
           <button className="btn primary" onClick={onNext}>Outro jogador</button>
         ) : (
@@ -373,5 +384,33 @@ function Victory({ answer, tries, gaveUp, practice, countdown, onNext }: {
         )}
       </div>
     </div>
+  )
+}
+
+/** Texto estilo Wordle: um quadrado por coluna de cada palpite, sem revelar o jogador. */
+function ShareResult({ guesses, answer, day }: { guesses: ProPlayer[]; answer: ProPlayer; day: number | null }) {
+  const [state, setState] = useState<'idle' | 'copied' | 'failed'>('idle')
+  async function share() {
+    const MAX_ROWS = 8
+    const rows = guesses.map((g) => {
+      const c = compare(g, answer)
+      return [c.country, c.region, c.role, c.team, c.agent, c.debut, c.titles].map((x) => SQUARE[x.verdict]).join('')
+    })
+    const shown = rows.length > MAX_ROWS ? [...rows.slice(0, MAX_ROWS - 1), `… +${rows.length - MAX_ROWS} …`, rows[rows.length - 1]] : rows
+    const n = guesses.length
+    const text = [
+      `Valodle ${day ? `#${day} ` : ''}· Adivinhe o Pro${day ? '' : ' (treino)'}`,
+      n === 1 ? 'Acertei de primeira! 🎯' : `Acertei em ${n} tentativas 🎯`,
+      ...shown,
+    ].join('\n')
+    const r = await shareText(text)
+    if (r === 'shared') return
+    setState(r)
+    setTimeout(() => setState('idle'), 1800)
+  }
+  return (
+    <button className="btn primary" onClick={share}>
+      {state === 'copied' ? 'Copiado!' : state === 'failed' ? 'Não deu pra copiar' : 'Compartilhar'}
+    </button>
   )
 }
