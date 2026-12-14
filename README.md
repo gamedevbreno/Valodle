@@ -8,7 +8,9 @@ Jogos diários de adivinhação de Valorant, no estilo dos "-dle".
   - 5 rodadas: são sorteados 3 times históricos (time + ano); escolha um e pegue um jogador dele.
   - Vagas: Duelista, Iniciador, Controlador, Sentinela e Flex. 3 rerolls por partida.
   - Depois o time disputa um Champions simulado com 16 times: 4 grupos (GSL, MD3), chaveamento com quartas/semi em MD3 e final em MD5. Todas as partidas são simuladas round a round, inclusive as dos outros times.
-- Clássico, Habilidade, Falas, Emoji — em breve.
+- **Adivinhe o Pro** ✅ — adivinhe o pro-player do dia (o mesmo pra todo mundo na data). Cada palpite compara país, região, função, time, agente, ano de estreia e títulos: verde = igual, amarelo = parcial, vermelho = diferente, setas nos números. Tem modo treino com jogador aleatório.
+  - O jogador do dia sai de quem tem pelo menos duas temporadas na base.
+- Habilidade, Falas, Emoji — em breve.
 
 ## Rodando
 
@@ -44,7 +46,9 @@ Para adicionar um evento novo, inclua o id/slug dele na lista `EVENTS` de `scrip
 - `src/data/teams.json` — base gerada (não editar à mão)
 - `src/game/strength.ts` — cálculo da força do time (média, estrela, elo fraco, IGL, entrosamento)
 - `src/game/simulate.ts` — simulação de mapas, partidas e do campeonato
+- `src/game/players.ts` — junta as temporadas de cada pro-player e compara os palpites
 - `src/modes/mayhem/` — interface do modo Champions Mayhem
+- `src/modes/classic/` — interface do modo Adivinhe o Pro
 
 ## Aviso
 

@@ -38,6 +38,8 @@ export interface Player {
   role: Role
   /** 0–100, escondido durante o draft */
   rating: number
+  /** código do país no vlr.gg (ex.: br) */
+  country?: string
   igl?: boolean
   stats?: PlayerStats
 }

@@ -478,6 +478,7 @@ async function main() {
         return {
           id: p.agg.playerId,
           name: p.agg.name,
+          ...(p.agg.country && p.agg.country !== 'un' ? { country: p.agg.country } : {}),
           role: p.role,
           rating,
           ...(photoOf.has(p.agg.playerId) ? { photo: photoOf.get(p.agg.playerId) } : {}),

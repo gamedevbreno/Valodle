@@ -14,6 +14,7 @@
    {
     "id": "2442",
     "name": "nitr0",
+    "country": "us",
     "role": "controller",
     "rating": 88,
     "photo": "img/players/2442.webp",
@@ -31,6 +32,7 @@
    {
     "id": "57",
     "name": "Hiko",
+    "country": "us",
     "role": "initiator",
     "rating": 85,
     "photo": "img/players/57.webp",
@@ -47,6 +49,7 @@
    {
     "id": "601",
     "name": "Asuna",
+    "country": "us",
     "role": "duelist",
     "rating": 83,
     "photo": "img/players/601.webp",
@@ -63,6 +66,7 @@
    {
     "id": "11225",
     "name": "Ethan",
+    "country": "us",
     "role": "initiator",
     "rating": 83,
     "photo": "img/players/11225.webp",
@@ -79,6 +83,7 @@
    {
     "id": "2670",
     "name": "steel",
+    "country": "ca",
     "role": "sentinel",
     "rating": 80,
     "photo": "img/players/2670.webp",
@@ -115,6 +120,7 @@
    {
     "id": "573",
     "name": "cNed",
+    "country": "tr",
     "role": "duelist",
     "rating": 88,
     "photo": "img/players/573.webp",
@@ -131,6 +137,7 @@
    {
     "id": "562",
     "name": "zeek",
+    "country": "pl",
     "role": "duelist",
     "rating": 87,
     "photo": "img/players/562.webp",
@@ -148,6 +155,7 @@
    {
     "id": "565",
     "name": "starxo",
+    "country": "pl",
     "role": "flex",
     "rating": 85,
     "photo": "img/players/565.webp",
@@ -165,6 +173,7 @@
    {
     "id": "2894",
     "name": "Kiles",
+    "country": "ua",
     "role": "sentinel",
     "rating": 80,
     "photo": "img/players/2894.webp",
@@ -182,6 +191,7 @@
    {
     "id": "3672",
     "name": "BONECOLD",
+    "country": "fi",
     "role": "controller",
     "rating": 81,
     "photo": "img/players/3672.webp",
@@ -214,6 +224,7 @@
    {
     "id": "7873",
     "name": "leaf",
+    "country": "us",
     "role": "flex",
     "rating": 89,
     "photo": "img/players/7873.webp",
@@ -230,6 +241,7 @@
    {
     "id": "474",
     "name": "xeta",
+    "country": "kr",
     "role": "initiator",
     "rating": 85,
     "photo": "img/players/474.webp",
@@ -246,6 +258,7 @@
    {
     "id": "612",
     "name": "mitch",
+    "country": "us",
     "role": "sentinel",
     "rating": 83,
     "photo": "img/players/612.webp",
@@ -263,6 +276,7 @@
    {
     "id": "7871",
     "name": "Xeppaa",
+    "country": "us",
     "role": "duelist",
     "rating": 80,
     "photo": "img/players/7871.webp",
@@ -279,6 +293,7 @@
    {
     "id": "7870",
     "name": "vanity",
+    "country": "us",
     "role": "controller",
     "rating": 82,
     "photo": "img/players/7870.webp",
@@ -312,6 +327,7 @@
    {
     "id": "1970",
     "name": "neth",
+    "country": "jp",
     "role": "flex",
     "rating": 82,
     "photo": "img/players/1970.webp",
@@ -329,6 +345,7 @@
    {
     "id": "2489",
     "name": "Munchkin",
+    "country": "kr",
     "role": "duelist",
     "rating": 79,
     "photo": "img/players/2489.webp",
@@ -347,6 +364,7 @@
    {
     "id": "1026",
     "name": "ade",
+    "country": "jp",
     "role": "controller",
     "rating": 79,
     "photo": "img/players/1026.webp",
@@ -364,6 +382,7 @@
    {
     "id": "1046",
     "name": "Fisker",
+    "country": "jp",
     "role": "flex",
     "rating": 78,
     "photo": "img/players/1046.webp",
@@ -380,6 +399,7 @@
    {
     "id": "993",
     "name": "Medusa",
+    "country": "kr",
     "role": "flex",
     "rating": 80,
     "photo": "img/players/993.webp",
@@ -412,6 +432,7 @@
    {
     "id": "881",
     "name": "yay",
+    "country": "us",
     "role": "duelist",
     "rating": 91,
     "photo": "img/players/881.webp",
@@ -427,6 +448,7 @@
    {
     "id": "4",
     "name": "crashies",
+    "country": "us",
     "role": "initiator",
     "rating": 87,
     "photo": "img/players/4.webp",
@@ -443,6 +465,7 @@
    {
     "id": "261",
     "name": "Victor",
+    "country": "us",
     "role": "initiator",
     "rating": 82,
     "photo": "img/players/261.webp",
@@ -460,6 +483,7 @@
    {
     "id": "263",
     "name": "Marved",
+    "country": "ca",
     "role": "controller",
     "rating": 85,
     "photo": "img/players/263.webp",
@@ -476,6 +500,7 @@
    {
     "id": "817",
     "name": "FiNESSE",
+    "country": "ca",
     "role": "sentinel",
     "rating": 78,
     "photo": "img/players/817.webp",
@@ -508,6 +533,7 @@
    {
     "id": "5283",
     "name": "Bunny",
+    "country": "kr",
     "role": "duelist",
     "rating": 83,
     "photo": "img/players/5283.webp",
@@ -524,6 +550,7 @@
    {
     "id": "1952",
     "name": "Esperanza",
+    "country": "kr",
     "role": "initiator",
     "rating": 81,
     "photo": "img/players/1952.webp",
@@ -541,6 +568,7 @@
    {
     "id": "473",
     "name": "zunba",
+    "country": "kr",
     "role": "controller",
     "rating": 82,
     "photo": "img/players/473.webp",
@@ -558,6 +586,7 @@
    {
     "id": "985",
     "name": "Efina",
+    "country": "kr",
     "role": "sentinel",
     "rating": 79,
     "photo": "img/players/985.webp",
@@ -573,6 +602,7 @@
    {
     "id": "471",
     "name": "fiveK",
+    "country": "kr",
     "role": "initiator",
     "rating": 77,
     "photo": "img/players/471.webp",
@@ -604,6 +634,7 @@
    {
     "id": "1457",
     "name": "Mistic",
+    "country": "gb",
     "role": "controller",
     "rating": 86,
     "photo": "img/players/1457.webp",
@@ -621,6 +652,7 @@
    {
     "id": "5022",
     "name": "Derke",
+    "country": "fi",
     "role": "duelist",
     "rating": 87,
     "photo": "img/players/5022.webp",
@@ -638,6 +670,7 @@
    {
     "id": "2173",
     "name": "MAGNUM",
+    "country": "cz",
     "role": "sentinel",
     "rating": 85,
     "photo": "img/players/2173.webp",
@@ -655,6 +688,7 @@
    {
     "id": "1369",
     "name": "doma",
+    "country": "hr",
     "role": "flex",
     "rating": 85,
     "photo": "img/players/1369.webp",
@@ -672,6 +706,7 @@
    {
     "id": "438",
     "name": "Boaster",
+    "country": "gb",
     "role": "flex",
     "rating": 82,
     "photo": "img/players/438.webp",
@@ -704,6 +739,7 @@
    {
     "id": "4378",
     "name": "LAMMYSNAX",
+    "country": "th",
     "role": "initiator",
     "rating": 83,
     "photo": "img/players/4378.webp",
@@ -721,6 +757,7 @@
    {
     "id": "4375",
     "name": "SuperBusS",
+    "country": "th",
     "role": "controller",
     "rating": 82,
     "stats": {
@@ -736,6 +773,7 @@
    {
     "id": "3401",
     "name": "PTC",
+    "country": "th",
     "role": "initiator",
     "rating": 81,
     "photo": "img/players/3401.webp",
@@ -753,6 +791,7 @@
    {
     "id": "4377",
     "name": "JohnOlsen",
+    "country": "th",
     "role": "duelist",
     "rating": 80,
     "photo": "img/players/4377.webp",
@@ -769,6 +808,7 @@
    {
     "id": "4376",
     "name": "SantaGolf",
+    "country": "th",
     "role": "sentinel",
     "rating": 80,
     "stats": {
@@ -797,6 +837,7 @@
    {
     "id": "725",
     "name": "nzr",
+    "country": "ar",
     "role": "initiator",
     "rating": 86,
     "photo": "img/players/725.webp",
@@ -814,6 +855,7 @@
    {
     "id": "681",
     "name": "xand",
+    "country": "br",
     "role": "duelist",
     "rating": 82,
     "photo": "img/players/681.webp",
@@ -829,6 +871,7 @@
    {
     "id": "1575",
     "name": "qck",
+    "country": "br",
     "role": "flex",
     "rating": 83,
     "photo": "img/players/1575.webp",
@@ -846,6 +889,7 @@
    {
     "id": "1711",
     "name": "Khalil",
+    "country": "br",
     "role": "sentinel",
     "rating": 81,
     "photo": "img/players/1711.webp",
@@ -862,6 +906,7 @@
    {
     "id": "8872",
     "name": "mazin",
+    "country": "br",
     "role": "controller",
     "rating": 81,
     "photo": "img/players/8872.webp",
@@ -893,6 +938,7 @@
    {
     "id": "3582",
     "name": "keloqz",
+    "country": "fr",
     "role": "duelist",
     "rating": 87,
     "photo": "img/players/3582.webp",
@@ -910,6 +956,7 @@
    {
     "id": "3070",
     "name": "nukkye",
+    "country": "lt",
     "role": "duelist",
     "rating": 86,
     "photo": "img/players/3070.webp",
@@ -927,6 +974,7 @@
    {
     "id": "339",
     "name": "koldamenta",
+    "country": "es",
     "role": "initiator",
     "rating": 84,
     "photo": "img/players/339.webp",
@@ -945,6 +993,7 @@
    {
     "id": "1507",
     "name": "AvovA",
+    "country": "dk",
     "role": "controller",
     "rating": 85,
     "photo": "img/players/1507.webp",
@@ -962,6 +1011,7 @@
    {
     "id": "93",
     "name": "Mixwell",
+    "country": "es",
     "role": "flex",
     "rating": 82,
     "photo": "img/players/93.webp",
@@ -997,6 +1047,7 @@
    {
     "id": "457",
     "name": "nAts",
+    "country": "ru",
     "role": "controller",
     "rating": 90,
     "photo": "img/players/457.webp",
@@ -1013,6 +1064,7 @@
    {
     "id": "458",
     "name": "Chronicle",
+    "country": "ru",
     "role": "initiator",
     "rating": 91,
     "photo": "img/players/458.webp",
@@ -1030,6 +1082,7 @@
    {
     "id": "1428",
     "name": "sheydos",
+    "country": "ru",
     "role": "flex",
     "rating": 86,
     "photo": "img/players/1428.webp",
@@ -1047,6 +1100,7 @@
    {
     "id": "252",
     "name": "d3ffo",
+    "country": "ru",
     "role": "duelist",
     "rating": 85,
     "photo": "img/players/252.webp",
@@ -1064,6 +1118,7 @@
    {
     "id": "1427",
     "name": "Redgar",
+    "country": "ru",
     "role": "flex",
     "rating": 83,
     "photo": "img/players/1427.webp",
@@ -1096,6 +1151,7 @@
    {
     "id": "8673",
     "name": "heat",
+    "country": "br",
     "role": "duelist",
     "rating": 87,
     "photo": "img/players/8673.webp",
@@ -1111,6 +1167,7 @@
    {
     "id": "783",
     "name": "murizzz",
+    "country": "br",
     "role": "duelist",
     "rating": 85,
     "photo": "img/players/783.webp",
@@ -1128,6 +1185,7 @@
    {
     "id": "1219",
     "name": "v1xen",
+    "country": "br",
     "role": "controller",
     "rating": 85,
     "photo": "img/players/1219.webp",
@@ -1144,6 +1202,7 @@
    {
     "id": "937",
     "name": "JhoW",
+    "country": "br",
     "role": "sentinel",
     "rating": 82,
     "photo": "img/players/937.webp",
@@ -1160,6 +1219,7 @@
    {
     "id": "1607",
     "name": "ntk",
+    "country": "br",
     "role": "initiator",
     "rating": 80,
     "stats": {
@@ -1191,6 +1251,7 @@
    {
     "id": "2610",
     "name": "Klaus",
+    "country": "ar",
     "role": "flex",
     "rating": 82,
     "photo": "img/players/2610.webp",
@@ -1209,6 +1270,7 @@
    {
     "id": "7603",
     "name": "Mazino",
+    "country": "cl",
     "role": "flex",
     "rating": 82,
     "photo": "img/players/7603.webp",
@@ -1226,6 +1288,7 @@
    {
     "id": "2468",
     "name": "delz1k",
+    "country": "cl",
     "role": "controller",
     "rating": 81,
     "photo": "img/players/2468.webp",
@@ -1243,6 +1306,7 @@
    {
     "id": "1294",
     "name": "NagZ",
+    "country": "cl",
     "role": "duelist",
     "rating": 81,
     "photo": "img/players/1294.webp",
@@ -1259,6 +1323,7 @@
    {
     "id": "2462",
     "name": "keznit",
+    "country": "cl",
     "role": "duelist",
     "rating": 84,
     "photo": "img/players/2462.webp",
@@ -1290,6 +1355,7 @@
    {
     "id": "1221",
     "name": "krain",
+    "country": "br",
     "role": "initiator",
     "rating": 82,
     "photo": "img/players/1221.webp",
@@ -1307,6 +1373,7 @@
    {
     "id": "2567",
     "name": "liazzi",
+    "country": "br",
     "role": "duelist",
     "rating": 80,
     "photo": "img/players/2567.webp",
@@ -1323,6 +1390,7 @@
    {
     "id": "1578",
     "name": "shion",
+    "country": "br",
     "role": "initiator",
     "rating": 81,
     "photo": "img/players/1578.webp",
@@ -1340,6 +1408,7 @@
    {
     "id": "1576",
     "name": "pleets",
+    "country": "br",
     "role": "controller",
     "rating": 81,
     "photo": "img/players/1576.webp",
@@ -1356,6 +1425,7 @@
    {
     "id": "1595",
     "name": "Myssen",
+    "country": "br",
     "role": "flex",
     "rating": 79,
     "stats": {
@@ -1386,6 +1456,7 @@
    {
     "id": "773",
     "name": "Lakia",
+    "country": "kr",
     "role": "initiator",
     "rating": 87,
     "photo": "img/players/773.webp",
@@ -1402,6 +1473,7 @@
    {
     "id": "4560",
     "name": "peri",
+    "country": "kr",
     "role": "controller",
     "rating": 84,
     "stats": {
@@ -1417,6 +1489,7 @@
    {
     "id": "4558",
     "name": "allow",
+    "country": "kr",
     "role": "duelist",
     "rating": 79,
     "stats": {
@@ -1431,6 +1504,7 @@
    {
     "id": "4559",
     "name": "Suggest",
+    "country": "kr",
     "role": "duelist",
     "rating": 79,
     "stats": {
@@ -1447,6 +1521,7 @@
    {
     "id": "4562",
     "name": "solo",
+    "country": "kr",
     "role": "flex",
     "rating": 78,
     "photo": "img/players/4562.webp",
@@ -1479,6 +1554,7 @@
    {
     "id": "10160",
     "name": "Izzy",
+    "country": "tr",
     "role": "duelist",
     "rating": 84,
     "photo": "img/players/10160.webp",
@@ -1495,6 +1571,7 @@
    {
     "id": "568",
     "name": "Turko",
+    "country": "tr",
     "role": "sentinel",
     "rating": 84,
     "photo": "img/players/568.webp",
@@ -1511,6 +1588,7 @@
    {
     "id": "2107",
     "name": "russ",
+    "country": "tr",
     "role": "initiator",
     "rating": 84,
     "photo": "img/players/2107.webp",
@@ -1527,6 +1605,7 @@
    {
     "id": "8041",
     "name": "Brave",
+    "country": "tr",
     "role": "controller",
     "rating": 84,
     "photo": "img/players/8041.webp",
@@ -1544,6 +1623,7 @@
    {
     "id": "569",
     "name": "pAura",
+    "country": "tr",
     "role": "sentinel",
     "rating": 83,
     "photo": "img/players/569.webp",
@@ -1575,6 +1655,7 @@
    {
     "id": "9801",
     "name": "f0rsakeN",
+    "country": "id",
     "role": "duelist",
     "rating": 81,
     "photo": "img/players/9801.webp",
@@ -1591,6 +1672,7 @@
    {
     "id": "9803",
     "name": "d4v41",
+    "country": "my",
     "role": "initiator",
     "rating": 82,
     "photo": "img/players/9803.webp",
@@ -1608,6 +1690,7 @@
    {
     "id": "9802",
     "name": "Benkai",
+    "country": "sg",
     "role": "sentinel",
     "rating": 81,
     "photo": "img/players/9802.webp",
@@ -1625,6 +1708,7 @@
    {
     "id": "10703",
     "name": "shiba",
+    "country": "sg",
     "role": "initiator",
     "rating": 79,
     "photo": "img/players/10703.webp",
@@ -1641,6 +1725,7 @@
    {
     "id": "9800",
     "name": "mindfreak",
+    "country": "id",
     "role": "controller",
     "rating": 80,
     "photo": "img/players/9800.webp",
@@ -1676,6 +1761,7 @@
    {
     "id": "9",
     "name": "TenZ",
+    "country": "ca",
     "role": "duelist",
     "rating": 90,
     "photo": "img/players/9.webp",
@@ -1693,6 +1779,7 @@
    {
     "id": "46",
     "name": "ShahZaM",
+    "country": "us",
     "role": "initiator",
     "rating": 88,
     "photo": "img/players/46.webp",
@@ -1711,6 +1798,7 @@
    {
     "id": "45",
     "name": "SicK",
+    "country": "us",
     "role": "flex",
     "rating": 86,
     "photo": "img/players/45.webp",
@@ -1728,6 +1816,7 @@
    {
     "id": "454",
     "name": "dapr",
+    "country": "us",
     "role": "sentinel",
     "rating": 82,
     "photo": "img/players/454.webp",
@@ -1745,6 +1834,7 @@
    {
     "id": "47",
     "name": "zombs",
+    "country": "us",
     "role": "controller",
     "rating": 82,
     "photo": "img/players/47.webp",
@@ -1776,6 +1866,7 @@
    {
     "id": "3157",
     "name": "gaabxx",
+    "country": "br",
     "role": "flex",
     "rating": 83,
     "photo": "img/players/3157.webp",
@@ -1793,6 +1884,7 @@
    {
     "id": "1566",
     "name": "prozin",
+    "country": "br",
     "role": "duelist",
     "rating": 81,
     "photo": "img/players/1566.webp",
@@ -1809,6 +1901,7 @@
    {
     "id": "1684",
     "name": "deNaro",
+    "country": "br",
     "role": "initiator",
     "rating": 80,
     "photo": "img/players/1684.webp",
@@ -1824,6 +1917,7 @@
    {
     "id": "1565",
     "name": "light",
+    "country": "br",
     "role": "controller",
     "rating": 79,
     "photo": "img/players/1565.webp",
@@ -1840,6 +1934,7 @@
    {
     "id": "950",
     "name": "fra",
+    "country": "br",
     "role": "sentinel",
     "rating": 78,
     "photo": "img/players/950.webp",
@@ -1872,6 +1967,7 @@
    {
     "id": "92",
     "name": "ScreaM",
+    "country": "be",
     "role": "duelist",
     "rating": 88,
     "photo": "img/players/92.webp",
@@ -1889,6 +1985,7 @@
    {
     "id": "99",
     "name": "L1NK",
+    "country": "gb",
     "role": "controller",
     "rating": 87,
     "photo": "img/players/99.webp",
@@ -1906,6 +2003,7 @@
    {
     "id": "9780",
     "name": "Jamppi",
+    "country": "fi",
     "role": "flex",
     "rating": 84,
     "photo": "img/players/9780.webp",
@@ -1924,6 +2022,7 @@
    {
     "id": "101",
     "name": "soulcas",
+    "country": "gb",
     "role": "initiator",
     "rating": 83,
     "photo": "img/players/101.webp",
@@ -1941,6 +2040,7 @@
    {
     "id": "97",
     "name": "Kryptix",
+    "country": "gb",
     "role": "flex",
     "rating": 81,
     "photo": "img/players/97.webp",
@@ -1972,6 +2072,7 @@
    {
     "id": "2335",
     "name": "dispenser",
+    "country": "ph",
     "role": "sentinel",
     "rating": 86,
     "photo": "img/players/2335.webp",
@@ -1989,6 +2090,7 @@
    {
     "id": "2679",
     "name": "DubsteP",
+    "country": "ph",
     "role": "duelist",
     "rating": 84,
     "photo": "img/players/2679.webp",
@@ -2004,6 +2106,7 @@
    {
     "id": "10782",
     "name": "Witz",
+    "country": "ph",
     "role": "initiator",
     "rating": 83,
     "photo": "img/players/10782.webp",
@@ -2021,6 +2124,7 @@
    {
     "id": "2333",
     "name": "BORKUM",
+    "country": "ph",
     "role": "controller",
     "rating": 83,
     "photo": "img/players/2333.webp",
@@ -2038,6 +2142,7 @@
    {
     "id": "2334",
     "name": "JessieVash",
+    "country": "ph",
     "role": "initiator",
     "rating": 82,
     "photo": "img/players/2334.webp",
@@ -2068,6 +2173,7 @@
    {
     "id": "659",
     "name": "Sacy",
+    "country": "br",
     "role": "initiator",
     "rating": 86,
     "photo": "img/players/659.webp",
@@ -2083,6 +2189,7 @@
    {
     "id": "727",
     "name": "saadhak",
+    "country": "ar",
     "role": "sentinel",
     "rating": 82,
     "photo": "img/players/727.webp",
@@ -2100,6 +2207,7 @@
    {
     "id": "5244",
     "name": "sutecas",
+    "country": "br",
     "role": "controller",
     "rating": 81,
     "photo": "img/players/5244.webp",
@@ -2116,6 +2224,7 @@
    {
     "id": "1585",
     "name": "gtn",
+    "country": "br",
     "role": "duelist",
     "rating": 78,
     "photo": "img/players/1585.webp",
@@ -2132,6 +2241,7 @@
    {
     "id": "651",
     "name": "frz",
+    "country": "br",
     "role": "duelist",
     "rating": 77,
     "photo": "img/players/651.webp",
@@ -2162,6 +2272,7 @@
    {
     "id": "729",
     "name": "Zellsis",
+    "country": "us",
     "role": "sentinel",
     "rating": 85,
     "photo": "img/players/729.webp",
@@ -2178,6 +2289,7 @@
    {
     "id": "65",
     "name": "effys",
+    "country": "ca",
     "role": "initiator",
     "rating": 85,
     "photo": "img/players/65.webp",
@@ -2194,6 +2306,7 @@
    {
     "id": "7716",
     "name": "penny",
+    "country": "ca",
     "role": "duelist",
     "rating": 83,
     "photo": "img/players/7716.webp",
@@ -2209,6 +2322,7 @@
    {
     "id": "7870",
     "name": "vanity",
+    "country": "us",
     "role": "controller",
     "rating": 82,
     "photo": "img/players/7870.webp",
@@ -2226,6 +2340,7 @@
    {
     "id": "19",
     "name": "jammyz",
+    "country": "us",
     "role": "controller",
     "rating": 81,
     "stats": {
@@ -2256,6 +2371,7 @@
    {
     "id": "4462",
     "name": "MaKo",
+    "country": "kr",
     "role": "controller",
     "rating": 87,
     "photo": "img/players/4462.webp",
@@ -2272,6 +2388,7 @@
    {
     "id": "485",
     "name": "stax",
+    "country": "kr",
     "role": "initiator",
     "rating": 85,
     "photo": "img/players/485.webp",
@@ -2290,6 +2407,7 @@
    {
     "id": "804",
     "name": "BuZz",
+    "country": "kr",
     "role": "duelist",
     "rating": 84,
     "photo": "img/players/804.webp",
@@ -2306,6 +2424,7 @@
    {
     "id": "488",
     "name": "Rb",
+    "country": "kr",
     "role": "initiator",
     "rating": 84,
     "photo": "img/players/488.webp",
@@ -2323,6 +2442,7 @@
    {
     "id": "771",
     "name": "k1Ng",
+    "country": "kr",
     "role": "sentinel",
     "rating": 81,
     "photo": "img/players/771.webp",
@@ -2355,6 +2475,7 @@
    {
     "id": "2452",
     "name": "Patiphan",
+    "country": "th",
     "role": "duelist",
     "rating": 86,
     "photo": "img/players/2452.webp",
@@ -2372,6 +2493,7 @@
    {
     "id": "6723",
     "name": "foxz",
+    "country": "th",
     "role": "initiator",
     "rating": 84,
     "photo": "img/players/6723.webp",
@@ -2390,6 +2512,7 @@
    {
     "id": "4382",
     "name": "sScary",
+    "country": "th",
     "role": "controller",
     "rating": 82,
     "photo": "img/players/4382.webp",
@@ -2406,6 +2529,7 @@
    {
     "id": "3342",
     "name": "Sushiboys",
+    "country": "th",
     "role": "sentinel",
     "rating": 84,
     "photo": "img/players/3342.webp",
@@ -2423,6 +2547,7 @@
    {
     "id": "3977",
     "name": "Crws",
+    "country": "th",
     "role": "initiator",
     "rating": 80,
     "photo": "img/players/3977.webp",
@@ -2455,6 +2580,7 @@
    {
     "id": "999",
     "name": "Laz",
+    "country": "jp",
     "role": "initiator",
     "rating": 86,
     "photo": "img/players/999.webp",
@@ -2472,6 +2598,7 @@
    {
     "id": "1002",
     "name": "takej",
+    "country": "jp",
     "role": "flex",
     "rating": 84,
     "photo": "img/players/1002.webp",
@@ -2489,6 +2616,7 @@
    {
     "id": "1000",
     "name": "crow",
+    "country": "jp",
     "role": "initiator",
     "rating": 82,
     "photo": "img/players/1000.webp",
@@ -2506,6 +2634,7 @@
    {
     "id": "1003",
     "name": "Reita",
+    "country": "jp",
     "role": "duelist",
     "rating": 76,
     "photo": "img/players/1003.webp",
@@ -2521,6 +2650,7 @@
    {
     "id": "6674",
     "name": "makiba",
+    "country": "jp",
     "role": "controller",
     "rating": 78,
     "photo": "img/players/6674.webp",
@@ -2551,6 +2681,7 @@
    {
     "id": "1411",
     "name": "Will",
+    "country": "ca",
     "role": "flex",
     "rating": 86,
     "stats": {
@@ -2567,6 +2698,7 @@
    {
     "id": "3880",
     "name": "bang",
+    "country": "us",
     "role": "controller",
     "rating": 86,
     "photo": "img/players/3880.webp",
@@ -2584,6 +2716,7 @@
    {
     "id": "733",
     "name": "stellar",
+    "country": "us",
     "role": "flex",
     "rating": 81,
     "photo": "img/players/733.webp",
@@ -2602,6 +2735,7 @@
    {
     "id": "1533",
     "name": "Derrek",
+    "country": "us",
     "role": "initiator",
     "rating": 81,
     "photo": "img/players/1533.webp",
@@ -2619,6 +2753,7 @@
    {
     "id": "601",
     "name": "Asuna",
+    "country": "us",
     "role": "initiator",
     "rating": 79,
     "photo": "img/players/601.webp",
@@ -2649,6 +2784,7 @@
    {
     "id": "4871",
     "name": "xffero",
+    "country": "id",
     "role": "flex",
     "rating": 85,
     "photo": "img/players/4871.webp",
@@ -2666,6 +2802,7 @@
    {
     "id": "7045",
     "name": "fl1pzjder",
+    "country": "id",
     "role": "flex",
     "rating": 84,
     "photo": "img/players/7045.webp",
@@ -2684,6 +2821,7 @@
    {
     "id": "1743",
     "name": "blaZek1ng",
+    "country": "id",
     "role": "initiator",
     "rating": 82,
     "photo": "img/players/1743.webp",
@@ -2701,6 +2839,7 @@
    {
     "id": "2348",
     "name": "Famouz",
+    "country": "id",
     "role": "flex",
     "rating": 79,
     "photo": "img/players/2348.webp",
@@ -2718,6 +2857,7 @@
    {
     "id": "4874",
     "name": "BerserX",
+    "country": "id",
     "role": "duelist",
     "rating": 76,
     "photo": "img/players/4874.webp",
@@ -2751,6 +2891,7 @@
    {
     "id": "4462",
     "name": "MaKo",
+    "country": "kr",
     "role": "controller",
     "rating": 91,
     "photo": "img/players/4462.webp",
@@ -2768,6 +2909,7 @@
    {
     "id": "485",
     "name": "stax",
+    "country": "kr",
     "role": "initiator",
     "rating": 85,
     "photo": "img/players/485.webp",
@@ -2786,6 +2928,7 @@
    {
     "id": "772",
     "name": "Zest",
+    "country": "kr",
     "role": "initiator",
     "rating": 83,
     "photo": "img/players/772.webp",
@@ -2803,6 +2946,7 @@
    {
     "id": "804",
     "name": "BuZz",
+    "country": "kr",
     "role": "flex",
     "rating": 85,
     "photo": "img/players/804.webp",
@@ -2820,6 +2964,7 @@
    {
     "id": "488",
     "name": "Rb",
+    "country": "kr",
     "role": "flex",
     "rating": 80,
     "photo": "img/players/488.webp",
@@ -2851,6 +2996,7 @@
    {
     "id": "3520",
     "name": "ZmjjKK",
+    "country": "cn",
     "role": "sentinel",
     "rating": 84,
     "photo": "img/players/3520.webp",
@@ -2867,6 +3013,7 @@
    {
     "id": "15559",
     "name": "CHICHOO",
+    "country": "cn",
     "role": "controller",
     "rating": 85,
     "photo": "img/players/15559.webp",
@@ -2884,6 +3031,7 @@
    {
     "id": "4720",
     "name": "Haodong",
+    "country": "cn",
     "role": "flex",
     "rating": 80,
     "photo": "img/players/4720.webp",
@@ -2902,6 +3050,7 @@
    {
     "id": "3017",
     "name": "nobody",
+    "country": "cn",
     "role": "initiator",
     "rating": 80,
     "photo": "img/players/3017.webp",
@@ -2918,6 +3067,7 @@
    {
     "id": "4742",
     "name": "Smoggy",
+    "country": "cn",
     "role": "duelist",
     "rating": 83,
     "photo": "img/players/4742.webp",
@@ -2950,6 +3100,7 @@
    {
     "id": "114",
     "name": "Enzo",
+    "country": "fr",
     "role": "initiator",
     "rating": 84,
     "photo": "img/players/114.webp",
@@ -2967,6 +3118,7 @@
    {
     "id": "1457",
     "name": "Mistic",
+    "country": "gb",
     "role": "initiator",
     "rating": 83,
     "photo": "img/players/1457.webp",
@@ -2984,6 +3136,7 @@
    {
     "id": "438",
     "name": "Boaster",
+    "country": "gb",
     "role": "controller",
     "rating": 83,
     "photo": "img/players/438.webp",
@@ -3002,6 +3155,7 @@
    {
     "id": "9810",
     "name": "Alfajer",
+    "country": "tr",
     "role": "duelist",
     "rating": 86,
     "photo": "img/players/9810.webp",
@@ -3019,6 +3173,7 @@
    {
     "id": "5022",
     "name": "Derke",
+    "country": "fi",
     "role": "sentinel",
     "rating": 88,
     "photo": "img/players/5022.webp",
@@ -3071,6 +3226,7 @@
    {
     "id": "98",
     "name": "ardiis",
+    "country": "lv",
     "role": "sentinel",
     "rating": 87,
     "photo": "img/players/98.webp",
@@ -3088,6 +3244,7 @@
    {
     "id": "11",
     "name": "Zyppan",
+    "country": "se",
     "role": "flex",
     "rating": 86,
     "photo": "img/players/11.webp",
@@ -3105,6 +3262,7 @@
    {
     "id": "109",
     "name": "ANGE1",
+    "country": "ua",
     "role": "controller",
     "rating": 78,
     "photo": "img/players/109.webp",
@@ -3154,6 +3312,7 @@
    {
     "id": "8873",
     "name": "dgzin",
+    "country": "br",
     "role": "sentinel",
     "rating": 83,
     "photo": "img/players/8873.webp",
@@ -3171,6 +3330,7 @@
    {
     "id": "725",
     "name": "nzr",
+    "country": "ar",
     "role": "initiator",
     "rating": 83,
     "photo": "img/players/725.webp",
@@ -3188,6 +3348,7 @@
    {
     "id": "1575",
     "name": "qck",
+    "country": "br",
     "role": "sentinel",
     "rating": 83,
     "photo": "img/players/1575.webp",
@@ -3205,6 +3366,7 @@
    {
     "id": "1711",
     "name": "Khalil",
+    "country": "br",
     "role": "controller",
     "rating": 80,
     "photo": "img/players/1711.webp",
@@ -3221,6 +3383,7 @@
    {
     "id": "8872",
     "name": "mazin",
+    "country": "br",
     "role": "initiator",
     "rating": 78,
     "photo": "img/players/8872.webp",
@@ -3252,6 +3415,7 @@
    {
     "id": "2690",
     "name": "hoody",
+    "country": "fi",
     "role": "flex",
     "rating": 86,
     "photo": "img/players/2690.webp",
@@ -3269,6 +3433,7 @@
    {
     "id": "93",
     "name": "Mixwell",
+    "country": "es",
     "role": "sentinel",
     "rating": 84,
     "photo": "img/players/93.webp",
@@ -3285,6 +3450,7 @@
    {
     "id": "3070",
     "name": "nukkye",
+    "country": "lt",
     "role": "duelist",
     "rating": 81,
     "photo": "img/players/3070.webp",
@@ -3303,6 +3469,7 @@
    {
     "id": "1507",
     "name": "AvovA",
+    "country": "dk",
     "role": "controller",
     "rating": 81,
     "photo": "img/players/1507.webp",
@@ -3319,6 +3486,7 @@
    {
     "id": "448",
     "name": "Meddo",
+    "country": "se",
     "role": "flex",
     "rating": 78,
     "photo": "img/players/448.webp",
@@ -3350,6 +3518,7 @@
    {
     "id": "312",
     "name": "Sayf",
+    "country": "se",
     "role": "sentinel",
     "rating": 88,
     "photo": "img/players/312.webp",
@@ -3367,6 +3536,7 @@
    {
     "id": "1380",
     "name": "Leo",
+    "country": "se",
     "role": "initiator",
     "rating": 87,
     "photo": "img/players/1380.webp",
@@ -3384,6 +3554,7 @@
    {
     "id": "2168",
     "name": "trexx",
+    "country": "ru",
     "role": "duelist",
     "rating": 86,
     "photo": "img/players/2168.webp",
@@ -3401,6 +3572,7 @@
    {
     "id": "339",
     "name": "koldamenta",
+    "country": "es",
     "role": "controller",
     "rating": 84,
     "photo": "img/players/339.webp",
@@ -3419,6 +3591,7 @@
    {
     "id": "1162",
     "name": "Russ",
+    "country": "gb",
     "role": "flex",
     "rating": 75,
     "photo": "img/players/1162.webp",
@@ -3452,6 +3625,7 @@
    {
     "id": "1294",
     "name": "NagZ",
+    "country": "cl",
     "role": "sentinel",
     "rating": 83,
     "photo": "img/players/1294.webp",
@@ -3469,6 +3643,7 @@
    {
     "id": "2462",
     "name": "keznit",
+    "country": "cl",
     "role": "duelist",
     "rating": 84,
     "photo": "img/players/2462.webp",
@@ -3486,6 +3661,7 @@
    {
     "id": "2610",
     "name": "Klaus",
+    "country": "ar",
     "role": "initiator",
     "rating": 80,
     "photo": "img/players/2610.webp",
@@ -3504,6 +3680,7 @@
    {
     "id": "2468",
     "name": "delz1k",
+    "country": "cl",
     "role": "controller",
     "rating": 81,
     "photo": "img/players/2468.webp",
@@ -3521,6 +3698,7 @@
    {
     "id": "7603",
     "name": "Mazino",
+    "country": "cl",
     "role": "flex",
     "rating": 83,
     "photo": "img/players/7603.webp",
@@ -3553,6 +3731,7 @@
    {
     "id": "3828",
     "name": "Tacolilla",
+    "country": "cl",
     "role": "sentinel",
     "rating": 85,
     "photo": "img/players/3828.webp",
@@ -3569,6 +3748,7 @@
    {
     "id": "1311",
     "name": "Melser",
+    "country": "cl",
     "role": "controller",
     "rating": 85,
     "photo": "img/players/1311.webp",
@@ -3586,6 +3766,7 @@
    {
     "id": "3826",
     "name": "adverso",
+    "country": "cl",
     "role": "initiator",
     "rating": 82,
     "photo": "img/players/3826.webp",
@@ -3603,6 +3784,7 @@
    {
     "id": "24007",
     "name": "Shyy",
+    "country": "cl",
     "role": "initiator",
     "rating": 83,
     "photo": "img/players/24007.webp",
@@ -3620,6 +3802,7 @@
    {
     "id": "8549",
     "name": "kiNgg",
+    "country": "cl",
     "role": "flex",
     "rating": 85,
     "photo": "img/players/8549.webp",
@@ -3657,6 +3840,7 @@
    {
     "id": "8480",
     "name": "aspas",
+    "country": "br",
     "role": "duelist",
     "rating": 85,
     "photo": "img/players/8480.webp",
@@ -3674,6 +3858,7 @@
    {
     "id": "659",
     "name": "Sacy",
+    "country": "br",
     "role": "initiator",
     "rating": 86,
     "photo": "img/players/659.webp",
@@ -3691,6 +3876,7 @@
    {
     "id": "8447",
     "name": "Less",
+    "country": "br",
     "role": "flex",
     "rating": 86,
     "photo": "img/players/8447.webp",
@@ -3708,6 +3894,7 @@
    {
     "id": "683",
     "name": "pANcada",
+    "country": "br",
     "role": "controller",
     "rating": 88,
     "photo": "img/players/683.webp",
@@ -3725,6 +3912,7 @@
    {
     "id": "727",
     "name": "saadhak",
+    "country": "ar",
     "role": "initiator",
     "rating": 83,
     "photo": "img/players/727.webp",
@@ -3756,6 +3944,7 @@
    {
     "id": "681",
     "name": "xand",
+    "country": "br",
     "role": "duelist",
     "rating": 85,
     "photo": "img/players/681.webp",
@@ -3774,6 +3963,7 @@
    {
     "id": "6193",
     "name": "cauanzin",
+    "country": "br",
     "role": "initiator",
     "rating": 84,
     "photo": "img/players/6193.webp",
@@ -3791,6 +3981,7 @@
    {
     "id": "1291",
     "name": "bnj",
+    "country": "ar",
     "role": "controller",
     "rating": 83,
     "photo": "img/players/1291.webp",
@@ -3808,6 +3999,7 @@
    {
     "id": "1567",
     "name": "bezn1",
+    "country": "br",
     "role": "sentinel",
     "rating": 81,
     "photo": "img/players/1567.webp",
@@ -3825,6 +4017,7 @@
    {
     "id": "938",
     "name": "Jonn",
+    "country": "br",
     "role": "duelist",
     "rating": 79,
     "photo": "img/players/938.webp",
@@ -3856,6 +4049,7 @@
    {
     "id": "13039",
     "name": "Meteor",
+    "country": "kr",
     "role": "flex",
     "rating": 86,
     "photo": "img/players/13039.webp",
@@ -3873,6 +4067,7 @@
    {
     "id": "4663",
     "name": "JoxJo",
+    "country": "kr",
     "role": "initiator",
     "rating": 83,
     "photo": "img/players/4663.webp",
@@ -3890,6 +4085,7 @@
    {
     "id": "7718",
     "name": "xnfri",
+    "country": "jp",
     "role": "flex",
     "rating": 80,
     "stats": {
@@ -3906,6 +4102,7 @@
    {
     "id": "2134",
     "name": "Derialy",
+    "country": "jp",
     "role": "sentinel",
     "rating": 80,
     "stats": {
@@ -3922,6 +4119,7 @@
    {
     "id": "7888",
     "name": "BlackWiz",
+    "country": "jp",
     "role": "controller",
     "rating": 79,
     "photo": "img/players/7888.webp",
@@ -3958,6 +4156,7 @@
    {
     "id": "881",
     "name": "yay",
+    "country": "us",
     "role": "sentinel",
     "rating": 91,
     "photo": "img/players/881.webp",
@@ -3974,6 +4173,7 @@
    {
     "id": "263",
     "name": "Marved",
+    "country": "ca",
     "role": "controller",
     "rating": 87,
     "photo": "img/players/263.webp",
@@ -3991,6 +4191,7 @@
    {
     "id": "4",
     "name": "crashies",
+    "country": "us",
     "role": "initiator",
     "rating": 85,
     "photo": "img/players/4.webp",
@@ -4008,6 +4209,7 @@
    {
     "id": "261",
     "name": "Victor",
+    "country": "us",
     "role": "duelist",
     "rating": 81,
     "photo": "img/players/261.webp",
@@ -4025,6 +4227,7 @@
    {
     "id": "817",
     "name": "FiNESSE",
+    "country": "ca",
     "role": "flex",
     "rating": 78,
     "photo": "img/players/817.webp",
@@ -4059,6 +4262,7 @@
    {
     "id": "9801",
     "name": "f0rsakeN",
+    "country": "id",
     "role": "duelist",
     "rating": 83,
     "photo": "img/players/9801.webp",
@@ -4076,6 +4280,7 @@
    {
     "id": "7378",
     "name": "Jinggg",
+    "country": "sg",
     "role": "duelist",
     "rating": 83,
     "photo": "img/players/7378.webp",
@@ -4093,6 +4298,7 @@
    {
     "id": "9802",
     "name": "Benkai",
+    "country": "sg",
     "role": "initiator",
     "rating": 83,
     "photo": "img/players/9802.webp",
@@ -4111,6 +4317,7 @@
    {
     "id": "9803",
     "name": "d4v41",
+    "country": "my",
     "role": "initiator",
     "rating": 84,
     "photo": "img/players/9803.webp",
@@ -4128,6 +4335,7 @@
    {
     "id": "9800",
     "name": "mindfreak",
+    "country": "id",
     "role": "controller",
     "rating": 84,
     "photo": "img/players/9800.webp",
@@ -4160,6 +4368,7 @@
    {
     "id": "92",
     "name": "ScreaM",
+    "country": "be",
     "role": "duelist",
     "rating": 87,
     "photo": "img/players/92.webp",
@@ -4177,6 +4386,7 @@
    {
     "id": "9780",
     "name": "Jamppi",
+    "country": "fi",
     "role": "flex",
     "rating": 87,
     "photo": "img/players/9780.webp",
@@ -4194,6 +4404,7 @@
    {
     "id": "14669",
     "name": "Nivera",
+    "country": "be",
     "role": "flex",
     "rating": 83,
     "photo": "img/players/14669.webp",
@@ -4211,6 +4422,7 @@
    {
     "id": "101",
     "name": "soulcas",
+    "country": "gb",
     "role": "initiator",
     "rating": 81,
     "photo": "img/players/101.webp",
@@ -4228,6 +4440,7 @@
    {
     "id": "320",
     "name": "dimasick",
+    "country": "kz",
     "role": "controller",
     "rating": 82,
     "photo": "img/players/320.webp",
@@ -4259,6 +4472,7 @@
    {
     "id": "4545",
     "name": "Sayaplayer",
+    "country": "kr",
     "role": "duelist",
     "rating": 85,
     "photo": "img/players/4545.webp",
@@ -4275,6 +4489,7 @@
    {
     "id": "3885",
     "name": "valyn",
+    "country": "us",
     "role": "controller",
     "rating": 83,
     "photo": "img/players/3885.webp",
@@ -4293,6 +4508,7 @@
    {
     "id": "4581",
     "name": "JonahP",
+    "country": "ca",
     "role": "flex",
     "rating": 82,
     "photo": "img/players/4581.webp",
@@ -4310,6 +4526,7 @@
    {
     "id": "6582",
     "name": "neT",
+    "country": "us",
     "role": "sentinel",
     "rating": 81,
     "photo": "img/players/6582.webp",
@@ -4327,6 +4544,7 @@
    {
     "id": "15500",
     "name": "trent",
+    "country": "us",
     "role": "initiator",
     "rating": 81,
     "photo": "img/players/15500.webp",
@@ -4359,6 +4577,7 @@
    {
     "id": "4382",
     "name": "sScary",
+    "country": "th",
     "role": "controller",
     "rating": 87,
     "photo": "img/players/4382.webp",
@@ -4376,6 +4595,7 @@
    {
     "id": "3342",
     "name": "Sushiboys",
+    "country": "th",
     "role": "sentinel",
     "rating": 80,
     "photo": "img/players/3342.webp",
@@ -4393,6 +4613,7 @@
    {
     "id": "23062",
     "name": "Surf",
+    "country": "th",
     "role": "duelist",
     "rating": 80,
     "stats": {
@@ -4408,6 +4629,7 @@
    {
     "id": "6723",
     "name": "foxz",
+    "country": "th",
     "role": "initiator",
     "rating": 81,
     "photo": "img/players/6723.webp",
@@ -4426,6 +4648,7 @@
    {
     "id": "3977",
     "name": "Crws",
+    "country": "th",
     "role": "flex",
     "rating": 80,
     "photo": "img/players/3977.webp",
@@ -4458,6 +4681,7 @@
    {
     "id": "4147",
     "name": "Cryocells",
+    "country": "us",
     "role": "sentinel",
     "rating": 88,
     "photo": "img/players/4147.webp",
@@ -4474,6 +4698,7 @@
    {
     "id": "4004",
     "name": "zekken",
+    "country": "us",
     "role": "duelist",
     "rating": 83,
     "photo": "img/players/4004.webp",
@@ -4491,6 +4716,7 @@
    {
     "id": "864",
     "name": "BcJ",
+    "country": "us",
     "role": "flex",
     "rating": 83,
     "photo": "img/players/864.webp",
@@ -4508,6 +4734,7 @@
    {
     "id": "882",
     "name": "dephh",
+    "country": "gb",
     "role": "initiator",
     "rating": 80,
     "photo": "img/players/882.webp",
@@ -4526,6 +4753,7 @@
    {
     "id": "824",
     "name": "AYRIN",
+    "country": "ca",
     "role": "controller",
     "rating": 81,
     "photo": "img/players/824.webp",
@@ -4559,6 +4787,7 @@
    {
     "id": "6668",
     "name": "SugarZ3ro",
+    "country": "jp",
     "role": "controller",
     "rating": 88,
     "photo": "img/players/6668.webp",
@@ -4576,6 +4805,7 @@
    {
     "id": "999",
     "name": "Laz",
+    "country": "jp",
     "role": "sentinel",
     "rating": 86,
     "photo": "img/players/999.webp",
@@ -4593,6 +4823,7 @@
    {
     "id": "1395",
     "name": "TENNN",
+    "country": "jp",
     "role": "flex",
     "rating": 82,
     "photo": "img/players/1395.webp",
@@ -4610,6 +4841,7 @@
    {
     "id": "424",
     "name": "Dep",
+    "country": "jp",
     "role": "flex",
     "rating": 82,
     "photo": "img/players/424.webp",
@@ -4627,6 +4859,7 @@
    {
     "id": "1000",
     "name": "crow",
+    "country": "jp",
     "role": "initiator",
     "rating": 78,
     "photo": "img/players/1000.webp",
@@ -4658,6 +4891,7 @@
    {
     "id": "3880",
     "name": "bang",
+    "country": "us",
     "role": "controller",
     "rating": 85,
     "photo": "img/players/3880.webp",
@@ -4675,6 +4909,7 @@
    {
     "id": "4147",
     "name": "Cryocells",
+    "country": "us",
     "role": "duelist",
     "rating": 83,
     "photo": "img/players/4147.webp",
@@ -4692,6 +4927,7 @@
    {
     "id": "733",
     "name": "stellar",
+    "country": "us",
     "role": "sentinel",
     "rating": 84,
     "photo": "img/players/733.webp",
@@ -4709,6 +4945,7 @@
    {
     "id": "601",
     "name": "Asuna",
+    "country": "us",
     "role": "initiator",
     "rating": 83,
     "photo": "img/players/601.webp",
@@ -4726,6 +4963,7 @@
    {
     "id": "1533",
     "name": "Derrek",
+    "country": "us",
     "role": "initiator",
     "rating": 82,
     "photo": "img/players/1533.webp",
@@ -4756,6 +4994,7 @@
    {
     "id": "10486",
     "name": "YHchen",
+    "country": "tw",
     "role": "initiator",
     "rating": 84,
     "photo": "img/players/10486.webp",
@@ -4773,6 +5012,7 @@
    {
     "id": "14431",
     "name": "monk",
+    "country": "cn",
     "role": "sentinel",
     "rating": 83,
     "photo": "img/players/14431.webp",
@@ -4789,6 +5029,7 @@
    {
     "id": "3028",
     "name": "Life",
+    "country": "cn",
     "role": "duelist",
     "rating": 82,
     "photo": "img/players/3028.webp",
@@ -4804,6 +5045,7 @@
    {
     "id": "25949",
     "name": "bunt",
+    "country": "cn",
     "role": "controller",
     "rating": 81,
     "photo": "img/players/25949.webp",
@@ -4821,6 +5063,7 @@
    {
     "id": "7135",
     "name": "zjc",
+    "country": "cn",
     "role": "initiator",
     "rating": 79,
     "photo": "img/players/7135.webp",
@@ -4853,6 +5096,7 @@
    {
     "id": "4885",
     "name": "whzy",
+    "country": "cn",
     "role": "duelist",
     "rating": 86,
     "photo": "img/players/4885.webp",
@@ -4869,6 +5113,7 @@
    {
     "id": "6022",
     "name": "yosemite",
+    "country": "cn",
     "role": "controller",
     "rating": 85,
     "photo": "img/players/6022.webp",
@@ -4885,6 +5130,7 @@
    {
     "id": "3021",
     "name": "Biank",
+    "country": "cn",
     "role": "initiator",
     "rating": 82,
     "photo": "img/players/3021.webp",
@@ -4902,6 +5148,7 @@
    {
     "id": "4774",
     "name": "Knight",
+    "country": "cn",
     "role": "flex",
     "rating": 81,
     "photo": "img/players/4774.webp",
@@ -4919,6 +5166,7 @@
    {
     "id": "3024",
     "name": "DK",
+    "country": "cn",
     "role": "controller",
     "rating": 80,
     "photo": "img/players/3024.webp",
@@ -4950,6 +5198,7 @@
    {
     "id": "7873",
     "name": "leaf",
+    "country": "us",
     "role": "sentinel",
     "rating": 85,
     "photo": "img/players/7873.webp",
@@ -4967,6 +5216,7 @@
    {
     "id": "7871",
     "name": "Xeppaa",
+    "country": "us",
     "role": "initiator",
     "rating": 85,
     "photo": "img/players/7871.webp",
@@ -4983,6 +5233,7 @@
    {
     "id": "881",
     "name": "yay",
+    "country": "us",
     "role": "sentinel",
     "rating": 85,
     "photo": "img/players/881.webp",
@@ -5000,6 +5251,7 @@
    {
     "id": "729",
     "name": "Zellsis",
+    "country": "us",
     "role": "duelist",
     "rating": 82,
     "photo": "img/players/729.webp",
@@ -5017,6 +5269,7 @@
    {
     "id": "7870",
     "name": "vanity",
+    "country": "us",
     "role": "controller",
     "rating": 83,
     "photo": "img/players/7870.webp",
@@ -5051,6 +5304,7 @@
    {
     "id": "4462",
     "name": "MaKo",
+    "country": "kr",
     "role": "controller",
     "rating": 90,
     "photo": "img/players/4462.webp",
@@ -5068,6 +5322,7 @@
    {
     "id": "804",
     "name": "BuZz",
+    "country": "kr",
     "role": "duelist",
     "rating": 83,
     "photo": "img/players/804.webp",
@@ -5085,6 +5340,7 @@
    {
     "id": "488",
     "name": "Rb",
+    "country": "kr",
     "role": "sentinel",
     "rating": 84,
     "photo": "img/players/488.webp",
@@ -5102,6 +5358,7 @@
    {
     "id": "485",
     "name": "stax",
+    "country": "kr",
     "role": "initiator",
     "rating": 82,
     "photo": "img/players/485.webp",
@@ -5120,6 +5377,7 @@
    {
     "id": "772",
     "name": "Zest",
+    "country": "kr",
     "role": "flex",
     "rating": 82,
     "photo": "img/players/772.webp",
@@ -5153,6 +5411,7 @@
    {
     "id": "15559",
     "name": "CHICHOO",
+    "country": "cn",
     "role": "flex",
     "rating": 87,
     "photo": "img/players/15559.webp",
@@ -5170,6 +5429,7 @@
    {
     "id": "3520",
     "name": "ZmjjKK",
+    "country": "cn",
     "role": "duelist",
     "rating": 85,
     "photo": "img/players/3520.webp",
@@ -5187,6 +5447,7 @@
    {
     "id": "4742",
     "name": "Smoggy",
+    "country": "cn",
     "role": "flex",
     "rating": 85,
     "photo": "img/players/4742.webp",
@@ -5204,6 +5465,7 @@
    {
     "id": "4720",
     "name": "Haodong",
+    "country": "cn",
     "role": "controller",
     "rating": 83,
     "photo": "img/players/4720.webp",
@@ -5222,6 +5484,7 @@
    {
     "id": "3017",
     "name": "nobody",
+    "country": "cn",
     "role": "initiator",
     "rating": 83,
     "photo": "img/players/3017.webp",
@@ -5258,6 +5521,7 @@
    {
     "id": "11225",
     "name": "Ethan",
+    "country": "us",
     "role": "initiator",
     "rating": 87,
     "photo": "img/players/11225.webp",
@@ -5275,6 +5539,7 @@
    {
     "id": "3993",
     "name": "jawgemo",
+    "country": "kh",
     "role": "flex",
     "rating": 86,
     "photo": "img/players/3993.webp",
@@ -5292,6 +5557,7 @@
    {
     "id": "604",
     "name": "Boostio",
+    "country": "us",
     "role": "sentinel",
     "rating": 82,
     "photo": "img/players/604.webp",
@@ -5310,6 +5576,7 @@
    {
     "id": "26171",
     "name": "Demon1",
+    "country": "us",
     "role": "duelist",
     "rating": 89,
     "stats": {
@@ -5326,6 +5593,7 @@
    {
     "id": "619",
     "name": "C0M",
+    "country": "us",
     "role": "flex",
     "rating": 86,
     "photo": "img/players/619.webp",
@@ -5363,6 +5631,7 @@
    {
     "id": "1380",
     "name": "Leo",
+    "country": "se",
     "role": "initiator",
     "rating": 93,
     "photo": "img/players/1380.webp",
@@ -5380,6 +5649,7 @@
    {
     "id": "5022",
     "name": "Derke",
+    "country": "fi",
     "role": "duelist",
     "rating": 85,
     "photo": "img/players/5022.webp",
@@ -5396,6 +5666,7 @@
    {
     "id": "458",
     "name": "Chronicle",
+    "country": "ru",
     "role": "initiator",
     "rating": 86,
     "photo": "img/players/458.webp",
@@ -5413,6 +5684,7 @@
    {
     "id": "9810",
     "name": "Alfajer",
+    "country": "tr",
     "role": "sentinel",
     "rating": 90,
     "photo": "img/players/9810.webp",
@@ -5430,6 +5702,7 @@
    {
     "id": "438",
     "name": "Boaster",
+    "country": "gb",
     "role": "controller",
     "rating": 84,
     "photo": "img/players/438.webp",
@@ -5463,6 +5736,7 @@
    {
     "id": "11218",
     "name": "Yuicaw",
+    "country": "tw",
     "role": "duelist",
     "rating": 82,
     "photo": "img/players/11218.webp",
@@ -5480,6 +5754,7 @@
    {
     "id": "19530",
     "name": "AAAAY",
+    "country": "cn",
     "role": "initiator",
     "rating": 86,
     "photo": "img/players/19530.webp",
@@ -5496,6 +5771,7 @@
    {
     "id": "37489",
     "name": "Lysoar",
+    "country": "cn",
     "role": "sentinel",
     "rating": 82,
     "photo": "img/players/37489.webp",
@@ -5512,6 +5788,7 @@
    {
     "id": "4880",
     "name": "nizhaoTZH",
+    "country": "cn",
     "role": "controller",
     "rating": 80,
     "photo": "img/players/4880.webp",
@@ -5529,6 +5806,7 @@
    {
     "id": "7857",
     "name": "BerLIN",
+    "country": "tw",
     "role": "controller",
     "rating": 79,
     "photo": "img/players/7857.webp",
@@ -5563,6 +5841,7 @@
    {
     "id": "1139",
     "name": "qRaxs",
+    "country": "tr",
     "role": "initiator",
     "rating": 84,
     "photo": "img/players/1139.webp",
@@ -5580,6 +5859,7 @@
    {
     "id": "10125",
     "name": "qw1",
+    "country": "tr",
     "role": "duelist",
     "rating": 82,
     "photo": "img/players/10125.webp",
@@ -5597,6 +5877,7 @@
    {
     "id": "3604",
     "name": "MOJJ",
+    "country": "tr",
     "role": "flex",
     "rating": 83,
     "photo": "img/players/3604.webp",
@@ -5614,6 +5895,7 @@
    {
     "id": "6510",
     "name": "AtaKaptan",
+    "country": "tr",
     "role": "controller",
     "rating": 85,
     "photo": "img/players/6510.webp",
@@ -5631,6 +5913,7 @@
    {
     "id": "8044",
     "name": "MrFaliN",
+    "country": "tr",
     "role": "flex",
     "rating": 86,
     "photo": "img/players/8044.webp",
@@ -5663,6 +5946,7 @@
    {
     "id": "4181",
     "name": "Cloud",
+    "country": "ru",
     "role": "initiator",
     "rating": 88,
     "photo": "img/players/4181.webp",
@@ -5679,6 +5963,7 @@
    {
     "id": "3070",
     "name": "nukkye",
+    "country": "lt",
     "role": "sentinel",
     "rating": 84,
     "photo": "img/players/3070.webp",
@@ -5696,6 +5981,7 @@
    {
     "id": "292",
     "name": "Fit1nho",
+    "country": "es",
     "role": "duelist",
     "rating": 84,
     "photo": "img/players/292.webp",
@@ -5712,6 +5998,7 @@
    {
     "id": "2690",
     "name": "hoody",
+    "country": "fi",
     "role": "flex",
     "rating": 84,
     "photo": "img/players/2690.webp",
@@ -5729,6 +6016,7 @@
    {
     "id": "10",
     "name": "rhyme",
+    "country": "no",
     "role": "flex",
     "rating": 82,
     "photo": "img/players/10.webp",
@@ -5761,6 +6049,7 @@
    {
     "id": "2462",
     "name": "keznit",
+    "country": "cl",
     "role": "duelist",
     "rating": 86,
     "photo": "img/players/2462.webp",
@@ -5777,6 +6066,7 @@
    {
     "id": "2764",
     "name": "DaveeyS",
+    "country": "co",
     "role": "sentinel",
     "rating": 84,
     "photo": "img/players/2764.webp",
@@ -5793,6 +6083,7 @@
    {
     "id": "1294",
     "name": "NagZ",
+    "country": "cl",
     "role": "controller",
     "rating": 81,
     "photo": "img/players/1294.webp",
@@ -5808,6 +6099,7 @@
    {
     "id": "2610",
     "name": "Klaus",
+    "country": "ar",
     "role": "initiator",
     "rating": 79,
     "photo": "img/players/2610.webp",
@@ -5824,6 +6116,7 @@
    {
     "id": "1311",
     "name": "Melser",
+    "country": "cl",
     "role": "controller",
     "rating": 79,
     "photo": "img/players/1311.webp",
@@ -5857,6 +6150,7 @@
    {
     "id": "8447",
     "name": "Less",
+    "country": "br",
     "role": "sentinel",
     "rating": 88,
     "photo": "img/players/8447.webp",
@@ -5873,6 +6167,7 @@
    {
     "id": "8480",
     "name": "aspas",
+    "country": "br",
     "role": "duelist",
     "rating": 87,
     "photo": "img/players/8480.webp",
@@ -5890,6 +6185,7 @@
    {
     "id": "6193",
     "name": "cauanzin",
+    "country": "br",
     "role": "initiator",
     "rating": 86,
     "photo": "img/players/6193.webp",
@@ -5907,6 +6203,7 @@
    {
     "id": "2408",
     "name": "tuyz",
+    "country": "br",
     "role": "controller",
     "rating": 84,
     "photo": "img/players/2408.webp",
@@ -5924,6 +6221,7 @@
    {
     "id": "727",
     "name": "saadhak",
+    "country": "ar",
     "role": "initiator",
     "rating": 81,
     "photo": "img/players/727.webp",
@@ -5958,6 +6256,7 @@
    {
     "id": "573",
     "name": "cNed",
+    "country": "tr",
     "role": "duelist",
     "rating": 85,
     "photo": "img/players/573.webp",
@@ -6009,6 +6308,7 @@
    {
     "id": "11",
     "name": "Zyppan",
+    "country": "se",
     "role": "initiator",
     "rating": 83,
     "photo": "img/players/11.webp",
@@ -6026,6 +6326,7 @@
    {
     "id": "109",
     "name": "ANGE1",
+    "country": "ua",
     "role": "controller",
     "rating": 81,
     "photo": "img/players/109.webp",
@@ -6060,6 +6361,7 @@
    {
     "id": "4",
     "name": "crashies",
+    "country": "us",
     "role": "initiator",
     "rating": 85,
     "photo": "img/players/4.webp",
@@ -6077,6 +6379,7 @@
    {
     "id": "4164",
     "name": "s0m",
+    "country": "us",
     "role": "controller",
     "rating": 88,
     "photo": "img/players/4164.webp",
@@ -6094,6 +6397,7 @@
    {
     "id": "98",
     "name": "ardiis",
+    "country": "lv",
     "role": "flex",
     "rating": 86,
     "photo": "img/players/98.webp",
@@ -6111,6 +6415,7 @@
    {
     "id": "261",
     "name": "Victor",
+    "country": "us",
     "role": "flex",
     "rating": 86,
     "photo": "img/players/261.webp",
@@ -6128,6 +6433,7 @@
    {
     "id": "817",
     "name": "FiNESSE",
+    "country": "ca",
     "role": "controller",
     "rating": 82,
     "photo": "img/players/817.webp",
@@ -6162,6 +6468,7 @@
    {
     "id": "7378",
     "name": "Jinggg",
+    "country": "sg",
     "role": "duelist",
     "rating": 84,
     "photo": "img/players/7378.webp",
@@ -6179,6 +6486,7 @@
    {
     "id": "9803",
     "name": "d4v41",
+    "country": "my",
     "role": "initiator",
     "rating": 86,
     "photo": "img/players/9803.webp",
@@ -6197,6 +6505,7 @@
    {
     "id": "9800",
     "name": "mindfreak",
+    "country": "id",
     "role": "controller",
     "rating": 85,
     "photo": "img/players/9800.webp",
@@ -6214,6 +6523,7 @@
    {
     "id": "9801",
     "name": "f0rsakeN",
+    "country": "id",
     "role": "flex",
     "rating": 84,
     "photo": "img/players/9801.webp",
@@ -6231,6 +6541,7 @@
    {
     "id": "17086",
     "name": "something",
+    "country": "ru",
     "role": "duelist",
     "rating": 85,
     "photo": "img/players/17086.webp",
@@ -6263,6 +6574,7 @@
    {
     "id": "2489",
     "name": "Munchkin",
+    "country": "kr",
     "role": "sentinel",
     "rating": 84,
     "photo": "img/players/2489.webp",
@@ -6280,6 +6592,7 @@
    {
     "id": "4545",
     "name": "Sayaplayer",
+    "country": "kr",
     "role": "duelist",
     "rating": 83,
     "photo": "img/players/4545.webp",
@@ -6296,6 +6609,7 @@
    {
     "id": "31207",
     "name": "carpe",
+    "country": "kr",
     "role": "initiator",
     "rating": 79,
     "photo": "img/players/31207.webp",
@@ -6313,6 +6627,7 @@
    {
     "id": "5129",
     "name": "ban",
+    "country": "kr",
     "role": "controller",
     "rating": 81,
     "photo": "img/players/5129.webp",
@@ -6330,6 +6645,7 @@
    {
     "id": "474",
     "name": "xeta",
+    "country": "kr",
     "role": "controller",
     "rating": 82,
     "photo": "img/players/474.webp",
@@ -6364,6 +6680,7 @@
    {
     "id": "457",
     "name": "nAts",
+    "country": "ru",
     "role": "sentinel",
     "rating": 85,
     "photo": "img/players/457.webp",
@@ -6381,6 +6698,7 @@
    {
     "id": "9780",
     "name": "Jamppi",
+    "country": "fi",
     "role": "flex",
     "rating": 80,
     "photo": "img/players/9780.webp",
@@ -6398,6 +6716,7 @@
    {
     "id": "312",
     "name": "Sayf",
+    "country": "se",
     "role": "duelist",
     "rating": 85,
     "photo": "img/players/312.webp",
@@ -6415,6 +6734,7 @@
    {
     "id": "101",
     "name": "soulcas",
+    "country": "gb",
     "role": "initiator",
     "rating": 81,
     "photo": "img/players/101.webp",
@@ -6432,6 +6752,7 @@
    {
     "id": "1427",
     "name": "Redgar",
+    "country": "ru",
     "role": "controller",
     "rating": 79,
     "photo": "img/players/1427.webp",
@@ -6465,6 +6786,7 @@
    {
     "id": "6668",
     "name": "SugarZ3ro",
+    "country": "jp",
     "role": "controller",
     "rating": 80,
     "photo": "img/players/6668.webp",
@@ -6482,6 +6804,7 @@
    {
     "id": "424",
     "name": "Dep",
+    "country": "jp",
     "role": "flex",
     "rating": 83,
     "photo": "img/players/424.webp",
@@ -6498,6 +6821,7 @@
    {
     "id": "999",
     "name": "Laz",
+    "country": "jp",
     "role": "sentinel",
     "rating": 79,
     "photo": "img/players/999.webp",
@@ -6515,6 +6839,7 @@
    {
     "id": "1395",
     "name": "TENNN",
+    "country": "jp",
     "role": "duelist",
     "rating": 78,
     "photo": "img/players/1395.webp",
@@ -6530,6 +6855,7 @@
    {
     "id": "1000",
     "name": "crow",
+    "country": "jp",
     "role": "initiator",
     "rating": 76,
     "photo": "img/players/1000.webp",
@@ -6560,6 +6886,7 @@
    {
     "id": "601",
     "name": "Asuna",
+    "country": "us",
     "role": "flex",
     "rating": 68,
     "photo": "img/players/601.webp",
@@ -6577,6 +6904,7 @@
    {
     "id": "604",
     "name": "Boostio",
+    "country": "us",
     "role": "sentinel",
     "rating": 68,
     "photo": "img/players/604.webp",
@@ -6595,6 +6923,7 @@
    {
     "id": "796",
     "name": "eeiu",
+    "country": "ca",
     "role": "initiator",
     "rating": 68,
     "photo": "img/players/796.webp",
@@ -6611,6 +6940,7 @@
    {
     "id": "3880",
     "name": "bang",
+    "country": "us",
     "role": "controller",
     "rating": 68,
     "photo": "img/players/3880.webp",
@@ -6627,6 +6957,7 @@
    {
     "id": "4147",
     "name": "Cryocells",
+    "country": "us",
     "role": "flex",
     "rating": 68,
     "photo": "img/players/4147.webp",
@@ -6658,6 +6989,7 @@
    {
     "id": "4705",
     "name": "Flex1n",
+    "country": "cn",
     "role": "controller",
     "rating": 83,
     "photo": "img/players/4705.webp",
@@ -6675,6 +7007,7 @@
    {
     "id": "4885",
     "name": "whzy",
+    "country": "cn",
     "role": "duelist",
     "rating": 81,
     "photo": "img/players/4885.webp",
@@ -6692,6 +7025,7 @@
    {
     "id": "4774",
     "name": "Knight",
+    "country": "cn",
     "role": "flex",
     "rating": 80,
     "photo": "img/players/4774.webp",
@@ -6709,6 +7043,7 @@
    {
     "id": "10698",
     "name": "nephh",
+    "country": "sg",
     "role": "initiator",
     "rating": 80,
     "photo": "img/players/10698.webp",
@@ -6727,6 +7062,7 @@
    {
     "id": "6022",
     "name": "yosemite",
+    "country": "cn",
     "role": "flex",
     "rating": 77,
     "photo": "img/players/6022.webp",
@@ -6758,6 +7094,7 @@
    {
     "id": "3741",
     "name": "vo0kashu",
+    "country": "ru",
     "role": "sentinel",
     "rating": 71,
     "photo": "img/players/3741.webp",
@@ -6774,6 +7111,7 @@
    {
     "id": "4880",
     "name": "nizhaoTZH",
+    "country": "cn",
     "role": "controller",
     "rating": 70,
     "photo": "img/players/4880.webp",
@@ -6791,6 +7129,7 @@
    {
     "id": "7841",
     "name": "TvirusLuke",
+    "country": "tw",
     "role": "duelist",
     "rating": 68,
     "photo": "img/players/7841.webp",
@@ -6807,6 +7146,7 @@
    {
     "id": "11524",
     "name": "Nicc",
+    "country": "tw",
     "role": "initiator",
     "rating": 69,
     "photo": "img/players/11524.webp",
@@ -6824,6 +7164,7 @@
    {
     "id": "41774",
     "name": "Shion7",
+    "country": "cn",
     "role": "flex",
     "rating": 68,
     "photo": "img/players/41774.webp",
@@ -6855,6 +7196,7 @@
    {
     "id": "35013",
     "name": "Flashback",
+    "country": "kr",
     "role": "sentinel",
     "rating": 84,
     "photo": "img/players/35013.webp",
@@ -6872,6 +7214,7 @@
    {
     "id": "4462",
     "name": "MaKo",
+    "country": "kr",
     "role": "controller",
     "rating": 85,
     "photo": "img/players/4462.webp",
@@ -6890,6 +7233,7 @@
    {
     "id": "804",
     "name": "BuZz",
+    "country": "kr",
     "role": "duelist",
     "rating": 83,
     "photo": "img/players/804.webp",
@@ -6907,6 +7251,7 @@
    {
     "id": "4678",
     "name": "BeYN",
+    "country": "kr",
     "role": "initiator",
     "rating": 82,
     "photo": "img/players/4678.webp",
@@ -6923,6 +7268,7 @@
    {
     "id": "11600",
     "name": "Foxy9",
+    "country": "kr",
     "role": "initiator",
     "rating": 82,
     "photo": "img/players/11600.webp",
@@ -6959,6 +7305,7 @@
    {
     "id": "3520",
     "name": "ZmjjKK",
+    "country": "cn",
     "role": "duelist",
     "rating": 81,
     "photo": "img/players/3520.webp",
@@ -6976,6 +7323,7 @@
    {
     "id": "4742",
     "name": "Smoggy",
+    "country": "cn",
     "role": "controller",
     "rating": 85,
     "photo": "img/players/4742.webp",
@@ -6993,6 +7341,7 @@
    {
     "id": "15559",
     "name": "CHICHOO",
+    "country": "cn",
     "role": "flex",
     "rating": 83,
     "photo": "img/players/15559.webp",
@@ -7010,6 +7359,7 @@
    {
     "id": "3017",
     "name": "nobody",
+    "country": "cn",
     "role": "initiator",
     "rating": 78,
     "photo": "img/players/3017.webp",
@@ -7028,6 +7378,7 @@
    {
     "id": "13768",
     "name": "S1Mon",
+    "country": "tw",
     "role": "initiator",
     "rating": 83,
     "photo": "img/players/13768.webp",
@@ -7060,6 +7411,7 @@
    {
     "id": "438",
     "name": "Boaster",
+    "country": "gb",
     "role": "controller",
     "rating": 71,
     "photo": "img/players/438.webp",
@@ -7078,6 +7430,7 @@
    {
     "id": "458",
     "name": "Chronicle",
+    "country": "ru",
     "role": "flex",
     "rating": 79,
     "photo": "img/players/458.webp",
@@ -7095,6 +7448,7 @@
    {
     "id": "5022",
     "name": "Derke",
+    "country": "fi",
     "role": "duelist",
     "rating": 78,
     "photo": "img/players/5022.webp",
@@ -7112,6 +7466,7 @@
    {
     "id": "9810",
     "name": "Alfajer",
+    "country": "tr",
     "role": "sentinel",
     "rating": 78,
     "photo": "img/players/9810.webp",
@@ -7129,6 +7484,7 @@
    {
     "id": "29867",
     "name": "hiro",
+    "country": "tr",
     "role": "flex",
     "rating": 83,
     "photo": "img/players/29867.webp",
@@ -7162,6 +7518,7 @@
    {
     "id": "872",
     "name": "Autumn",
+    "country": "au",
     "role": "flex",
     "rating": 69,
     "photo": "img/players/872.webp",
@@ -7179,6 +7536,7 @@
    {
     "id": "3028",
     "name": "Life",
+    "country": "cn",
     "role": "duelist",
     "rating": 68,
     "photo": "img/players/3028.webp",
@@ -7196,6 +7554,7 @@
    {
     "id": "37489",
     "name": "Lysoar",
+    "country": "cn",
     "role": "controller",
     "rating": 69,
     "photo": "img/players/37489.webp",
@@ -7213,6 +7572,7 @@
    {
     "id": "7857",
     "name": "BerLIN",
+    "country": "tw",
     "role": "controller",
     "rating": 69,
     "photo": "img/players/7857.webp",
@@ -7231,6 +7591,7 @@
    {
     "id": "19530",
     "name": "AAAAY",
+    "country": "cn",
     "role": "initiator",
     "rating": 68,
     "photo": "img/players/19530.webp",
@@ -7263,6 +7624,7 @@
    {
     "id": "573",
     "name": "cNed",
+    "country": "tr",
     "role": "duelist",
     "rating": 68,
     "photo": "img/players/573.webp",
@@ -7280,6 +7642,7 @@
    {
     "id": "1139",
     "name": "qRaxs",
+    "country": "tr",
     "role": "initiator",
     "rating": 68,
     "photo": "img/players/1139.webp",
@@ -7297,6 +7660,7 @@
    {
     "id": "6510",
     "name": "AtaKaptan",
+    "country": "tr",
     "role": "controller",
     "rating": 68,
     "photo": "img/players/6510.webp",
@@ -7314,6 +7678,7 @@
    {
     "id": "8044",
     "name": "MrFaliN",
+    "country": "tr",
     "role": "initiator",
     "rating": 68,
     "photo": "img/players/8044.webp",
@@ -7332,6 +7697,7 @@
    {
     "id": "8369",
     "name": "yetujey",
+    "country": "tr",
     "role": "sentinel",
     "rating": 68,
     "photo": "img/players/8369.webp",
@@ -7364,6 +7730,7 @@
    {
     "id": "3885",
     "name": "valyn",
+    "country": "us",
     "role": "controller",
     "rating": 68,
     "photo": "img/players/3885.webp",
@@ -7382,6 +7749,7 @@
    {
     "id": "4581",
     "name": "JonahP",
+    "country": "ca",
     "role": "controller",
     "rating": 68,
     "photo": "img/players/4581.webp",
@@ -7399,6 +7767,7 @@
    {
     "id": "7873",
     "name": "leaf",
+    "country": "us",
     "role": "sentinel",
     "rating": 68,
     "photo": "img/players/7873.webp",
@@ -7416,6 +7785,7 @@
    {
     "id": "8402",
     "name": "icy",
+    "country": "us",
     "role": "duelist",
     "rating": 68,
     "photo": "img/players/8402.webp",
@@ -7433,6 +7803,7 @@
    {
     "id": "15500",
     "name": "trent",
+    "country": "us",
     "role": "initiator",
     "rating": 68,
     "photo": "img/players/15500.webp",
@@ -7469,6 +7840,7 @@
    {
     "id": "2489",
     "name": "Munchkin",
+    "country": "kr",
     "role": "controller",
     "rating": 72,
     "photo": "img/players/2489.webp",
@@ -7486,6 +7858,7 @@
    {
     "id": "13039",
     "name": "Meteor",
+    "country": "kr",
     "role": "sentinel",
     "rating": 73,
     "photo": "img/players/13039.webp",
@@ -7503,6 +7876,7 @@
    {
     "id": "34974",
     "name": "Karon",
+    "country": "kr",
     "role": "controller",
     "rating": 72,
     "photo": "img/players/34974.webp",
@@ -7520,6 +7894,7 @@
    {
     "id": "9196",
     "name": "t3xture",
+    "country": "kr",
     "role": "duelist",
     "rating": 68,
     "photo": "img/players/9196.webp",
@@ -7536,6 +7911,7 @@
    {
     "id": "773",
     "name": "Lakia",
+    "country": "kr",
     "role": "initiator",
     "rating": 68,
     "photo": "img/players/773.webp",
@@ -7566,6 +7942,7 @@
    {
     "id": "36245",
     "name": "N4RRATE",
+    "country": "us",
     "role": "initiator",
     "rating": 89,
     "photo": "img/players/36245.webp",
@@ -7583,6 +7960,7 @@
    {
     "id": "2173",
     "name": "MAGNUM",
+    "country": "cz",
     "role": "sentinel",
     "rating": 84,
     "photo": "img/players/2173.webp",
@@ -7601,6 +7979,7 @@
    {
     "id": "10307",
     "name": "marteen",
+    "country": "cz",
     "role": "duelist",
     "rating": 83,
     "photo": "img/players/10307.webp",
@@ -7618,6 +7997,7 @@
    {
     "id": "2625",
     "name": "sh1n",
+    "country": "fr",
     "role": "controller",
     "rating": 83,
     "photo": "img/players/2625.webp",
@@ -7635,6 +8015,7 @@
    {
     "id": "19691",
     "name": "tomaszy",
+    "country": "pt",
     "role": "controller",
     "rating": 79,
     "photo": "img/players/19691.webp",
@@ -7666,6 +8047,7 @@
    {
     "id": "2462",
     "name": "keznit",
+    "country": "cl",
     "role": "duelist",
     "rating": 86,
     "photo": "img/players/2462.webp",
@@ -7683,6 +8065,7 @@
    {
     "id": "24007",
     "name": "Shyy",
+    "country": "cl",
     "role": "sentinel",
     "rating": 84,
     "photo": "img/players/24007.webp",
@@ -7700,6 +8083,7 @@
    {
     "id": "8673",
     "name": "heat",
+    "country": "br",
     "role": "initiator",
     "rating": 84,
     "photo": "img/players/8673.webp",
@@ -7717,6 +8101,7 @@
    {
     "id": "1311",
     "name": "Melser",
+    "country": "cl",
     "role": "controller",
     "rating": 82,
     "photo": "img/players/1311.webp",
@@ -7735,6 +8120,7 @@
    {
     "id": "36169",
     "name": "mta",
+    "country": "cl",
     "role": "initiator",
     "rating": 81,
     "photo": "img/players/36169.webp",
@@ -7767,6 +8153,7 @@
    {
     "id": "619",
     "name": "C0M",
+    "country": "us",
     "role": "initiator",
     "rating": 75,
     "photo": "img/players/619.webp",
@@ -7784,6 +8171,7 @@
    {
     "id": "1818",
     "name": "tex",
+    "country": "de",
     "role": "sentinel",
     "rating": 74,
     "photo": "img/players/1818.webp",
@@ -7801,6 +8189,7 @@
    {
     "id": "7603",
     "name": "Mazino",
+    "country": "cl",
     "role": "flex",
     "rating": 73,
     "photo": "img/players/7603.webp",
@@ -7818,6 +8207,7 @@
    {
     "id": "8480",
     "name": "aspas",
+    "country": "br",
     "role": "duelist",
     "rating": 77,
     "photo": "img/players/8480.webp",
@@ -7835,6 +8225,7 @@
    {
     "id": "8549",
     "name": "kiNgg",
+    "country": "cl",
     "role": "controller",
     "rating": 78,
     "photo": "img/players/8549.webp",
@@ -7867,6 +8258,7 @@
    {
     "id": "8447",
     "name": "Less",
+    "country": "br",
     "role": "controller",
     "rating": 89,
     "photo": "img/players/8447.webp",
@@ -7883,6 +8275,7 @@
    {
     "id": "2408",
     "name": "tuyz",
+    "country": "br",
     "role": "controller",
     "rating": 89,
     "photo": "img/players/2408.webp",
@@ -7900,6 +8293,7 @@
    {
     "id": "6193",
     "name": "cauanzin",
+    "country": "br",
     "role": "initiator",
     "rating": 85,
     "photo": "img/players/6193.webp",
@@ -7916,6 +8310,7 @@
    {
     "id": "727",
     "name": "saadhak",
+    "country": "ar",
     "role": "initiator",
     "rating": 84,
     "photo": "img/players/727.webp",
@@ -7934,6 +8329,7 @@
    {
     "id": "1575",
     "name": "qck",
+    "country": "br",
     "role": "duelist",
     "rating": 81,
     "photo": "img/players/1575.webp",
@@ -7967,6 +8363,7 @@
    {
     "id": "17086",
     "name": "something",
+    "country": "ru",
     "role": "flex",
     "rating": 76,
     "photo": "img/players/17086.webp",
@@ -7984,6 +8381,7 @@
    {
     "id": "9801",
     "name": "f0rsakeN",
+    "country": "id",
     "role": "flex",
     "rating": 76,
     "photo": "img/players/9801.webp",
@@ -8001,6 +8399,7 @@
    {
     "id": "9803",
     "name": "d4v41",
+    "country": "my",
     "role": "flex",
     "rating": 74,
     "photo": "img/players/9803.webp",
@@ -8019,6 +8418,7 @@
    {
     "id": "9800",
     "name": "mindfreak",
+    "country": "id",
     "role": "controller",
     "rating": 75,
     "photo": "img/players/9800.webp",
@@ -8036,6 +8436,7 @@
    {
     "id": "8497",
     "name": "Monyet",
+    "country": "id",
     "role": "flex",
     "rating": 80,
     "photo": "img/players/8497.webp",
@@ -8071,6 +8472,7 @@
    {
     "id": "4004",
     "name": "zekken",
+    "country": "us",
     "role": "duelist",
     "rating": 87,
     "photo": "img/players/4004.webp",
@@ -8088,6 +8490,7 @@
    {
     "id": "1265",
     "name": "johnqt",
+    "country": "ma",
     "role": "flex",
     "rating": 86,
     "photo": "img/players/1265.webp",
@@ -8106,6 +8509,7 @@
    {
     "id": "9",
     "name": "TenZ",
+    "country": "ca",
     "role": "controller",
     "rating": 88,
     "photo": "img/players/9.webp",
@@ -8123,6 +8527,7 @@
    {
     "id": "729",
     "name": "Zellsis",
+    "country": "us",
     "role": "flex",
     "rating": 83,
     "photo": "img/players/729.webp",
@@ -8140,6 +8545,7 @@
    {
     "id": "659",
     "name": "Sacy",
+    "country": "br",
     "role": "initiator",
     "rating": 83,
     "photo": "img/players/659.webp",
@@ -8172,6 +8578,7 @@
    {
     "id": "1129",
     "name": "Rossy",
+    "country": "us",
     "role": "controller",
     "rating": 69,
     "photo": "img/players/1129.webp",
@@ -8188,6 +8595,7 @@
    {
     "id": "4545",
     "name": "Sayaplayer",
+    "country": "kr",
     "role": "duelist",
     "rating": 68,
     "photo": "img/players/4545.webp",
@@ -8205,6 +8613,7 @@
    {
     "id": "10816",
     "name": "xccurate",
+    "country": "id",
     "role": "sentinel",
     "rating": 69,
     "photo": "img/players/10816.webp",
@@ -8222,6 +8631,7 @@
    {
     "id": "29833",
     "name": "iZu",
+    "country": "kr",
     "role": "duelist",
     "rating": 68,
     "photo": "img/players/29833.webp",
@@ -8239,6 +8649,7 @@
    {
     "id": "31207",
     "name": "carpe",
+    "country": "kr",
     "role": "initiator",
     "rating": 68,
     "photo": "img/players/31207.webp",
@@ -8269,6 +8680,7 @@
    {
     "id": "25255",
     "name": "primmie",
+    "country": "th",
     "role": "flex",
     "rating": 87,
     "photo": "img/players/25255.webp",
@@ -8286,6 +8698,7 @@
    {
     "id": "5129",
     "name": "ban",
+    "country": "kr",
     "role": "flex",
     "rating": 83,
     "photo": "img/players/5129.webp",
@@ -8303,6 +8716,7 @@
    {
     "id": "13788",
     "name": "JitBoyS",
+    "country": "th",
     "role": "controller",
     "rating": 80,
     "photo": "img/players/13788.webp",
@@ -8320,6 +8734,7 @@
    {
     "id": "3980",
     "name": "Governor",
+    "country": "kr",
     "role": "duelist",
     "rating": 79,
     "photo": "img/players/3980.webp",
@@ -8337,6 +8752,7 @@
    {
     "id": "3977",
     "name": "Crws",
+    "country": "th",
     "role": "initiator",
     "rating": 76,
     "photo": "img/players/3977.webp",
@@ -8371,6 +8787,7 @@
    {
     "id": "10971",
     "name": "RieNs",
+    "country": "tr",
     "role": "initiator",
     "rating": 73,
     "photo": "img/players/10971.webp",
@@ -8388,6 +8805,7 @@
    {
     "id": "29873",
     "name": "benjyfishy",
+    "country": "gb",
     "role": "sentinel",
     "rating": 71,
     "photo": "img/players/29873.webp",
@@ -8405,6 +8823,7 @@
    {
     "id": "1144",
     "name": "Boo",
+    "country": "lt",
     "role": "controller",
     "rating": 71,
     "photo": "img/players/1144.webp",
@@ -8423,6 +8842,7 @@
    {
     "id": "21328",
     "name": "Wo0t",
+    "country": "tr",
     "role": "flex",
     "rating": 68,
     "photo": "img/players/21328.webp",
@@ -8440,6 +8860,7 @@
    {
     "id": "18350",
     "name": "MiniBoo",
+    "country": "lt",
     "role": "duelist",
     "rating": 83,
     "photo": "img/players/18350.webp",
@@ -8471,6 +8892,7 @@
    {
     "id": "2168",
     "name": "trexx",
+    "country": "ru",
     "role": "initiator",
     "rating": 88,
     "photo": "img/players/2168.webp",
@@ -8487,6 +8909,7 @@
    {
     "id": "11134",
     "name": "Kicks",
+    "country": "ee",
     "role": "initiator",
     "rating": 84,
     "photo": "img/players/11134.webp",
@@ -8504,6 +8927,7 @@
    {
     "id": "312",
     "name": "Sayf",
+    "country": "se",
     "role": "duelist",
     "rating": 83,
     "photo": "img/players/312.webp",
@@ -8521,6 +8945,7 @@
    {
     "id": "21610",
     "name": "runneR",
+    "country": "mk",
     "role": "sentinel",
     "rating": 82,
     "photo": "img/players/21610.webp",
@@ -8538,6 +8963,7 @@
    {
     "id": "4321",
     "name": "ceNder",
+    "country": "lt",
     "role": "controller",
     "rating": 82,
     "photo": "img/players/4321.webp",
@@ -8569,6 +8995,7 @@
    {
     "id": "37494",
     "name": "Kai",
+    "country": "cn",
     "role": "sentinel",
     "rating": 85,
     "photo": "img/players/37494.webp",
@@ -8586,6 +9013,7 @@
    {
     "id": "3045",
     "name": "LuoK1ng",
+    "country": "cn",
     "role": "controller",
     "rating": 85,
     "photo": "img/players/3045.webp",
@@ -8603,6 +9031,7 @@
    {
     "id": "4770",
     "name": "FengF",
+    "country": "cn",
     "role": "duelist",
     "rating": 81,
     "photo": "img/players/4770.webp",
@@ -8620,6 +9049,7 @@
    {
     "id": "4712",
     "name": "heybay",
+    "country": "hk",
     "role": "initiator",
     "rating": 80,
     "photo": "img/players/4712.webp",
@@ -8637,6 +9067,7 @@
    {
     "id": "3021",
     "name": "Biank",
+    "country": "cn",
     "role": "initiator",
     "rating": 79,
     "photo": "img/players/3021.webp",
@@ -8670,6 +9101,7 @@
    {
     "id": "4885",
     "name": "whzy",
+    "country": "cn",
     "role": "duelist",
     "rating": 81,
     "photo": "img/players/4885.webp",
@@ -8687,6 +9119,7 @@
    {
     "id": "48878",
     "name": "rushia",
+    "country": "cn",
     "role": "controller",
     "rating": 83,
     "photo": "img/players/48878.webp",
@@ -8704,6 +9137,7 @@
    {
     "id": "10698",
     "name": "nephh",
+    "country": "sg",
     "role": "flex",
     "rating": 82,
     "photo": "img/players/10698.webp",
@@ -8722,6 +9156,7 @@
    {
     "id": "40845",
     "name": "Levius",
+    "country": "cn",
     "role": "sentinel",
     "rating": 82,
     "photo": "img/players/40845.webp",
@@ -8739,6 +9174,7 @@
    {
     "id": "4774",
     "name": "Knight",
+    "country": "cn",
     "role": "initiator",
     "rating": 82,
     "photo": "img/players/4774.webp",
@@ -8770,6 +9206,7 @@
    {
     "id": "31753",
     "name": "SpiritZ1",
+    "country": "tw",
     "role": "duelist",
     "rating": 83,
     "photo": "img/players/31753.webp",
@@ -8785,6 +9222,7 @@
    {
     "id": "26171",
     "name": "Demon1",
+    "country": "us",
     "role": "sentinel",
     "rating": 83,
     "stats": {
@@ -8800,6 +9238,7 @@
    {
     "id": "11524",
     "name": "Nicc",
+    "country": "tw",
     "role": "initiator",
     "rating": 82,
     "photo": "img/players/11524.webp",
@@ -8817,6 +9256,7 @@
    {
     "id": "4705",
     "name": "Flex1n",
+    "country": "cn",
     "role": "controller",
     "rating": 81,
     "photo": "img/players/4705.webp",
@@ -8832,6 +9272,7 @@
    {
     "id": "52904",
     "name": "Akeman",
+    "country": "cn",
     "role": "duelist",
     "rating": 80,
     "stats": {
@@ -8862,6 +9303,7 @@
    {
     "id": "1916",
     "name": "free1ng",
+    "country": "kr",
     "role": "flex",
     "rating": 81,
     "photo": "img/players/1916.webp",
@@ -8879,6 +9321,7 @@
    {
     "id": "4678",
     "name": "BeYN",
+    "country": "kr",
     "role": "initiator",
     "rating": 84,
     "photo": "img/players/4678.webp",
@@ -8896,6 +9339,7 @@
    {
     "id": "35013",
     "name": "Flashback",
+    "country": "kr",
     "role": "duelist",
     "rating": 84,
     "photo": "img/players/35013.webp",
@@ -8913,6 +9357,7 @@
    {
     "id": "4462",
     "name": "MaKo",
+    "country": "kr",
     "role": "controller",
     "rating": 85,
     "photo": "img/players/4462.webp",
@@ -8931,6 +9376,7 @@
    {
     "id": "28400",
     "name": "HYUNMIN",
+    "country": "kr",
     "role": "duelist",
     "rating": 82,
     "photo": "img/players/28400.webp",
@@ -8963,6 +9409,7 @@
    {
     "id": "15559",
     "name": "CHICHOO",
+    "country": "cn",
     "role": "sentinel",
     "rating": 87,
     "photo": "img/players/15559.webp",
@@ -8980,6 +9427,7 @@
    {
     "id": "3520",
     "name": "ZmjjKK",
+    "country": "cn",
     "role": "duelist",
     "rating": 83,
     "photo": "img/players/3520.webp",
@@ -8997,6 +9445,7 @@
    {
     "id": "4742",
     "name": "Smoggy",
+    "country": "cn",
     "role": "controller",
     "rating": 86,
     "photo": "img/players/4742.webp",
@@ -9014,6 +9463,7 @@
    {
     "id": "3017",
     "name": "nobody",
+    "country": "cn",
     "role": "initiator",
     "rating": 82,
     "photo": "img/players/3017.webp",
@@ -9032,6 +9482,7 @@
    {
     "id": "13768",
     "name": "S1Mon",
+    "country": "tw",
     "role": "initiator",
     "rating": 79,
     "photo": "img/players/13768.webp",
@@ -9064,6 +9515,7 @@
    {
     "id": "458",
     "name": "Chronicle",
+    "country": "ru",
     "role": "flex",
     "rating": 88,
     "photo": "img/players/458.webp",
@@ -9081,6 +9533,7 @@
    {
     "id": "9554",
     "name": "kaajak",
+    "country": "pl",
     "role": "duelist",
     "rating": 86,
     "photo": "img/players/9554.webp",
@@ -9098,6 +9551,7 @@
    {
     "id": "4",
     "name": "crashies",
+    "country": "us",
     "role": "initiator",
     "rating": 84,
     "photo": "img/players/4.webp",
@@ -9114,6 +9568,7 @@
    {
     "id": "438",
     "name": "Boaster",
+    "country": "gb",
     "role": "controller",
     "rating": 81,
     "photo": "img/players/438.webp",
@@ -9132,6 +9587,7 @@
    {
     "id": "9810",
     "name": "Alfajer",
+    "country": "tr",
     "role": "sentinel",
     "rating": 87,
     "photo": "img/players/9810.webp",
@@ -9165,6 +9621,7 @@
    {
     "id": "15500",
     "name": "trent",
+    "country": "us",
     "role": "initiator",
     "rating": 88,
     "photo": "img/players/15500.webp",
@@ -9182,6 +9639,7 @@
    {
     "id": "3885",
     "name": "valyn",
+    "country": "us",
     "role": "controller",
     "rating": 86,
     "photo": "img/players/3885.webp",
@@ -9200,6 +9658,7 @@
    {
     "id": "7873",
     "name": "leaf",
+    "country": "us",
     "role": "flex",
     "rating": 88,
     "photo": "img/players/7873.webp",
@@ -9217,6 +9676,7 @@
    {
     "id": "3993",
     "name": "jawgemo",
+    "country": "kh",
     "role": "duelist",
     "rating": 83,
     "photo": "img/players/3993.webp",
@@ -9234,6 +9694,7 @@
    {
     "id": "4581",
     "name": "JonahP",
+    "country": "ca",
     "role": "initiator",
     "rating": 82,
     "photo": "img/players/4581.webp",
@@ -9265,6 +9726,7 @@
    {
     "id": "9196",
     "name": "t3xture",
+    "country": "kr",
     "role": "duelist",
     "rating": 88,
     "photo": "img/players/9196.webp",
@@ -9282,6 +9744,7 @@
    {
     "id": "34974",
     "name": "Karon",
+    "country": "kr",
     "role": "controller",
     "rating": 85,
     "photo": "img/players/34974.webp",
@@ -9297,6 +9760,7 @@
    {
     "id": "25017",
     "name": "Ash",
+    "country": "kr",
     "role": "initiator",
     "rating": 84,
     "stats": {
@@ -9313,6 +9777,7 @@
    {
     "id": "2489",
     "name": "Munchkin",
+    "country": "kr",
     "role": "controller",
     "rating": 84,
     "photo": "img/players/2489.webp",
@@ -9330,6 +9795,7 @@
    {
     "id": "11600",
     "name": "Foxy9",
+    "country": "kr",
     "role": "sentinel",
     "rating": 81,
     "photo": "img/players/11600.webp",
@@ -9361,6 +9827,7 @@
    {
     "id": "4181",
     "name": "Cloud",
+    "country": "ru",
     "role": "initiator",
     "rating": 85,
     "photo": "img/players/4181.webp",
@@ -9379,6 +9846,7 @@
    {
     "id": "34684",
     "name": "westside",
+    "country": "pl",
     "role": "sentinel",
     "rating": 84,
     "photo": "img/players/34684.webp",
@@ -9396,6 +9864,7 @@
    {
     "id": "11332",
     "name": "ara",
+    "country": "ro",
     "role": "duelist",
     "rating": 82,
     "stats": {
@@ -9412,6 +9881,7 @@
    {
     "id": "6959",
     "name": "Flickless",
+    "country": "be",
     "role": "flex",
     "rating": 81,
     "photo": "img/players/6959.webp",
@@ -9429,6 +9899,7 @@
    {
     "id": "5550",
     "name": "grubinho",
+    "country": "pl",
     "role": "controller",
     "rating": 80,
     "photo": "img/players/5550.webp",
@@ -9460,6 +9931,7 @@
    {
     "id": "21668",
     "name": "Verno",
+    "country": "us",
     "role": "initiator",
     "rating": 86,
     "photo": "img/players/21668.webp",
@@ -9477,6 +9949,7 @@
    {
     "id": "20240",
     "name": "xenom",
+    "country": "br",
     "role": "controller",
     "rating": 83,
     "photo": "img/players/20240.webp",
@@ -9494,6 +9967,7 @@
    {
     "id": "5395",
     "name": "cortezia",
+    "country": "br",
     "role": "sentinel",
     "rating": 84,
     "photo": "img/players/5395.webp",
@@ -9511,6 +9985,7 @@
    {
     "id": "8480",
     "name": "aspas",
+    "country": "br",
     "role": "duelist",
     "rating": 88,
     "photo": "img/players/8480.webp",
@@ -9528,6 +10003,7 @@
    {
     "id": "5957",
     "name": "artzin",
+    "country": "br",
     "role": "flex",
     "rating": 81,
     "photo": "img/players/5957.webp",
@@ -9562,6 +10038,7 @@
    {
     "id": "2172",
     "name": "brawk",
+    "country": "us",
     "role": "initiator",
     "rating": 88,
     "photo": "img/players/2172.webp",
@@ -9578,6 +10055,7 @@
    {
     "id": "11118",
     "name": "skuba",
+    "country": "us",
     "role": "flex",
     "rating": 87,
     "photo": "img/players/11118.webp",
@@ -9595,6 +10073,7 @@
    {
     "id": "5132",
     "name": "mada",
+    "country": "ca",
     "role": "duelist",
     "rating": 83,
     "photo": "img/players/5132.webp",
@@ -9612,6 +10091,7 @@
    {
     "id": "4164",
     "name": "s0m",
+    "country": "us",
     "role": "controller",
     "rating": 84,
     "photo": "img/players/4164.webp",
@@ -9629,6 +10109,7 @@
    {
     "id": "11225",
     "name": "Ethan",
+    "country": "us",
     "role": "flex",
     "rating": 83,
     "photo": "img/players/11225.webp",
@@ -9665,6 +10146,7 @@
    {
     "id": "9801",
     "name": "f0rsakeN",
+    "country": "id",
     "role": "controller",
     "rating": 87,
     "photo": "img/players/9801.webp",
@@ -9683,6 +10165,7 @@
    {
     "id": "7378",
     "name": "Jinggg",
+    "country": "sg",
     "role": "duelist",
     "rating": 85,
     "photo": "img/players/7378.webp",
@@ -9700,6 +10183,7 @@
    {
     "id": "9803",
     "name": "d4v41",
+    "country": "my",
     "role": "sentinel",
     "rating": 85,
     "photo": "img/players/9803.webp",
@@ -9717,6 +10201,7 @@
    {
     "id": "13744",
     "name": "PatMen",
+    "country": "ph",
     "role": "initiator",
     "rating": 82,
     "photo": "img/players/13744.webp",
@@ -9734,6 +10219,7 @@
    {
     "id": "17086",
     "name": "something",
+    "country": "ru",
     "role": "duelist",
     "rating": 83,
     "photo": "img/players/17086.webp",
@@ -9766,6 +10252,7 @@
    {
     "id": "8497",
     "name": "Monyet",
+    "country": "id",
     "role": "controller",
     "rating": 83,
     "photo": "img/players/8497.webp",
@@ -9783,6 +10270,7 @@
    {
     "id": "4871",
     "name": "xffero",
+    "country": "id",
     "role": "sentinel",
     "rating": 81,
     "photo": "img/players/4871.webp",
@@ -9800,6 +10288,7 @@
    {
     "id": "4866",
     "name": "Kushy",
+    "country": "id",
     "role": "initiator",
     "rating": 81,
     "photo": "img/players/4866.webp",
@@ -9817,6 +10306,7 @@
    {
     "id": "24895",
     "name": "Jemkin",
+    "country": "ru",
     "role": "duelist",
     "rating": 81,
     "photo": "img/players/24895.webp",
@@ -9834,6 +10324,7 @@
    {
     "id": "1430",
     "name": "crazyguy",
+    "country": "vn",
     "role": "initiator",
     "rating": 79,
     "photo": "img/players/1430.webp",
@@ -9868,6 +10359,7 @@
    {
     "id": "36245",
     "name": "N4RRATE",
+    "country": "us",
     "role": "initiator",
     "rating": 85,
     "photo": "img/players/36245.webp",
@@ -9885,6 +10377,7 @@
    {
     "id": "3880",
     "name": "bang",
+    "country": "us",
     "role": "controller",
     "rating": 83,
     "photo": "img/players/3880.webp",
@@ -9902,6 +10395,7 @@
    {
     "id": "4004",
     "name": "zekken",
+    "country": "us",
     "role": "duelist",
     "rating": 85,
     "photo": "img/players/4004.webp",
@@ -9919,6 +10413,7 @@
    {
     "id": "1265",
     "name": "johnqt",
+    "country": "ma",
     "role": "flex",
     "rating": 84,
     "photo": "img/players/1265.webp",
@@ -9937,6 +10432,7 @@
    {
     "id": "729",
     "name": "Zellsis",
+    "country": "us",
     "role": "sentinel",
     "rating": 81,
     "photo": "img/players/729.webp",
@@ -9972,6 +10468,7 @@
    {
     "id": "29833",
     "name": "iZu",
+    "country": "kr",
     "role": "flex",
     "rating": 88,
     "photo": "img/players/29833.webp",
@@ -9989,6 +10486,7 @@
    {
     "id": "804",
     "name": "BuZz",
+    "country": "kr",
     "role": "duelist",
     "rating": 83,
     "photo": "img/players/804.webp",
@@ -10006,6 +10504,7 @@
    {
     "id": "13039",
     "name": "Meteor",
+    "country": "kr",
     "role": "flex",
     "rating": 85,
     "photo": "img/players/13039.webp",
@@ -10023,6 +10522,7 @@
    {
     "id": "485",
     "name": "stax",
+    "country": "kr",
     "role": "initiator",
     "rating": 82,
     "photo": "img/players/485.webp",
@@ -10041,6 +10541,7 @@
    {
     "id": "4056",
     "name": "Sylvan",
+    "country": "kr",
     "role": "controller",
     "rating": 85,
     "photo": "img/players/4056.webp",
@@ -10073,6 +10574,7 @@
    {
     "id": "21328",
     "name": "Wo0t",
+    "country": "tr",
     "role": "flex",
     "rating": 84,
     "photo": "img/players/21328.webp",
@@ -10090,6 +10592,7 @@
    {
     "id": "10971",
     "name": "RieNs",
+    "country": "tr",
     "role": "initiator",
     "rating": 86,
     "photo": "img/players/10971.webp",
@@ -10107,6 +10610,7 @@
    {
     "id": "29873",
     "name": "benjyfishy",
+    "country": "gb",
     "role": "sentinel",
     "rating": 81,
     "photo": "img/players/29873.webp",
@@ -10124,6 +10628,7 @@
    {
     "id": "1144",
     "name": "Boo",
+    "country": "lt",
     "role": "controller",
     "rating": 81,
     "photo": "img/players/1144.webp",
@@ -10142,6 +10647,7 @@
    {
     "id": "18350",
     "name": "MiniBoo",
+    "country": "lt",
     "role": "duelist",
     "rating": 79,
     "photo": "img/players/18350.webp",
@@ -10175,6 +10681,7 @@
    {
     "id": "11494",
     "name": "keiko",
+    "country": "gb",
     "role": "controller",
     "rating": 87,
     "photo": "img/players/11494.webp",
@@ -10192,6 +10699,7 @@
    {
     "id": "14681",
     "name": "kamo",
+    "country": "pl",
     "role": "duelist",
     "rating": 81,
     "photo": "img/players/14681.webp",
@@ -10209,6 +10717,7 @@
    {
     "id": "309",
     "name": "paTiTek",
+    "country": "pl",
     "role": "initiator",
     "rating": 79,
     "photo": "img/players/309.webp",
@@ -10226,6 +10735,7 @@
    {
     "id": "457",
     "name": "nAts",
+    "country": "ru",
     "role": "flex",
     "rating": 86,
     "photo": "img/players/457.webp",
@@ -10244,6 +10754,7 @@
    {
     "id": "1475",
     "name": "kamyk",
+    "country": "pl",
     "role": "initiator",
     "rating": 81,
     "photo": "img/players/1475.webp",
@@ -10275,6 +10786,7 @@
    {
     "id": "5022",
     "name": "Derke",
+    "country": "fi",
     "role": "duelist",
     "rating": 87,
     "photo": "img/players/5022.webp",
@@ -10292,6 +10804,7 @@
    {
     "id": "2168",
     "name": "trexx",
+    "country": "ru",
     "role": "initiator",
     "rating": 85,
     "photo": "img/players/2168.webp",
@@ -10309,6 +10822,7 @@
    {
     "id": "8447",
     "name": "Less",
+    "country": "br",
     "role": "controller",
     "rating": 85,
     "photo": "img/players/8447.webp",
@@ -10326,6 +10840,7 @@
    {
     "id": "11134",
     "name": "Kicks",
+    "country": "ee",
     "role": "initiator",
     "rating": 82,
     "photo": "img/players/11134.webp",
@@ -10343,6 +10858,7 @@
    {
     "id": "312",
     "name": "Sayf",
+    "country": "se",
     "role": "flex",
     "rating": 77,
     "photo": "img/players/312.webp",
@@ -10375,6 +10891,7 @@
    {
     "id": "37494",
     "name": "Kai",
+    "country": "cn",
     "role": "flex",
     "rating": 82,
     "photo": "img/players/37494.webp",
@@ -10391,6 +10908,7 @@
    {
     "id": "3021",
     "name": "Biank",
+    "country": "cn",
     "role": "initiator",
     "rating": 81,
     "photo": "img/players/3021.webp",
@@ -10408,6 +10926,7 @@
    {
     "id": "3045",
     "name": "LuoK1ng",
+    "country": "cn",
     "role": "controller",
     "rating": 80,
     "photo": "img/players/3045.webp",
@@ -10424,6 +10943,7 @@
    {
     "id": "4712",
     "name": "heybay",
+    "country": "hk",
     "role": "flex",
     "rating": 79,
     "photo": "img/players/4712.webp",
@@ -10441,6 +10961,7 @@
    {
     "id": "4770",
     "name": "FengF",
+    "country": "cn",
     "role": "flex",
     "rating": 77,
     "photo": "img/players/4770.webp",
@@ -10472,6 +10993,7 @@
    {
     "id": "14125",
     "name": "Spring",
+    "country": "tw",
     "role": "controller",
     "rating": 90,
     "photo": "img/players/14125.webp",
@@ -10489,6 +11011,7 @@
    {
     "id": "7426",
     "name": "Juicy",
+    "country": "sg",
     "role": "duelist",
     "rating": 81,
     "photo": "img/players/7426.webp",
@@ -10506,6 +11029,7 @@
    {
     "id": "7849",
     "name": "SiuFatBB",
+    "country": "hk",
     "role": "initiator",
     "rating": 81,
     "photo": "img/players/7849.webp",
@@ -10523,6 +11047,7 @@
    {
     "id": "37489",
     "name": "Lysoar",
+    "country": "cn",
     "role": "flex",
     "rating": 81,
     "photo": "img/players/37489.webp",
@@ -10540,6 +11065,7 @@
    {
     "id": "11218",
     "name": "Yuicaw",
+    "country": "tw",
     "role": "sentinel",
     "rating": 81,
     "photo": "img/players/11218.webp",
@@ -10573,6 +11099,7 @@
    {
     "id": "37927",
     "name": "happywei",
+    "country": "tw",
     "role": "sentinel",
     "rating": 84,
     "photo": "img/players/37927.webp",
@@ -10590,6 +11117,7 @@
    {
     "id": "22047",
     "name": "Rarga",
+    "country": "ru",
     "role": "duelist",
     "rating": 81,
     "photo": "img/players/22047.webp",
@@ -10607,6 +11135,7 @@
    {
     "id": "36415",
     "name": "Viva",
+    "country": "cn",
     "role": "initiator",
     "rating": 81,
     "photo": "img/players/36415.webp",
@@ -10624,6 +11153,7 @@
    {
     "id": "12365",
     "name": "coconut",
+    "country": "hk",
     "role": "controller",
     "rating": 78,
     "photo": "img/players/12365.webp",
@@ -10641,6 +11171,7 @@
    {
     "id": "11527",
     "name": "NoMan",
+    "country": "hk",
     "role": "flex",
     "rating": 85,
     "stats": {
@@ -10671,6 +11202,7 @@
    {
     "id": "4147",
     "name": "Cryocells",
+    "country": "us",
     "role": "sentinel",
     "rating": 88,
     "photo": "img/players/4147.webp",
@@ -10687,6 +11219,7 @@
    {
     "id": "29893",
     "name": "Timotino",
+    "country": "ca",
     "role": "duelist",
     "rating": 85,
     "photo": "img/players/29893.webp",
@@ -10703,6 +11236,7 @@
    {
     "id": "601",
     "name": "Asuna",
+    "country": "us",
     "role": "flex",
     "rating": 86,
     "photo": "img/players/601.webp",
@@ -10720,6 +11254,7 @@
    {
     "id": "3880",
     "name": "bang",
+    "country": "us",
     "role": "controller",
     "rating": 87,
     "photo": "img/players/3880.webp",
@@ -10737,6 +11272,7 @@
    {
     "id": "20140",
     "name": "vora",
+    "country": "ca",
     "role": "initiator",
     "rating": 83,
     "photo": "img/players/20140.webp",
@@ -10770,6 +11306,7 @@
    {
     "id": "21216",
     "name": "f4ngeer",
+    "country": "ru",
     "role": "duelist",
     "rating": 82,
     "stats": {
@@ -10786,6 +11323,7 @@
    {
     "id": "46748",
     "name": "K1ra",
+    "country": "cn",
     "role": "flex",
     "rating": 82,
     "photo": "img/players/46748.webp",
@@ -10803,6 +11341,7 @@
    {
     "id": "25494",
     "name": "Shr1mp",
+    "country": "cn",
     "role": "initiator",
     "rating": 81,
     "photo": "img/players/25494.webp",
@@ -10820,6 +11359,7 @@
    {
     "id": "55038",
     "name": "Au1",
+    "country": "cn",
     "role": "controller",
     "rating": 82,
     "stats": {
@@ -10836,6 +11376,7 @@
    {
     "id": "58959",
     "name": "iamgrq",
+    "country": "cn",
     "role": "flex",
     "rating": 80,
     "stats": {
@@ -10866,6 +11407,7 @@
    {
     "id": "31305",
     "name": "Lar0k",
+    "country": "tr",
     "role": "duelist",
     "rating": 84,
     "photo": "img/players/31305.webp",
@@ -10883,6 +11425,7 @@
    {
     "id": "24344",
     "name": "Loita",
+    "country": "tr",
     "role": "controller",
     "rating": 85,
     "photo": "img/players/24344.webp",
@@ -10900,6 +11443,7 @@
    {
     "id": "40935",
     "name": "lovers rock",
+    "country": "tr",
     "role": "duelist",
     "rating": 81,
     "photo": "img/players/40935.webp",
@@ -10915,6 +11459,7 @@
    {
     "id": "12795",
     "name": "Crewen",
+    "country": "tr",
     "role": "sentinel",
     "rating": 82,
     "photo": "img/players/12795.webp",
@@ -10931,6 +11476,7 @@
    {
     "id": "5565",
     "name": "Rosé",
+    "country": "tr",
     "role": "initiator",
     "rating": 78,
     "photo": "img/players/5565.webp",
@@ -10961,6 +11507,7 @@
    {
     "id": "3741",
     "name": "vo0kashu",
+    "country": "ru",
     "role": "sentinel",
     "rating": 86,
     "photo": "img/players/3741.webp",
@@ -10978,6 +11525,7 @@
    {
     "id": "11524",
     "name": "Nicc",
+    "country": "tw",
     "role": "initiator",
     "rating": 84,
     "photo": "img/players/11524.webp",
@@ -10996,6 +11544,7 @@
    {
     "id": "31753",
     "name": "SpiritZ1",
+    "country": "tw",
     "role": "duelist",
     "rating": 80,
     "photo": "img/players/31753.webp",
@@ -11012,6 +11561,7 @@
    {
     "id": "4705",
     "name": "Flex1n",
+    "country": "cn",
     "role": "controller",
     "rating": 81,
     "photo": "img/players/4705.webp",
@@ -11029,6 +11579,7 @@
    {
     "id": "3028",
     "name": "Life",
+    "country": "cn",
     "role": "duelist",
     "rating": 78,
     "photo": "img/players/3028.webp",
@@ -11062,6 +11613,7 @@
    {
     "id": "3520",
     "name": "ZmjjKK",
+    "country": "cn",
     "role": "duelist",
     "rating": 83,
     "photo": "img/players/3520.webp",
@@ -11079,6 +11631,7 @@
    {
     "id": "15559",
     "name": "CHICHOO",
+    "country": "cn",
     "role": "controller",
     "rating": 83,
     "photo": "img/players/15559.webp",
@@ -11096,6 +11649,7 @@
    {
     "id": "4742",
     "name": "Smoggy",
+    "country": "cn",
     "role": "flex",
     "rating": 80,
     "photo": "img/players/4742.webp",
@@ -11113,6 +11667,7 @@
    {
     "id": "3017",
     "name": "nobody",
+    "country": "cn",
     "role": "initiator",
     "rating": 80,
     "photo": "img/players/3017.webp",
@@ -11131,6 +11686,7 @@
    {
     "id": "51244",
     "name": "Jieni7",
+    "country": "cn",
     "role": "sentinel",
     "rating": 82,
     "photo": "img/players/51244.webp",
@@ -11161,6 +11717,7 @@
    {
     "id": "25255",
     "name": "primmie",
+    "country": "th",
     "role": "duelist",
     "rating": 89,
     "photo": "img/players/25255.webp",
@@ -11177,6 +11734,7 @@
    {
     "id": "3977",
     "name": "Crws",
+    "country": "th",
     "role": "controller",
     "rating": 81,
     "photo": "img/players/3977.webp",
@@ -11195,6 +11753,7 @@
    {
     "id": "13784",
     "name": "Killua",
+    "country": "th",
     "role": "initiator",
     "rating": 79,
     "photo": "img/players/13784.webp",
@@ -11211,6 +11770,7 @@
    {
     "id": "13788",
     "name": "JitBoyS",
+    "country": "th",
     "role": "duelist",
     "rating": 78,
     "photo": "img/players/13788.webp",
@@ -11228,6 +11788,7 @@
    {
     "id": "27254",
     "name": "Leviathan",
+    "country": "th",
     "role": "flex",
     "rating": 77,
     "photo": "img/players/27254.webp",
@@ -11259,6 +11820,7 @@
    {
     "id": "796",
     "name": "eeiu",
+    "country": "ca",
     "role": "initiator",
     "rating": 87,
     "photo": "img/players/796.webp",
@@ -11275,6 +11837,7 @@
    {
     "id": "3722",
     "name": "koalanoob",
+    "country": "ca",
     "role": "flex",
     "rating": 81,
     "photo": "img/players/3722.webp",
@@ -11291,6 +11854,7 @@
    {
     "id": "5957",
     "name": "artzin",
+    "country": "br",
     "role": "controller",
     "rating": 82,
     "photo": "img/players/5957.webp",
@@ -11309,6 +11873,7 @@
    {
     "id": "754",
     "name": "nerve",
+    "country": "us",
     "role": "controller",
     "rating": 82,
     "photo": "img/players/754.webp",
@@ -11325,6 +11890,7 @@
    {
     "id": "48025",
     "name": "alym",
+    "country": "kg",
     "role": "duelist",
     "rating": 78,
     "photo": "img/players/48025.webp",
@@ -11356,6 +11922,7 @@
    {
     "id": "12793",
     "name": "xeus",
+    "country": "tr",
     "role": "duelist",
     "rating": 83,
     "photo": "img/players/12793.webp",
@@ -11373,6 +11940,7 @@
    {
     "id": "39357",
     "name": "s0pp",
+    "country": "tr",
     "role": "duelist",
     "rating": 83,
     "stats": {
@@ -11389,6 +11957,7 @@
    {
     "id": "8369",
     "name": "yetujey",
+    "country": "tr",
     "role": "sentinel",
     "rating": 85,
     "photo": "img/players/8369.webp",
@@ -11406,6 +11975,7 @@
    {
     "id": "5568",
     "name": "sociablEE",
+    "country": "tr",
     "role": "controller",
     "rating": 84,
     "photo": "img/players/5568.webp",
@@ -11424,6 +11994,7 @@
    {
     "id": "15735",
     "name": "KROSTALY",
+    "country": "tr",
     "role": "initiator",
     "rating": 84,
     "photo": "img/players/15735.webp",
@@ -11457,6 +12028,7 @@
    {
     "id": "15500",
     "name": "trent",
+    "country": "us",
     "role": "initiator",
     "rating": 88,
     "photo": "img/players/15500.webp",
@@ -11474,6 +12046,7 @@
    {
     "id": "3885",
     "name": "valyn",
+    "country": "us",
     "role": "controller",
     "rating": 86,
     "photo": "img/players/3885.webp",
@@ -11492,6 +12065,7 @@
    {
     "id": "3993",
     "name": "jawgemo",
+    "country": "kh",
     "role": "duelist",
     "rating": 82,
     "photo": "img/players/3993.webp",
@@ -11509,6 +12083,7 @@
    {
     "id": "7873",
     "name": "leaf",
+    "country": "us",
     "role": "controller",
     "rating": 85,
     "photo": "img/players/7873.webp",
@@ -11526,6 +12101,7 @@
    {
     "id": "2170",
     "name": "BABYBAY",
+    "country": "us",
     "role": "flex",
     "rating": 83,
     "photo": "img/players/2170.webp",
@@ -11557,6 +12133,7 @@
    {
     "id": "10307",
     "name": "marteen",
+    "country": "cz",
     "role": "duelist",
     "rating": 92,
     "photo": "img/players/10307.webp",
@@ -11573,6 +12150,7 @@
    {
     "id": "565",
     "name": "starxo",
+    "country": "pl",
     "role": "initiator",
     "rating": 85,
     "photo": "img/players/565.webp",
@@ -11590,6 +12168,7 @@
    {
     "id": "23169",
     "name": "Minny",
+    "country": "cz",
     "role": "flex",
     "rating": 82,
     "photo": "img/players/23169.webp",
@@ -11607,6 +12186,7 @@
    {
     "id": "8286",
     "name": "GLYPH",
+    "country": "ph",
     "role": "controller",
     "rating": 83,
     "photo": "img/players/8286.webp",
@@ -11622,6 +12202,7 @@
    {
     "id": "18400",
     "name": "bipo",
+    "country": "it",
     "role": "duelist",
     "rating": 78,
     "photo": "img/players/18400.webp",
@@ -11653,6 +12234,7 @@
    {
     "id": "5796",
     "name": "Kr1stal",
+    "country": "ru",
     "role": "initiator",
     "rating": 86,
     "photo": "img/players/5796.webp",
@@ -11670,6 +12252,7 @@
    {
     "id": "4428",
     "name": "UdoTan",
+    "country": "kr",
     "role": "duelist",
     "rating": 82,
     "photo": "img/players/4428.webp",
@@ -11687,6 +12270,7 @@
    {
     "id": "872",
     "name": "Autumn",
+    "country": "au",
     "role": "flex",
     "rating": 80,
     "photo": "img/players/872.webp",
@@ -11704,6 +12288,7 @@
    {
     "id": "7754",
     "name": "xavi8k",
+    "country": "ph",
     "role": "flex",
     "rating": 82,
     "photo": "img/players/7754.webp",
@@ -11722,6 +12307,7 @@
    {
     "id": "13744",
     "name": "PatMen",
+    "country": "ph",
     "role": "controller",
     "rating": 83,
     "photo": "img/players/13744.webp",
@@ -11753,6 +12339,7 @@
    {
     "id": "64969",
     "name": "crownfisher",
+    "country": "cn",
     "role": "controller",
     "rating": 83,
     "stats": {
@@ -11767,6 +12354,7 @@
    {
     "id": "3519",
     "name": "jkuro",
+    "country": "cn",
     "role": "duelist",
     "rating": 82,
     "photo": "img/players/3519.webp",
@@ -11784,6 +12372,7 @@
    {
     "id": "7857",
     "name": "BerLIN",
+    "country": "tw",
     "role": "initiator",
     "rating": 82,
     "photo": "img/players/7857.webp",
@@ -11801,6 +12390,7 @@
    {
     "id": "49476",
     "name": "zhe",
+    "country": "cn",
     "role": "duelist",
     "rating": 80,
     "photo": "img/players/49476.webp",
@@ -11818,6 +12408,7 @@
    {
     "id": "11218",
     "name": "Yuicaw",
+    "country": "tw",
     "role": "sentinel",
     "rating": 80,
     "photo": "img/players/11218.webp",
@@ -11848,6 +12439,7 @@
    {
     "id": "36245",
     "name": "N4RRATE",
+    "country": "us",
     "role": "flex",
     "rating": 86,
     "photo": "img/players/36245.webp",
@@ -11881,6 +12473,7 @@
    {
     "id": "5654",
     "name": "Avez",
+    "country": "eg",
     "role": "initiator",
     "rating": 83,
     "photo": "img/players/5654.webp",
@@ -11898,6 +12491,7 @@
    {
     "id": "16215",
     "name": "dos9",
+    "country": "kz",
     "role": "controller",
     "rating": 83,
     "photo": "img/players/16215.webp",
@@ -11913,6 +12507,7 @@
    {
     "id": "20144",
     "name": "LewN",
+    "country": "tr",
     "role": "duelist",
     "rating": 81,
     "photo": "img/players/20144.webp",
@@ -11946,6 +12541,7 @@
    {
     "id": "29243",
     "name": "Neon",
+    "country": "ar",
     "role": "flex",
     "rating": 91,
     "photo": "img/players/29243.webp",
@@ -11963,6 +12559,7 @@
    {
     "id": "21661",
     "name": "spike",
+    "country": "br",
     "role": "duelist",
     "rating": 87,
     "photo": "img/players/21661.webp",
@@ -11979,6 +12576,7 @@
    {
     "id": "21251",
     "name": "blowz",
+    "country": "br",
     "role": "initiator",
     "rating": 87,
     "photo": "img/players/21251.webp",
@@ -11996,6 +12594,7 @@
    {
     "id": "21659",
     "name": "Sato",
+    "country": "br",
     "role": "duelist",
     "rating": 86,
     "photo": "img/players/21659.webp",
@@ -12013,6 +12612,7 @@
    {
     "id": "8549",
     "name": "kiNgg",
+    "country": "cl",
     "role": "controller",
     "rating": 85,
     "photo": "img/players/8549.webp",
@@ -12048,6 +12648,7 @@
    {
     "id": "28716",
     "name": "lukxo",
+    "country": "br",
     "role": "sentinel",
     "rating": 89,
     "photo": "img/players/28716.webp",
@@ -12065,6 +12666,7 @@
    {
     "id": "29242",
     "name": "erde",
+    "country": "cl",
     "role": "flex",
     "rating": 90,
     "photo": "img/players/29242.webp",
@@ -12082,6 +12684,7 @@
    {
     "id": "41224",
     "name": "tkzin",
+    "country": "br",
     "role": "duelist",
     "rating": 83,
     "photo": "img/players/41224.webp",
@@ -12098,6 +12701,7 @@
    {
     "id": "10885",
     "name": "DaviH",
+    "country": "pt",
     "role": "initiator",
     "rating": 83,
     "photo": "img/players/10885.webp",
@@ -12114,6 +12718,7 @@
    {
     "id": "10557",
     "name": "Darker",
+    "country": "co",
     "role": "controller",
     "rating": 83,
     "photo": "img/players/10557.webp",
@@ -12149,6 +12754,7 @@
    {
     "id": "42772",
     "name": "Xross",
+    "country": "kr",
     "role": "initiator",
     "rating": 86,
     "photo": "img/players/42772.webp",
@@ -12165,6 +12771,7 @@
    {
     "id": "31827",
     "name": "Dambi",
+    "country": "kr",
     "role": "duelist",
     "rating": 81,
     "photo": "img/players/31827.webp",
@@ -12181,6 +12788,7 @@
    {
     "id": "31829",
     "name": "Ivy",
+    "country": "kr",
     "role": "flex",
     "rating": 85,
     "photo": "img/players/31829.webp",
@@ -12198,6 +12806,7 @@
    {
     "id": "31828",
     "name": "Francis",
+    "country": "kr",
     "role": "duelist",
     "rating": 83,
     "photo": "img/players/31828.webp",
@@ -12214,6 +12823,7 @@
    {
     "id": "488",
     "name": "Rb",
+    "country": "kr",
     "role": "controller",
     "rating": 83,
     "photo": "img/players/488.webp",
@@ -12248,6 +12858,7 @@
    {
     "id": "11494",
     "name": "keiko",
+    "country": "gb",
     "role": "flex",
     "rating": 89,
     "photo": "img/players/11494.webp",
@@ -12265,6 +12876,7 @@
    {
     "id": "11118",
     "name": "skuba",
+    "country": "us",
     "role": "controller",
     "rating": 86,
     "photo": "img/players/11118.webp",
@@ -12282,6 +12894,7 @@
    {
     "id": "5132",
     "name": "mada",
+    "country": "ca",
     "role": "duelist",
     "rating": 81,
     "photo": "img/players/5132.webp",
@@ -12299,6 +12912,7 @@
    {
     "id": "2172",
     "name": "brawk",
+    "country": "us",
     "role": "initiator",
     "rating": 84,
     "photo": "img/players/2172.webp",
@@ -12316,6 +12930,7 @@
    {
     "id": "11225",
     "name": "Ethan",
+    "country": "us",
     "role": "initiator",
     "rating": 81,
     "photo": "img/players/11225.webp",
@@ -12350,6 +12965,7 @@
    {
     "id": "9803",
     "name": "d4v41",
+    "country": "my",
     "role": "flex",
     "rating": 86,
     "photo": "img/players/9803.webp",
@@ -12367,6 +12983,7 @@
    {
     "id": "8504",
     "name": "invy",
+    "country": "ph",
     "role": "initiator",
     "rating": 87,
     "photo": "img/players/8504.webp",
@@ -12384,6 +13001,7 @@
    {
     "id": "17086",
     "name": "something",
+    "country": "ru",
     "role": "duelist",
     "rating": 85,
     "photo": "img/players/17086.webp",
@@ -12401,6 +13019,7 @@
    {
     "id": "7378",
     "name": "Jinggg",
+    "country": "sg",
     "role": "duelist",
     "rating": 85,
     "photo": "img/players/7378.webp",
@@ -12418,6 +13037,7 @@
    {
     "id": "9801",
     "name": "f0rsakeN",
+    "country": "id",
     "role": "controller",
     "rating": 83,
     "photo": "img/players/9801.webp",
@@ -12451,6 +13071,7 @@
    {
     "id": "29833",
     "name": "iZu",
+    "country": "kr",
     "role": "initiator",
     "rating": 86,
     "photo": "img/players/29833.webp",
@@ -12468,6 +13089,7 @@
    {
     "id": "485",
     "name": "stax",
+    "country": "kr",
     "role": "controller",
     "rating": 82,
     "photo": "img/players/485.webp",
@@ -12486,6 +13108,7 @@
    {
     "id": "2489",
     "name": "Munchkin",
+    "country": "kr",
     "role": "flex",
     "rating": 83,
     "photo": "img/players/2489.webp",
@@ -12503,6 +13126,7 @@
    {
     "id": "804",
     "name": "BuZz",
+    "country": "kr",
     "role": "duelist",
     "rating": 79,
     "photo": "img/players/804.webp",
@@ -12520,6 +13144,7 @@
    {
     "id": "13039",
     "name": "Meteor",
+    "country": "kr",
     "role": "sentinel",
     "rating": 81,
     "photo": "img/players/13039.webp",
@@ -12551,6 +13176,7 @@
    {
     "id": "23365",
     "name": "koshmaras",
+    "country": "lt",
     "role": "duelist",
     "rating": 82,
     "stats": {
@@ -12565,6 +13191,7 @@
    {
     "id": "29873",
     "name": "benjyfishy",
+    "country": "gb",
     "role": "sentinel",
     "rating": 82,
     "photo": "img/players/29873.webp",
@@ -12582,6 +13209,7 @@
    {
     "id": "10971",
     "name": "RieNs",
+    "country": "tr",
     "role": "initiator",
     "rating": 81,
     "photo": "img/players/10971.webp",
@@ -12598,6 +13226,7 @@
    {
     "id": "1144",
     "name": "Boo",
+    "country": "lt",
     "role": "controller",
     "rating": 79,
     "photo": "img/players/1144.webp",
@@ -12616,6 +13245,7 @@
    {
     "id": "21328",
     "name": "Wo0t",
+    "country": "tr",
     "role": "duelist",
     "rating": 77,
     "photo": "img/players/21328.webp",
@@ -12648,6 +13278,7 @@
    {
     "id": "457",
     "name": "nAts",
+    "country": "ru",
     "role": "controller",
     "rating": 82,
     "photo": "img/players/457.webp",
@@ -12666,6 +13297,7 @@
    {
     "id": "14681",
     "name": "kamo",
+    "country": "pl",
     "role": "duelist",
     "rating": 83,
     "photo": "img/players/14681.webp",
@@ -12683,6 +13315,7 @@
    {
     "id": "11134",
     "name": "Kicks",
+    "country": "ee",
     "role": "controller",
     "rating": 85,
     "photo": "img/players/11134.webp",
@@ -12700,6 +13333,7 @@
    {
     "id": "50813",
     "name": "GSR",
+    "country": "rs",
     "role": "duelist",
     "rating": 83,
     "stats": {
@@ -12715,6 +13349,7 @@
    {
     "id": "2168",
     "name": "trexx",
+    "country": "ru",
     "role": "initiator",
     "rating": 83,
     "photo": "img/players/2168.webp",
@@ -12746,6 +13381,7 @@
    {
     "id": "5022",
     "name": "Derke",
+    "country": "fi",
     "role": "duelist",
     "rating": 84,
     "photo": "img/players/5022.webp",
@@ -12763,6 +13399,7 @@
    {
     "id": "458",
     "name": "Chronicle",
+    "country": "ru",
     "role": "flex",
     "rating": 84,
     "photo": "img/players/458.webp",
@@ -12780,6 +13417,7 @@
    {
     "id": "5554",
     "name": "PROFEK",
+    "country": "pl",
     "role": "controller",
     "rating": 85,
     "photo": "img/players/5554.webp",
@@ -12797,6 +13435,7 @@
    {
     "id": "33902",
     "name": "Sayonara",
+    "country": "md",
     "role": "initiator",
     "rating": 86,
     "photo": "img/players/33902.webp",
@@ -12814,6 +13453,7 @@
    {
     "id": "9780",
     "name": "Jamppi",
+    "country": "fi",
     "role": "flex",
     "rating": 82,
     "photo": "img/players/9780.webp",
@@ -12845,6 +13485,7 @@
    {
     "id": "41739",
     "name": "slowly",
+    "country": "cn",
     "role": "sentinel",
     "rating": 82,
     "photo": "img/players/41739.webp",
@@ -12862,6 +13503,7 @@
    {
     "id": "55085",
     "name": "Erv",
+    "country": "cn",
     "role": "controller",
     "rating": 81,
     "stats": {
@@ -12876,6 +13518,7 @@
    {
     "id": "7849",
     "name": "SiuFatBB",
+    "country": "hk",
     "role": "initiator",
     "rating": 80,
     "photo": "img/players/7849.webp",
@@ -12893,6 +13536,7 @@
    {
     "id": "36685",
     "name": "splash",
+    "country": "id",
     "role": "duelist",
     "rating": 79,
     "stats": {
@@ -12909,6 +13553,7 @@
    {
     "id": "39485",
     "name": "Scales",
+    "country": "cn",
     "role": "controller",
     "rating": 80,
     "photo": "img/players/39485.webp",
@@ -12942,6 +13587,7 @@
    {
     "id": "37927",
     "name": "happywei",
+    "country": "tw",
     "role": "flex",
     "rating": 85,
     "photo": "img/players/37927.webp",
@@ -12959,6 +13605,7 @@
    {
     "id": "37489",
     "name": "Lysoar",
+    "country": "cn",
     "role": "controller",
     "rating": 83,
     "photo": "img/players/37489.webp",
@@ -12976,6 +13623,7 @@
    {
     "id": "22047",
     "name": "Rarga",
+    "country": "ru",
     "role": "duelist",
     "rating": 79,
     "photo": "img/players/22047.webp",
@@ -12993,6 +13641,7 @@
    {
     "id": "11527",
     "name": "NoMan",
+    "country": "hk",
     "role": "duelist",
     "rating": 76,
     "stats": {
@@ -13009,6 +13658,7 @@
    {
     "id": "24308",
     "name": "WsLeo",
+    "country": "tw",
     "role": "initiator",
     "rating": 78,
     "photo": "img/players/24308.webp",

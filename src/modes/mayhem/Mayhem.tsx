@@ -9,6 +9,7 @@ import type { Placement, TournamentResult } from '../../game/simulate'
 import RoleIcon from '../../components/RoleIcon'
 import { Avatar, TeamBadge } from '../../components/Media'
 import Tournament from './Tournament'
+import { agentName } from '../../game/players'
 
 const MAX_REROLLS = 3
 const ROLL_MS = 650
@@ -41,9 +42,6 @@ function drawTeams(picks: Pick[]): TeamSeason[] {
   const usable = TEAMS.filter((t) => t.players.some((p) => slotFor(p, picks)))
   return shuffle(usable).slice(0, 3)
 }
-
-const AGENT_NAMES: Record<string, string> = { kayo: 'KAY/O' }
-const agentName = (a: string) => AGENT_NAMES[a] ?? a[0].toUpperCase() + a.slice(1)
 
 const teamVar = (color: string) => ({ ['--team' as string]: color }) as CSSProperties
 

@@ -1,12 +1,12 @@
 import { useState } from 'react'
 import Mayhem from './modes/mayhem/Mayhem'
+import Classic from './modes/classic/Classic'
 import RoleIcon from './components/RoleIcon'
 import type { Role } from './game/types'
 
 type Mode = 'mayhem' | 'classic' | 'ability' | 'quote' | 'emoji'
 
 const SOON: { id: Mode; name: string; desc: string; icon: Role }[] = [
-  { id: 'classic', name: 'Clássico', desc: 'Pistas a cada tentativa', icon: 'initiator' },
   { id: 'ability', name: 'Habilidade', desc: 'Uma habilidade, um agente', icon: 'duelist' },
   { id: 'quote', name: 'Falas', desc: 'Adivinhe pela fala', icon: 'controller' },
   { id: 'emoji', name: 'Emoji', desc: 'Adivinhe pelos emojis', icon: 'flex' },
@@ -42,6 +42,14 @@ export default function App() {
                 ))}
               </span>
             </button>
+            <button className="mode-card playable" onClick={() => setMode('classic')}>
+              <RoleIcon role="initiator" size={26} />
+              <div>
+                <div className="mode-name">Adivinhe o Pro</div>
+                <div className="mode-desc">Um pro-player por dia. Cada palpite dá pistas: país, time, função, agente…</div>
+              </div>
+              <span className="play">Jogar →</span>
+            </button>
             <div className="soon-grid">
               {SOON.map((m) => (
                 <div key={m.id} className="mode-card">
@@ -57,6 +65,7 @@ export default function App() {
           </div>
         )}
         {mode === 'mayhem' && <Mayhem />}
+        {mode === 'classic' && <Classic />}
       </main>
 
       <footer>

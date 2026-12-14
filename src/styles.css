@@ -105,6 +105,11 @@ footer { margin-top: 56px; padding-top: 20px; border-top: 1px solid var(--line);
 .mode-name { font-family: var(--display); font-weight: 800; font-size: 18px; text-transform: uppercase; letter-spacing: 1px; color: var(--text); opacity: .6; }
 .mode-desc { font-size: 13px; }
 .soon { margin-left: auto; font-size: 11px; text-transform: uppercase; letter-spacing: 1.5px; border: 1px solid var(--line2); padding: 2px 8px; white-space: nowrap; }
+.mode-card.playable { cursor: pointer; text-align: left; padding: 18px 20px; color: #b9c3cc; border-color: var(--line2); transition: border-color .15s, transform .15s; }
+.mode-card.playable:hover { border-color: var(--red); transform: translateY(-2px); }
+.mode-card.playable svg { color: var(--red); }
+.mode-card.playable .mode-name { opacity: 1; font-size: 22px; }
+.mode-card .play { margin-left: auto; white-space: nowrap; font-family: var(--display); font-weight: 800; letter-spacing: 2px; text-transform: uppercase; color: var(--red); }
 
 /* ── Mayhem header ── */
 .mayhem-head { text-align: center; margin-bottom: 24px; }
@@ -461,3 +466,69 @@ footer { margin-top: 56px; padding-top: 20px; border-top: 1px solid var(--line);
 
 .player-row .avatar { width: 56px; height: 56px; font-size: 26px; }
 @media (max-width: 520px) { .player-row { grid-template-columns: 48px 1fr auto; } .player-row .avatar { width: 48px; height: 48px; } }
+
+/* ── Adivinhe o Pro ── */
+.classic-tabs { margin: 16px 0 0; }
+.guess-box { position: relative; max-width: 520px; margin: 0 auto 22px; }
+.guess-field { display: flex; gap: 8px; }
+.guess-field input {
+  flex: 1; min-width: 0; padding: 12px 14px; font: inherit; font-size: 16px; color: var(--text);
+  background: var(--panel); border: 1px solid var(--line2); outline: none;
+}
+.guess-field input:focus { border-color: var(--red); }
+.suggestions {
+  position: absolute; z-index: 20; left: 0; right: 0; top: calc(100% - 2px); margin: 0; padding: 0; list-style: none;
+  background: var(--panel); border: 1px solid var(--line2); box-shadow: 0 12px 30px #0009; max-height: 400px; overflow-y: auto;
+}
+.suggestions button {
+  width: 100%; display: flex; align-items: center; gap: 10px; padding: 6px 10px; border: 0; background: none; cursor: pointer; text-align: left;
+}
+.suggestions button.active { background: var(--panel2); box-shadow: inset 3px 0 0 var(--red); }
+.sugg-name { font-family: var(--display); font-weight: 800; font-size: 19px; letter-spacing: .5px; }
+.sugg-team { margin-left: auto; color: var(--muted); font-size: 13px; }
+.give-up { display: block; margin: 10px auto 0; background: none; border: 0; cursor: pointer; color: var(--muted); font-size: 13px; text-decoration: underline; }
+.give-up:hover { color: var(--text); }
+
+.guess-scroll { overflow-x: auto; padding-bottom: 6px; }
+.guess-table { display: grid; gap: 6px; min-width: 760px; }
+.guess-row { display: grid; grid-template-columns: 1.4fr repeat(7, minmax(0, 1fr)); gap: 6px; }
+.guess-row.head div {
+  text-align: center; font-family: var(--display); font-weight: 600; font-size: 13px; letter-spacing: 1.5px;
+  text-transform: uppercase; color: var(--muted); border-bottom: 2px solid var(--line2); padding-bottom: 4px;
+}
+.cell {
+  position: relative; min-height: 64px; display: grid; place-items: center; text-align: center; padding: 6px;
+  font-family: var(--display); font-weight: 700; font-size: 15px; line-height: 1.1; letter-spacing: .3px;
+  border: 1px solid #0006; animation: flip .45s ease both;
+}
+.cell-in { display: inline-flex; flex-direction: column; align-items: center; gap: 3px; }
+.cell-in .team-logo.small, .cell-in .tag.small { margin: 0; }
+.cell.hit { background: #1f8a5b; }
+.cell.close { background: #b8861b; }
+.cell.miss { background: #8e2a33; }
+.cell .arrow { position: absolute; right: 5px; bottom: 3px; font-size: 13px; opacity: .85; }
+.cell.who { display: flex; justify-content: flex-start; gap: 10px; background: var(--panel); border-color: var(--line); animation: none; padding-left: 8px; }
+.cell.who.hit { box-shadow: inset 0 0 0 2px var(--green); }
+.who-name { font-size: 19px; font-weight: 800; text-align: left; overflow: hidden; text-overflow: ellipsis; }
+@keyframes flip { from { transform: rotateX(90deg); opacity: 0; } to { transform: none; opacity: 1; } }
+
+.legend { max-width: 640px; margin: 0 auto; }
+.legend-items { display: flex; flex-wrap: wrap; gap: 8px 18px; justify-content: center; font-size: 14px; }
+.legend-items span { display: inline-flex; align-items: center; gap: 6px; }
+.sw { display: inline-block; width: 14px; height: 14px; }
+.sw.hit { background: #1f8a5b; } .sw.close { background: #b8861b; } .sw.miss { background: #8e2a33; }
+.legend .hint { padding-left: 18px; }
+
+.victory { max-width: 640px; margin: 0 auto 22px; text-align: center; animation: pop .4s ease both; }
+.victory-player { display: inline-flex; align-items: center; gap: 14px; margin: 12px 0 16px; text-align: left; }
+.victory-player .avatar { width: 72px; height: 72px; font-size: 32px; }
+.victory-name { font-family: var(--display); font-weight: 800; font-size: 36px; line-height: 1; letter-spacing: .5px; }
+.career { display: grid; gap: 4px; text-align: left; }
+.career-row { display: flex; align-items: center; gap: 8px; padding: 6px 10px; background: var(--bg2); border: 1px solid var(--line); font-size: 14px; }
+.career-row .team-logo.small, .career-row .tag.small { margin: 0; }
+.career-agents { color: var(--muted); font-size: 12px; }
+.career-row .title-badge { margin-left: auto; align-self: center; }
+.next-in { color: var(--muted); margin: 0; }
+.next-in b { color: var(--text); font-family: var(--display); font-size: 20px; letter-spacing: 1px; }
+@media (max-width: 520px) { .career-agents { display: none; } .victory-name { font-size: 28px; } }
+@media (prefers-reduced-motion: reduce) { .cell { animation: none; } }
