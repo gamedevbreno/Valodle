@@ -2,7 +2,7 @@ import { TEAMS } from '../data/teams'
 import currentData from '../data/current.json'
 import type { CurrentTeam, Player, Region, Role, TeamSeason } from './types'
 
-const CURRENT = currentData as { updated: string; players: Record<string, CurrentTeam | null>; past: Record<string, string[]>; agents?: Record<string, [string, number][]> }
+const CURRENT = currentData as unknown as { updated: string; players: Record<string, CurrentTeam | null>; past: Record<string, string[]>; agents?: Record<string, [string, number][]> }
 
 /** Região mais recente de cada time da base, pra situar os times antigos do perfil */
 const TEAM_REGION = new Map(TEAMS.map((t) => [t.team, t.region]))
