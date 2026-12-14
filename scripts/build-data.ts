@@ -10,7 +10,7 @@
  * há um intervalo entre requisições para não sobrecarregar o site.
  *
  * O que vem do vlr.gg: elencos, agentes, rounds, rating e ACS; e, do perfil de
- * cada jogador, a foto e o time atual (src/data/current.json).
+ * cada jogador, a foto, o time atual e os times antigos (src/data/current.json).
  * O que é calculado aqui: função (pelos agentes) e rating 0–100.
  * O que é manual: cores e nomes curtos (scripts/data/overrides.json) e IGLs com fonte (scripts/data/igls.json).
  */
@@ -173,6 +173,15 @@ function parseCurrentTeam(html: string): { name: string; logo?: string; status?:
   })
   const rank = (s?: TeamStatus) => (s === undefined ? 0 : s === 'inativo' ? 1 : 2)
   return items.sort((x, y) => rank(x.status) - rank(y.status))[0] ?? null
+}
+
+/** Nomes dos times em "Past Teams" no perfil (como jogador ou como staff). */
+function parsePastTeams(html: string): string[] {
+  const a = html.indexOf('Past Teams')
+  if (a < 0) return []
+  const end = html.indexOf('<h2', a)
+  const block = html.slice(a, end < 0 ? undefined : end)
+  return [...block.matchAll(/<a class="wf-module-item[\s\S]*?font-weight: 500;">\s*([^<]+?)\s*<\/div>/g)].map((m) => decode(m[1]))
 }
 
 function parsePlayerPhoto(html: string): string | undefined {
@@ -535,11 +544,15 @@ async function main() {
     const ids = [...new Set(teams.flatMap((t) => t.players.map((p) => p.id)))]
     console.log(`\n▸ Time atual de ${ids.length} jogadores`)
     const players: Record<string, { team: string; region?: Region; logo?: string; status?: TeamStatus } | null> = {}
+    const past: Record<string, string[]> = {}
     let oldest = Date.now()
     for (const id of ids) {
       const url = `https://www.vlr.gg/player/${id}`
       try {
-        const cur = parseCurrentTeam(await get(url, REFRESH_PLAYERS))
+        const html = await get(url, REFRESH_PLAYERS)
+        const cur = parseCurrentTeam(html)
+        const pastNames = [...new Set(parsePastTeams(html).map((n) => known.get(norm(n))?.team ?? n))]
+        if (pastNames.length) past[id] = pastNames
         oldest = Math.min(oldest, statSync(cacheFile(url)).mtimeMs)
         if (!cur) { players[id] = null; continue }
         const match = known.get(norm(cur.name))
@@ -554,7 +567,7 @@ async function main() {
       }
     }
     const updated = new Date(oldest).toISOString().slice(0, 10)
-    writeFileSync(OUT_CURRENT, JSON.stringify({ updated, players }, null, 1) + '\n')
+    writeFileSync(OUT_CURRENT, JSON.stringify({ updated, players, past }, null, 1) + '\n')
     const withTeam = Object.values(players).filter(Boolean).length
     console.log(`✔ ${withTeam} com time, ${ids.length - withTeam} sem time (perfis de ${updated}) em ${OUT_CURRENT}`)
   }

@@ -2,7 +2,10 @@ import { TEAMS } from '../data/teams'
 import currentData from '../data/current.json'
 import type { CurrentTeam, Player, Region, Role, TeamSeason } from './types'
 
-const CURRENT = currentData as { updated: string; players: Record<string, CurrentTeam | null> }
+const CURRENT = currentData as { updated: string; players: Record<string, CurrentTeam | null>; past: Record<string, string[]> }
+
+/** Região mais recente de cada time da base, pra situar os times antigos do perfil */
+const TEAM_REGION = new Map(TEAMS.map((t) => [t.team, t.region]))
 /** Data em que os perfis (time atual) foram lidos no vlr.gg */
 export const CURRENT_UPDATED = CURRENT.updated
 
@@ -21,7 +24,7 @@ export interface ProPlayer {
   region: Region
   mainRole: Role
   roles: Set<Role>
-  /** todas as regiões e times da carreira, incluindo os de hoje */
+  /** todas as regiões e times da carreira: eventos internacionais, time de hoje e times antigos do perfil */
   regions: Set<Region>
   teams: Set<string>
   /** agentes por rounds jogados, do mais jogado pro menos */
@@ -52,6 +55,8 @@ function build(): ProPlayer[] {
     const mainRole = [...roleCount].sort((a, b) => b[1] - a[1] || (a[0] === latest.player.role ? -1 : b[0] === latest.player.role ? 1 : 0))[0][0]
     const current = CURRENT.players[key] ?? null
     const region = current?.region ?? latest.team.region
+    const past = CURRENT.past[key] ?? []
+    const allTeams = [...seasons.map((s) => s.team.team), ...(current ? [current.team] : []), ...past]
     return {
       key,
       name: latest.player.name,
@@ -63,8 +68,8 @@ function build(): ProPlayer[] {
       region,
       mainRole,
       roles: new Set(roleCount.keys()),
-      regions: new Set([...seasons.map((s) => s.team.region), region]),
-      teams: new Set([...seasons.map((s) => s.team.team), ...(current ? [current.team] : [])]),
+      regions: new Set([...seasons.map((s) => s.team.region), region, ...allTeams.flatMap((t) => TEAM_REGION.get(t) ?? [])]),
+      teams: new Set(allTeams),
       agents: [...agentRounds].sort((a, b) => b[1] - a[1]).map(([a]) => a),
       debut: seasons[0].team.year,
       titles: seasons.reduce((n, s) => n + (s.team.titles?.length ?? 0), 0),

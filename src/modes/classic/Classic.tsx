@@ -253,7 +253,7 @@ function Legend() {
         <span>▲▼ O certo é maior / menor</span>
       </div>
       <ul className="hint">
-        <li><b>Time</b>: o time de hoje (ou “Sem time”). Parcial = o jogador secreto já passou por esse time. <b>Região</b>: a do time de hoje. Parcial = ele já jogou nessa região.</li>
+        <li><b>Time</b>: o time de hoje (ou “Sem time”). Parcial = o jogador secreto já passou por esse time (vale qualquer time do perfil dele no vlr.gg). <b>Região</b>: a do time de hoje. Parcial = ele já jogou nessa região.</li>
         <li><b>Função</b> e <b>Agente</b>: os que ele mais jogou. Parcial = o jogador secreto também já jogou nessa função, ou tem esse agente entre os 3 mais jogados.</li>
         <li><b>Estreia</b>: primeiro ano dele num Masters ou Champions. <b>Títulos</b>: Masters e Champions que ganhou.</li>
       </ul>
