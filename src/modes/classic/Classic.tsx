@@ -120,15 +120,74 @@ export default function Classic() {
           onNext={() => setPractice({ answer: randomPlayer(answer), guesses: [] })}
         />
       ) : (
-        <GuessInput
-          exclude={new Set(guesses.map((g) => g.key))}
-          onGuess={guess}
-          onGiveUp={practice ? () => setPractice({ ...practice, guesses: [...practice.guesses, answer.key], gaveUp: true }) : undefined}
-        />
+        <>
+          <Hints key={answer.key} answer={answer} misses={guesses.length} />
+          <GuessInput
+            exclude={new Set(guesses.map((g) => g.key))}
+            onGuess={guess}
+            onGiveUp={practice ? () => setPractice({ ...practice, guesses: [...practice.guesses, answer.key], gaveUp: true }) : undefined}
+          />
+        </>
       )}
 
       {guesses.length > 0 && <GuessTable guesses={guesses} answer={answer} />}
       {guesses.length === 0 && <Legend />}
+    </div>
+  )
+}
+
+/** Erros necessários pra destravar cada dica */
+const HINTS = [
+  { at: 4, label: 'Primeiro time' },
+  { at: 7, label: 'Nick' },
+  { at: 10, label: 'Foto' },
+] as const
+
+function Hints({ answer, misses }: { answer: ProPlayer; misses: number }) {
+  const [open, setOpen] = useState<number | null>(null)
+  const first = answer.seasons[0]
+  const hintBody = (i: number) => {
+    if (i === 0) {
+      return (
+        <>
+          Estreou num evento internacional pela <TeamBadge team={first.team} small /><b>{first.team.team}</b> em <b>{first.team.year}</b>.
+        </>
+      )
+    }
+    if (i === 1) {
+      return (
+        <>
+          O nick tem <b>{answer.name.length}</b> caracteres:{' '}
+          <span className="nick-hint">{[...answer.name].map((c, j) => (j === 0 ? c.toUpperCase() : '_')).join(' ')}</span>
+        </>
+      )
+    }
+    return answer.photo ? (
+      <img className="photo-hint" src={asset(answer.photo)} alt="Foto borrada do jogador" />
+    ) : (
+      <>Sem foto na base. Último evento internacional: <b>{answer.seasons[answer.seasons.length - 1].team.events?.at(-1)}</b>.</>
+    )
+  }
+
+  return (
+    <div className="hints">
+      <div className="hint-buttons">
+        {HINTS.map((h, i) => {
+          const left = h.at - misses
+          return (
+            <button
+              key={h.label}
+              className={`hint-btn ${left <= 0 ? 'ready' : ''} ${open === i ? 'on' : ''}`}
+              disabled={left > 0}
+              onClick={() => setOpen(open === i ? null : i)}
+            >
+              <span className="hint-label">{h.label}</span>
+              <span className="hint-when">{left > 0 ? `em ${left} ${left === 1 ? 'erro' : 'erros'}` : open === i ? 'Esconder' : 'Ver dica'}</span>
+            </button>
+          )
+        })}
+      </div>
+      {open !== null && <div className="hint-body">{hintBody(open)}</div>}
     </div>
   )
 }

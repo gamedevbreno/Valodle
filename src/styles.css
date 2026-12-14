@@ -540,3 +540,23 @@ footer { margin-top: 56px; padding-top: 20px; border-top: 1px solid var(--line);
 .no-team { opacity: .85; font-style: italic; }
 .victory-now { font-size: 14px; margin-top: 3px; color: var(--muted); }
 .victory-now .current-team { color: var(--text); font-weight: 600; }
+
+/* Dicas */
+.hints { max-width: 520px; margin: 0 auto 14px; }
+.hint-buttons { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
+.hint-btn {
+  display: grid; gap: 2px; padding: 8px 6px; cursor: pointer; text-align: center;
+  background: var(--panel); border: 1px solid var(--line); color: var(--muted); transition: border-color .15s, color .15s;
+}
+.hint-btn:disabled { cursor: default; opacity: .55; }
+.hint-btn.ready { color: var(--text); border-color: var(--gold); box-shadow: inset 0 -2px 0 var(--gold); }
+.hint-btn.ready:hover, .hint-btn.on { background: var(--panel2); }
+.hint-label { font-family: var(--display); font-weight: 800; font-size: 16px; letter-spacing: 1px; text-transform: uppercase; }
+.hint-when { font-size: 12px; }
+.hint-btn.ready .hint-when { color: var(--gold); }
+.hint-body {
+  margin-top: 8px; padding: 12px 14px; text-align: center; background: var(--bg2); border: 1px solid var(--line2);
+  animation: pop .25s ease both;
+}
+.nick-hint { font-family: var(--display); font-weight: 800; font-size: 22px; letter-spacing: 3px; white-space: nowrap; }
+.photo-hint { width: 96px; height: 96px; object-fit: cover; object-position: top; filter: blur(4px); display: block; margin: 0 auto; background: var(--panel2); }
