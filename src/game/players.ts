@@ -1,5 +1,10 @@
 import { TEAMS } from '../data/teams'
-import type { Player, Region, Role, TeamSeason } from './types'
+import currentData from '../data/current.json'
+import type { CurrentTeam, Player, Region, Role, TeamSeason } from './types'
+
+const CURRENT = currentData as { updated: string; players: Record<string, CurrentTeam | null> }
+/** Data em que os perfis (time atual) foram lidos no vlr.gg */
+export const CURRENT_UPDATED = CURRENT.updated
 
 /** Um pro-player com todas as temporadas dele na base. */
 export interface ProPlayer {
@@ -10,8 +15,13 @@ export interface ProPlayer {
   /** da mais antiga pra mais recente */
   seasons: { team: TeamSeason; player: Player }[]
   latest: TeamSeason
+  /** time de hoje (null = sem time) */
+  current: CurrentTeam | null
+  /** região de hoje: a do time atual, se ele está na base; senão a do último evento internacional */
+  region: Region
   mainRole: Role
   roles: Set<Role>
+  /** todas as regiões e times da carreira, incluindo os de hoje */
   regions: Set<Region>
   teams: Set<string>
   /** agentes por rounds jogados, do mais jogado pro menos */
@@ -40,6 +50,8 @@ function build(): ProPlayer[] {
     }
     // a função mais repetida; no empate, a mais recente
     const mainRole = [...roleCount].sort((a, b) => b[1] - a[1] || (a[0] === latest.player.role ? -1 : b[0] === latest.player.role ? 1 : 0))[0][0]
+    const current = CURRENT.players[key] ?? null
+    const region = current?.region ?? latest.team.region
     return {
       key,
       name: latest.player.name,
@@ -47,10 +59,12 @@ function build(): ProPlayer[] {
       country: seasons.map((s) => s.player.country).filter(Boolean).pop(),
       seasons,
       latest: latest.team,
+      current,
+      region,
       mainRole,
       roles: new Set(roleCount.keys()),
-      regions: new Set(seasons.map((s) => s.team.region)),
-      teams: new Set(seasons.map((s) => s.team.team)),
+      regions: new Set([...seasons.map((s) => s.team.region), region]),
+      teams: new Set([...seasons.map((s) => s.team.team), ...(current ? [current.team] : [])]),
       agents: [...agentRounds].sort((a, b) => b[1] - a[1]).map(([a]) => a),
       debut: seasons[0].team.year,
       titles: seasons.reduce((n, s) => n + (s.team.titles?.length ?? 0), 0),
@@ -79,9 +93,12 @@ export function compare(guess: ProPlayer, answer: ProPlayer) {
   const topAgents = (p: ProPlayer) => new Set(p.agents.slice(0, 3))
   return {
     country: set(!!guess.country && guess.country === answer.country, false),
-    region: set(guess.latest.region === answer.latest.region, overlap(guess.regions, answer.regions)),
+    region: set(guess.region === answer.region, overlap(guess.regions, answer.regions)),
     role: set(guess.mainRole === answer.mainRole, overlap(guess.roles, answer.roles)),
-    team: set(guess.latest.team === answer.latest.team, overlap(guess.teams, answer.teams)),
+    team: set(
+      (guess.current?.team ?? null) === (answer.current?.team ?? null),
+      !!guess.current && answer.teams.has(guess.current.team),
+    ),
     agent: set(!!guess.agents[0] && guess.agents[0] === answer.agents[0], overlap(topAgents(guess), topAgents(answer))),
     debut: num(guess.debut, answer.debut),
     titles: num(guess.titles, answer.titles),

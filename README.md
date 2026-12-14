@@ -10,6 +10,7 @@ Jogos diários de adivinhação de Valorant, no estilo dos "-dle".
   - Depois o time disputa um Champions simulado com 16 times: 4 grupos (GSL, MD3), chaveamento com quartas/semi em MD3 e final em MD5. Todas as partidas são simuladas round a round, inclusive as dos outros times.
 - **Adivinhe o Pro** ✅ — adivinhe o pro-player do dia (o mesmo pra todo mundo na data). Cada palpite compara país, região, função, time, agente, ano de estreia e títulos: verde = igual, amarelo = parcial, vermelho = diferente, setas nos números. Tem modo treino com jogador aleatório.
   - O jogador do dia sai de quem tem pelo menos duas temporadas na base.
+  - Time e Região são os de hoje, lidos do perfil de cada jogador no vlr.gg (`src/data/current.json`). Só mudam quando os perfis são baixados de novo (`npm run data:players`).
 - Habilidade, Falas, Emoji — em breve.
 
 ## Rodando
@@ -28,6 +29,7 @@ Champions de 2021 a 2026.
 ```bash
 npm run data           # regera usando o cache local (scripts/.cache)
 npm run data:refresh   # baixa as páginas de novo (~1,5 s entre requisições)
+npm run data:players   # baixa de novo só os perfis dos jogadores, pra atualizar o time atual (~10 min)
 ```
 
 - **Elenco**: os 5 jogadores com mais rounds pelo time naquele ano (Masters + Champions somados).

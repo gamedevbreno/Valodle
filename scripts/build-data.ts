@@ -3,16 +3,18 @@
  *
  *   node scripts/build-data.ts            (usa o cache em scripts/.cache)
  *   node scripts/build-data.ts --refresh  (baixa tudo de novo)
+ *   node scripts/build-data.ts --refresh-players  (baixa de novo só os perfis, pra atualizar o time atual)
  *
  * Por evento são lidas 3 páginas: stats dos jogadores, times (elencos dos
  * playoffs) e partidas (para achar o campeão). As respostas ficam em cache e
  * há um intervalo entre requisições para não sobrecarregar o site.
  *
- * O que vem do vlr.gg: elencos, agentes, rounds, rating e ACS.
+ * O que vem do vlr.gg: elencos, agentes, rounds, rating e ACS; e, do perfil de
+ * cada jogador, a foto e o time atual (src/data/current.json).
  * O que é calculado aqui: função (pelos agentes) e rating 0–100.
  * O que é manual: cores e nomes curtos (scripts/data/overrides.json) e IGLs com fonte (scripts/data/igls.json).
  */
-import { mkdirSync, readFileSync, writeFileSync, existsSync } from 'node:fs'
+import { mkdirSync, readFileSync, writeFileSync, existsSync, statSync } from 'node:fs'
 import { dirname, join } from 'node:path'
 import { fileURLToPath } from 'node:url'
 import sharp from 'sharp'
@@ -20,10 +22,12 @@ import sharp from 'sharp'
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..')
 const CACHE = join(ROOT, 'scripts', '.cache')
 const OUT = join(ROOT, 'src', 'data', 'teams.json')
+const OUT_CURRENT = join(ROOT, 'src', 'data', 'current.json')
 const OVERRIDES = join(ROOT, 'scripts', 'data', 'overrides.json')
 const IGLS = join(ROOT, 'scripts', 'data', 'igls.json')
 const REFRESH = process.argv.includes('--refresh')
 const NO_IMAGES = process.argv.includes('--no-images')
+const REFRESH_PLAYERS = REFRESH || process.argv.includes('--refresh-players')
 const DELAY_MS = 1500
 const UA = 'valodle-data-script/0.1'
 
@@ -79,9 +83,11 @@ const COUNTRY_REGION: Record<string, Region> = {
 let lastFetch = 0
 const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms))
 
-async function get(url: string): Promise<string> {
-  const file = join(CACHE, url.replace(/^https?:\/\//, '').replace(/[^a-z0-9]+/gi, '_') + '.html')
-  if (!REFRESH && existsSync(file)) return readFileSync(file, 'utf8')
+const cacheFile = (url: string) => join(CACHE, url.replace(/^https?:\/\//, '').replace(/[^a-z0-9]+/gi, '_') + '.html')
+
+async function get(url: string, refresh = REFRESH): Promise<string> {
+  const file = cacheFile(url)
+  if (!refresh && existsSync(file)) return readFileSync(file, 'utf8')
   const wait = lastFetch + DELAY_MS - Date.now()
   if (wait > 0) await sleep(wait)
   lastFetch = Date.now()
@@ -147,6 +153,28 @@ function parseEventTeams(html: string): EventTeam[] {
 }
 
 /** Foto do jogador na página dele (só imagens do CDN; o placeholder é ignorado). */
+type TeamStatus = 'inativo' | 'técnico'
+
+/**
+ * Time atual pelo "Current Teams" do perfil; null se ele está sem time.
+ * Se tiver mais de um, vale o time em que ele joga, depois o em que está inativo, por último o em que é técnico.
+ */
+function parseCurrentTeam(html: string): { name: string; logo?: string; status?: TeamStatus } | null {
+  const a = html.indexOf('Current Teams')
+  if (a < 0) return null
+  const end = html.indexOf('<h2', a)
+  const block = html.slice(a, end < 0 ? undefined : end)
+  const items = [...block.matchAll(/<a class="wf-module-item[\s\S]*?<\/a>/g)].flatMap(([item]) => {
+    const name = item.match(/font-weight: 500;">\s*([^<]+?)\s*<\/div>/)?.[1]
+    if (!name) return []
+    const logo = item.match(/<img src="([^"]+)"/)?.[1].trim()
+    const status: TeamStatus | undefined = /coach/i.test(item) ? 'técnico' : /Inactive from/i.test(item) ? 'inativo' : undefined
+    return [{ name: decode(name), ...(logo?.includes('owcdn.net') ? { logo } : {}), ...(status ? { status } : {}) }]
+  })
+  const rank = (s?: TeamStatus) => (s === undefined ? 0 : s === 'inativo' ? 1 : 2)
+  return items.sort((x, y) => rank(x.status) - rank(y.status))[0] ?? null
+}
+
 function parsePlayerPhoto(html: string): string | undefined {
   const i = html.indexOf('wf-avatar mod-player')
   if (i < 0) return undefined
@@ -490,6 +518,46 @@ async function main() {
   }).sort((a, b) => a.year - b.year || a.team.localeCompare(b.team))
 
   writeFileSync(OUT, JSON.stringify(teams, null, 1) + '\n')
+
+  // ── Time atual de cada jogador, lido do perfil no vlr.gg ──
+  {
+    const norm = (s: string) => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]/g, '')
+    // nome do vlr.gg ou nome curto -> time mais recente com esse nome na base
+    const known = new Map<string, (typeof teams)[number]>()
+    for (const t of teams) {
+      const raw = built.find((b) => b.ty.key === t.id)!.ty.name
+      for (const n of [raw, t.team]) known.set(norm(n), t)
+    }
+    for (const [raw, meta] of Object.entries(ov.teams)) {
+      const t = known.get(norm(meta.rename ?? raw))
+      if (t) known.set(norm(raw), t)
+    }
+    const ids = [...new Set(teams.flatMap((t) => t.players.map((p) => p.id)))]
+    console.log(`\n▸ Time atual de ${ids.length} jogadores`)
+    const players: Record<string, { team: string; region?: Region; logo?: string; status?: TeamStatus } | null> = {}
+    let oldest = Date.now()
+    for (const id of ids) {
+      const url = `https://www.vlr.gg/player/${id}`
+      try {
+        const cur = parseCurrentTeam(await get(url, REFRESH_PLAYERS))
+        oldest = Math.min(oldest, statSync(cacheFile(url)).mtimeMs)
+        if (!cur) { players[id] = null; continue }
+        const match = known.get(norm(cur.name))
+        let logo = match?.logo
+        if (!logo && cur.logo) {
+          const rel = `img/teams/${cur.logo.split('/').pop()!.replace(/\.\w+$/, '')}.webp`
+          if (existsSync(join(ROOT, 'public', rel)) || (!NO_IMAGES && (await saveThumb(cur.logo, join(ROOT, 'public', rel), 'logo')))) logo = rel
+        }
+        players[id] = { team: match?.team ?? cur.name, ...(match ? { region: match.region } : {}), ...(logo ? { logo } : {}), ...(cur.status ? { status: cur.status } : {}) }
+      } catch (e) {
+        warnings.push(`time atual do jogador ${id}: ${(e as Error).message}`)
+      }
+    }
+    const updated = new Date(oldest).toISOString().slice(0, 10)
+    writeFileSync(OUT_CURRENT, JSON.stringify({ updated, players }, null, 1) + '\n')
+    const withTeam = Object.values(players).filter(Boolean).length
+    console.log(`✔ ${withTeam} com time, ${ids.length - withTeam} sem time (perfis de ${updated}) em ${OUT_CURRENT}`)
+  }
   console.log(`\n✔ ${teams.length} times-temporada gravados em ${OUT}`)
   if (warnings.length) {
     console.log(`\n⚠ ${warnings.length} avisos:`)

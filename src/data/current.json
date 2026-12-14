@@ -1,0 +1,1203 @@
+{
+ "updated": "2026-12-12",
+ "players": {
+  "4": {
+   "team": "T1",
+   "region": "Pacific",
+   "logo": "img/teams/62fe0b8f6b084.webp"
+  },
+  "9": {
+   "team": "T1",
+   "region": "Pacific",
+   "logo": "img/teams/62fe0b8f6b084.webp"
+  },
+  "10": null,
+  "11": {
+   "team": "BRATAN MIX",
+   "logo": "img/teams/693491eb49246.webp"
+  },
+  "19": null,
+  "45": null,
+  "46": null,
+  "47": null,
+  "57": null,
+  "65": {
+   "team": "Shopify Rebellion Black",
+   "logo": "img/teams/679314c8ac387.webp",
+   "status": "técnico"
+  },
+  "92": null,
+  "93": null,
+  "97": null,
+  "98": null,
+  "99": null,
+  "101": null,
+  "109": {
+   "team": "Fnatic",
+   "region": "EMEA",
+   "logo": "img/teams/62a40cc2b5e29.webp",
+   "status": "técnico"
+  },
+  "114": null,
+  "252": null,
+  "261": null,
+  "263": {
+   "team": "Masterclass",
+   "logo": "img/teams/6af13eb45e344.webp"
+  },
+  "292": {
+   "team": "KlanNaLan"
+  },
+  "309": {
+   "team": "BRATAN MIX",
+   "logo": "img/teams/693491eb49246.webp"
+  },
+  "312": {
+   "team": "Passion",
+   "logo": "img/teams/6aed2bdb2f124.webp"
+  },
+  "320": null,
+  "339": null,
+  "384": null,
+  "424": {
+   "team": "REJECT",
+   "logo": "img/teams/62a4139de7f7e.webp"
+  },
+  "438": {
+   "team": "Gentle Mates",
+   "region": "EMEA",
+   "logo": "img/teams/6670153fa9120.webp"
+  },
+  "448": null,
+  "454": null,
+  "457": {
+   "team": "Team Liquid",
+   "region": "EMEA",
+   "logo": "img/teams/640c381f0603f.webp",
+   "status": "inativo"
+  },
+  "458": {
+   "team": "Team Vitality",
+   "region": "EMEA",
+   "logo": "img/teams/6466d79e1ed40.webp"
+  },
+  "471": null,
+  "473": null,
+  "474": {
+   "team": "DRX",
+   "region": "Pacific",
+   "logo": "img/teams/6a353ee73ab25.webp",
+   "status": "técnico"
+  },
+  "485": {
+   "team": "T1",
+   "region": "Pacific",
+   "logo": "img/teams/62fe0b8f6b084.webp"
+  },
+  "488": {
+   "team": "Nongshim RedForce",
+   "region": "Pacific",
+   "logo": "img/teams/6399bb707aacb.webp"
+  },
+  "562": null,
+  "565": {
+   "team": "Mandatory",
+   "logo": "img/teams/695c961fbab82.webp"
+  },
+  "568": null,
+  "569": {
+   "team": "FOKIN"
+  },
+  "573": null,
+  "601": {
+   "team": "100 Thieves",
+   "region": "Americas",
+   "logo": "img/teams/603c00d5c5a08.webp"
+  },
+  "604": null,
+  "612": {
+   "team": "NRG",
+   "region": "Americas",
+   "logo": "img/teams/6610f026c1a9e.webp",
+   "status": "técnico"
+  },
+  "619": null,
+  "651": {
+   "team": "2Game Esports",
+   "logo": "img/teams/67725c368d524.webp"
+  },
+  "659": {
+   "team": "T1",
+   "region": "Pacific",
+   "logo": "img/teams/62fe0b8f6b084.webp",
+   "status": "técnico"
+  },
+  "681": null,
+  "683": null,
+  "725": null,
+  "727": null,
+  "729": {
+   "team": "Sentinels",
+   "region": "Americas",
+   "logo": "img/teams/62875027c8e06.webp"
+  },
+  "733": {
+   "team": "Oafs",
+   "logo": "img/teams/6aefe353142fe.webp"
+  },
+  "754": {
+   "team": "Wildcard",
+   "logo": "img/teams/6afb9b586bdab.webp"
+  },
+  "771": null,
+  "772": null,
+  "773": {
+   "team": "DetonatioN FocusMe",
+   "logo": "img/teams/63972e548cdc9.webp"
+  },
+  "783": null,
+  "796": {
+   "team": "NRG",
+   "region": "Americas",
+   "logo": "img/teams/6610f026c1a9e.webp"
+  },
+  "804": {
+   "team": "T1",
+   "region": "Pacific",
+   "logo": "img/teams/62fe0b8f6b084.webp"
+  },
+  "817": {
+   "team": "Masterclass",
+   "logo": "img/teams/6af13eb45e344.webp",
+   "status": "técnico"
+  },
+  "824": null,
+  "864": null,
+  "872": {
+   "team": "Rex Regum Qeon",
+   "region": "Pacific",
+   "logo": "img/teams/629f17f51e7a3.webp"
+  },
+  "881": {
+   "team": "Masterclass",
+   "logo": "img/teams/6af13eb45e344.webp"
+  },
+  "882": null,
+  "937": {
+   "team": "MIBR GC",
+   "logo": "img/teams/632be7626d6d9.webp",
+   "status": "técnico"
+  },
+  "938": null,
+  "950": null,
+  "985": null,
+  "993": {
+   "team": "LFT"
+  },
+  "999": null,
+  "1000": null,
+  "1002": null,
+  "1003": {
+   "team": "Murash Gaming",
+   "logo": "img/teams/697f337f890f1.webp",
+   "status": "técnico"
+  },
+  "1026": null,
+  "1046": null,
+  "1129": null,
+  "1139": null,
+  "1144": {
+   "team": "Aurora Gaming",
+   "logo": "img/teams/6af4cc31af5f5.webp"
+  },
+  "1162": {
+   "team": "SIGN Esports",
+   "logo": "img/teams/69adf8ca7becf.webp"
+  },
+  "1219": null,
+  "1221": null,
+  "1265": {
+   "team": "Sentinels",
+   "region": "Americas",
+   "logo": "img/teams/62875027c8e06.webp"
+  },
+  "1291": null,
+  "1294": {
+   "team": "Arashi",
+   "logo": "img/teams/6a14f3716a980.webp"
+  },
+  "1311": {
+   "team": "9z Globant",
+   "logo": "img/teams/65e447b0c2415.webp"
+  },
+  "1369": {
+   "team": "BRATAN MIX",
+   "logo": "img/teams/693491eb49246.webp"
+  },
+  "1380": null,
+  "1395": {
+   "team": "LFT"
+  },
+  "1411": null,
+  "1427": {
+   "team": "LNG Esports",
+   "logo": "img/teams/6542104d019ca.webp"
+  },
+  "1428": {
+   "team": "Karmine Corp",
+   "region": "EMEA",
+   "logo": "img/teams/627403a0d9e48.webp",
+   "status": "inativo"
+  },
+  "1430": {
+   "team": "GAM Esports",
+   "logo": "img/teams/6adaf5876b455.webp"
+  },
+  "1457": {
+   "team": "UK Warriors"
+  },
+  "1475": {
+   "team": "UCAM Esports Club",
+   "logo": "img/teams/5f7f77ef1e2f0.webp"
+  },
+  "1507": {
+   "team": "R8 Esports",
+   "logo": "img/teams/65cfb387a8a30.webp"
+  },
+  "1533": {
+   "team": "Cloud9",
+   "region": "Americas",
+   "logo": "img/teams/628addcbd509e.webp"
+  },
+  "1565": null,
+  "1566": {
+   "team": "2Game Esports",
+   "logo": "img/teams/67725c368d524.webp"
+  },
+  "1567": null,
+  "1575": {
+   "team": "Fluxo W7M",
+   "logo": "img/teams/6a76a37807aad.webp"
+  },
+  "1576": null,
+  "1578": {
+   "team": "NEO Esports",
+   "logo": "img/teams/66a1c3361f1a9.webp"
+  },
+  "1585": null,
+  "1595": null,
+  "1607": null,
+  "1684": null,
+  "1711": null,
+  "1743": null,
+  "1818": {
+   "team": "Yellow Dragon Gaming",
+   "logo": "img/teams/6afd0bad47358.webp"
+  },
+  "1916": null,
+  "1952": null,
+  "1970": null,
+  "2107": {
+   "team": "Liberty",
+   "region": "Americas"
+  },
+  "2134": null,
+  "2168": {
+   "team": "Aurora Gaming",
+   "logo": "img/teams/6af4cc31af5f5.webp"
+  },
+  "2170": null,
+  "2172": {
+   "team": "Sentinels",
+   "region": "Americas",
+   "logo": "img/teams/62875027c8e06.webp"
+  },
+  "2173": {
+   "team": "Gentle Mates",
+   "region": "EMEA",
+   "logo": "img/teams/6670153fa9120.webp"
+  },
+  "2333": {
+   "team": "KADILIMAN",
+   "logo": "img/teams/690078c9eed68.webp"
+  },
+  "2334": null,
+  "2335": null,
+  "2348": null,
+  "2408": {
+   "team": "Fluxo W7M",
+   "logo": "img/teams/6a76a37807aad.webp"
+  },
+  "2442": null,
+  "2452": null,
+  "2462": {
+   "team": "EL LEGADO"
+  },
+  "2468": null,
+  "2489": null,
+  "2567": {
+   "team": "Team Solid",
+   "logo": "img/teams/689d0fc04ad22.webp"
+  },
+  "2610": null,
+  "2625": {
+   "team": "Enterprise Esports",
+   "logo": "img/teams/68643d0b1c72b.webp"
+  },
+  "2670": null,
+  "2679": null,
+  "2690": {
+   "team": "Joblife",
+   "logo": "img/teams/63a944e6cbe49.webp"
+  },
+  "2764": null,
+  "2858": {
+   "team": "Karmine Corp",
+   "region": "EMEA",
+   "logo": "img/teams/627403a0d9e48.webp"
+  },
+  "2894": {
+   "team": "BRATAN MIX",
+   "logo": "img/teams/693491eb49246.webp"
+  },
+  "3017": {
+   "team": "Trace Esports",
+   "region": "China",
+   "logo": "img/teams/6433a2cc3ae72.webp"
+  },
+  "3021": {
+   "team": "Unsettled Resentment",
+   "logo": "img/teams/6a97403ff4238.webp",
+   "status": "técnico"
+  },
+  "3024": null,
+  "3028": {
+   "team": "Dragon Ranger Gaming",
+   "region": "Pacific",
+   "logo": "img/teams/642233fc01f26.webp"
+  },
+  "3045": {
+   "team": "Trace Esports",
+   "region": "China",
+   "logo": "img/teams/6433a2cc3ae72.webp"
+  },
+  "3070": null,
+  "3157": {
+   "team": "2Game Esports",
+   "logo": "img/teams/67725c368d524.webp",
+   "status": "técnico"
+  },
+  "3342": {
+   "team": "GODX"
+  },
+  "3401": {
+   "team": "Sharper Esports",
+   "logo": "img/teams/698dc40a29cda.webp"
+  },
+  "3519": {
+   "team": "JD Gaming",
+   "region": "China",
+   "logo": "img/teams/64f9825408326.webp"
+  },
+  "3520": {
+   "team": "Xi Lai Gaming",
+   "region": "Pacific",
+   "logo": "img/teams/671742f863b9b.webp"
+  },
+  "3582": null,
+  "3604": null,
+  "3672": null,
+  "3722": {
+   "team": "Any Questions Gaming",
+   "logo": "img/teams/68ecda499e5e2.webp"
+  },
+  "3741": null,
+  "3826": {
+   "team": "ShindeN",
+   "logo": "img/teams/6748dec4df18c.webp"
+  },
+  "3828": {
+   "team": "9z Globant",
+   "logo": "img/teams/65e447b0c2415.webp"
+  },
+  "3880": {
+   "team": "100 Thieves",
+   "region": "Americas",
+   "logo": "img/teams/603c00d5c5a08.webp"
+  },
+  "3885": {
+   "team": "Fnatic",
+   "region": "EMEA",
+   "logo": "img/teams/62a40cc2b5e29.webp"
+  },
+  "3977": {
+   "team": "FULL SENSE",
+   "region": "Pacific",
+   "logo": "img/teams/6537a7954d915.webp",
+   "status": "técnico"
+  },
+  "3980": {
+   "team": "Winthrop University",
+   "logo": "img/teams/636c2f2592313.webp"
+  },
+  "3993": {
+   "team": "Team Vitality",
+   "region": "EMEA",
+   "logo": "img/teams/6466d79e1ed40.webp"
+  },
+  "4004": {
+   "team": "NRG",
+   "region": "Americas",
+   "logo": "img/teams/6610f026c1a9e.webp"
+  },
+  "4056": null,
+  "4147": {
+   "team": "100 Thieves",
+   "region": "Americas",
+   "logo": "img/teams/603c00d5c5a08.webp"
+  },
+  "4164": {
+   "team": "Masterclass",
+   "logo": "img/teams/6af13eb45e344.webp"
+  },
+  "4181": {
+   "team": "Fnatic",
+   "region": "EMEA",
+   "logo": "img/teams/62a40cc2b5e29.webp"
+  },
+  "4321": null,
+  "4375": null,
+  "4376": null,
+  "4377": null,
+  "4378": null,
+  "4382": null,
+  "4428": {
+   "team": "Nongshim RedForce",
+   "region": "Pacific",
+   "logo": "img/teams/6399bb707aacb.webp"
+  },
+  "4462": {
+   "team": "Gen.G",
+   "region": "Pacific",
+   "logo": "img/teams/6970c986eddc6.webp"
+  },
+  "4545": null,
+  "4558": null,
+  "4559": {
+   "team": "DetonatioN FocusMe",
+   "logo": "img/teams/63972e548cdc9.webp"
+  },
+  "4560": {
+   "team": "Dplus Esports",
+   "logo": "img/teams/63bbe4f904433.webp",
+   "status": "técnico"
+  },
+  "4562": {
+   "team": "Gen.G",
+   "region": "Pacific",
+   "logo": "img/teams/6970c986eddc6.webp",
+   "status": "técnico"
+  },
+  "4581": null,
+  "4663": {
+   "team": "FENNEL",
+   "logo": "img/teams/60d3986152cd4.webp"
+  },
+  "4678": null,
+  "4705": {
+   "team": "Dragon Ranger Gaming",
+   "region": "Pacific",
+   "logo": "img/teams/642233fc01f26.webp"
+  },
+  "4712": {
+   "team": "Weibo Gaming",
+   "logo": "img/teams/62232bd14e5d7.webp"
+  },
+  "4720": null,
+  "4742": {
+   "team": "Bilibili Gaming",
+   "region": "China",
+   "logo": "img/teams/63f25d72216c1.webp"
+  },
+  "4770": {
+   "team": "Trace Esports",
+   "region": "China",
+   "logo": "img/teams/6433a2cc3ae72.webp"
+  },
+  "4774": {
+   "team": "Bilibili Gaming",
+   "region": "China",
+   "logo": "img/teams/63f25d72216c1.webp"
+  },
+  "4866": null,
+  "4871": {
+   "team": "Rex Regum Qeon",
+   "region": "Pacific",
+   "logo": "img/teams/629f17f51e7a3.webp"
+  },
+  "4874": null,
+  "4880": {
+   "team": "A Team",
+   "logo": "img/teams/6a70722c7c24b.webp"
+  },
+  "4885": {
+   "team": "Bilibili Gaming",
+   "region": "China",
+   "logo": "img/teams/63f25d72216c1.webp"
+  },
+  "5022": {
+   "team": "Aurora Gaming",
+   "logo": "img/teams/6af4cc31af5f5.webp"
+  },
+  "5129": null,
+  "5132": {
+   "team": "NRG",
+   "region": "Americas",
+   "logo": "img/teams/6610f026c1a9e.webp"
+  },
+  "5244": null,
+  "5283": null,
+  "5395": {
+   "team": "LOUD",
+   "region": "Americas",
+   "logo": "img/teams/62bbec8dc1b9f.webp"
+  },
+  "5550": null,
+  "5554": {
+   "team": "Team Vitality",
+   "region": "EMEA",
+   "logo": "img/teams/6466d79e1ed40.webp"
+  },
+  "5565": {
+   "team": "BBL Esports",
+   "region": "EMEA",
+   "logo": "img/teams/65b8ccef5e273.webp"
+  },
+  "5568": {
+   "team": "Eternal Fire",
+   "logo": "img/teams/6628980dcdaea.webp"
+  },
+  "5654": {
+   "team": "Karmine Corp",
+   "region": "EMEA",
+   "logo": "img/teams/627403a0d9e48.webp"
+  },
+  "5796": {
+   "team": "FULL SENSE",
+   "region": "Pacific",
+   "logo": "img/teams/6537a7954d915.webp"
+  },
+  "5957": {
+   "team": "LOUD",
+   "region": "Americas",
+   "logo": "img/teams/62bbec8dc1b9f.webp"
+  },
+  "6022": null,
+  "6193": {
+   "team": "Team Solid",
+   "logo": "img/teams/689d0fc04ad22.webp"
+  },
+  "6510": null,
+  "6582": {
+   "team": "Wildcard",
+   "logo": "img/teams/6afb9b586bdab.webp"
+  },
+  "6668": {
+   "team": "Crazy Raccoon",
+   "region": "Pacific",
+   "logo": "img/teams/654cc95339f53.webp"
+  },
+  "6674": null,
+  "6723": {
+   "team": "GODX"
+  },
+  "6959": {
+   "team": "UCAM Esports Club",
+   "logo": "img/teams/5f7f77ef1e2f0.webp"
+  },
+  "7045": null,
+  "7135": null,
+  "7378": {
+   "team": "All Gamers",
+   "region": "China",
+   "logo": "img/teams/6549c2b905061.webp"
+  },
+  "7426": {
+   "team": "Any Questions Gaming",
+   "logo": "img/teams/68ecda499e5e2.webp"
+  },
+  "7603": {
+   "team": "MIBR",
+   "region": "Americas",
+   "logo": "img/teams/632be7626d6d9.webp",
+   "status": "inativo"
+  },
+  "7716": null,
+  "7718": null,
+  "7754": null,
+  "7841": null,
+  "7849": {
+   "team": "TYLOO",
+   "region": "China",
+   "logo": "img/teams/63eb60fb08390.webp"
+  },
+  "7857": {
+   "team": "JD Gaming",
+   "region": "China",
+   "logo": "img/teams/64f9825408326.webp"
+  },
+  "7870": null,
+  "7871": {
+   "team": "ENVY",
+   "region": "Americas",
+   "logo": "img/teams/5f3ca822464a3.webp"
+  },
+  "7873": {
+   "team": "G2 Esports",
+   "region": "Americas",
+   "logo": "img/teams/633822848a741.webp"
+  },
+  "7888": null,
+  "8041": {
+   "team": "Fire Flux Esports",
+   "logo": "img/teams/68e6e1bcca45d.webp"
+  },
+  "8044": null,
+  "8286": {
+   "team": "Cloud9",
+   "region": "Americas",
+   "logo": "img/teams/628addcbd509e.webp"
+  },
+  "8369": {
+   "team": "FUT Esports",
+   "region": "EMEA",
+   "logo": "img/teams/632be9976b8fe.webp"
+  },
+  "8402": {
+   "team": "Wildcard",
+   "logo": "img/teams/6afb9b586bdab.webp"
+  },
+  "8447": {
+   "team": "KRÜ Esports",
+   "region": "Americas",
+   "logo": "img/teams/63976677069e1.webp"
+  },
+  "8480": {
+   "team": "FUT Esports",
+   "region": "EMEA",
+   "logo": "img/teams/632be9976b8fe.webp"
+  },
+  "8497": {
+   "team": "Rex Regum Qeon",
+   "region": "Pacific",
+   "logo": "img/teams/629f17f51e7a3.webp"
+  },
+  "8504": {
+   "team": "Paper Rex",
+   "region": "Pacific",
+   "logo": "img/teams/62bbeba74d5cb.webp"
+  },
+  "8549": {
+   "team": "G2 Esports",
+   "region": "Americas",
+   "logo": "img/teams/633822848a741.webp"
+  },
+  "8673": null,
+  "8872": {
+   "team": "Fluxo W7M",
+   "logo": "img/teams/6a76a37807aad.webp"
+  },
+  "8873": null,
+  "9196": {
+   "team": "Gen.G",
+   "region": "Pacific",
+   "logo": "img/teams/6970c986eddc6.webp"
+  },
+  "9554": {
+   "team": "Fnatic",
+   "region": "EMEA",
+   "logo": "img/teams/62a40cc2b5e29.webp"
+  },
+  "9780": {
+   "team": "Team Vitality",
+   "region": "EMEA",
+   "logo": "img/teams/6466d79e1ed40.webp"
+  },
+  "9800": null,
+  "9801": {
+   "team": "Paper Rex",
+   "region": "Pacific",
+   "logo": "img/teams/62bbeba74d5cb.webp"
+  },
+  "9802": null,
+  "9803": {
+   "team": "Xi Lai Gaming",
+   "region": "Pacific",
+   "logo": "img/teams/671742f863b9b.webp"
+  },
+  "9810": {
+   "team": "Gentle Mates",
+   "region": "EMEA",
+   "logo": "img/teams/6670153fa9120.webp"
+  },
+  "10125": null,
+  "10160": {
+   "team": "Trigon Titans",
+   "logo": "img/teams/6afa21f3b97d6.webp"
+  },
+  "10307": {
+   "team": "Fnatic",
+   "region": "EMEA",
+   "logo": "img/teams/62a40cc2b5e29.webp"
+  },
+  "10486": {
+   "team": "Hyper Tide Gaming"
+  },
+  "10557": null,
+  "10698": {
+   "team": "Bilibili Gaming",
+   "region": "China",
+   "logo": "img/teams/63f25d72216c1.webp"
+  },
+  "10703": null,
+  "10782": null,
+  "10816": null,
+  "10885": {
+   "team": "LOUD",
+   "region": "Americas",
+   "logo": "img/teams/62bbec8dc1b9f.webp"
+  },
+  "10971": {
+   "team": "Team Heretics",
+   "region": "EMEA",
+   "logo": "img/teams/637b755224c12.webp"
+  },
+  "11118": {
+   "team": "NRG",
+   "region": "Americas",
+   "logo": "img/teams/6610f026c1a9e.webp"
+  },
+  "11134": null,
+  "11218": {
+   "team": "JD Gaming",
+   "region": "China",
+   "logo": "img/teams/64f9825408326.webp"
+  },
+  "11225": {
+   "team": "NRG",
+   "region": "Americas",
+   "logo": "img/teams/6610f026c1a9e.webp"
+  },
+  "11332": {
+   "team": "FULL SENSE",
+   "region": "Pacific",
+   "logo": "img/teams/6537a7954d915.webp"
+  },
+  "11494": {
+   "team": "Sentinels",
+   "region": "Americas",
+   "logo": "img/teams/62875027c8e06.webp"
+  },
+  "11524": {
+   "team": "Trace Esports",
+   "region": "China",
+   "logo": "img/teams/6433a2cc3ae72.webp"
+  },
+  "11527": {
+   "team": "Xi Lai Gaming",
+   "region": "Pacific",
+   "logo": "img/teams/671742f863b9b.webp",
+   "status": "inativo"
+  },
+  "11600": {
+   "team": "VARREL",
+   "logo": "img/teams/6b097b6d04016.webp"
+  },
+  "12365": {
+   "team": "FunPlus Phoenix",
+   "region": "China",
+   "logo": "img/teams/5feab33100c1d.webp"
+  },
+  "12793": {
+   "team": "Fire Flux Esports",
+   "logo": "img/teams/68e6e1bcca45d.webp"
+  },
+  "12795": {
+   "team": "Fire Flux Esports",
+   "logo": "img/teams/68e6e1bcca45d.webp"
+  },
+  "13039": {
+   "team": "QT DIG∞",
+   "logo": "img/teams/67f4e2e7b3802.webp"
+  },
+  "13744": {
+   "team": "Paper Rex",
+   "region": "Pacific",
+   "logo": "img/teams/62bbeba74d5cb.webp"
+  },
+  "13768": {
+   "team": "Any Questions Gaming",
+   "logo": "img/teams/68ecda499e5e2.webp"
+  },
+  "13784": {
+   "team": "FULL SENSE",
+   "region": "Pacific",
+   "logo": "img/teams/6537a7954d915.webp"
+  },
+  "13788": {
+   "team": "FULL SENSE",
+   "region": "Pacific",
+   "logo": "img/teams/6537a7954d915.webp"
+  },
+  "14125": {
+   "team": "All Gamers",
+   "region": "China",
+   "logo": "img/teams/6549c2b905061.webp"
+  },
+  "14431": {
+   "team": "A Team",
+   "logo": "img/teams/6a70722c7c24b.webp"
+  },
+  "14669": null,
+  "14681": {
+   "team": "Team Liquid",
+   "region": "EMEA",
+   "logo": "img/teams/640c381f0603f.webp"
+  },
+  "15500": {
+   "team": "G2 Esports",
+   "region": "Americas",
+   "logo": "img/teams/633822848a741.webp"
+  },
+  "15559": {
+   "team": "Trace Esports",
+   "region": "China",
+   "logo": "img/teams/6433a2cc3ae72.webp"
+  },
+  "15735": {
+   "team": "Eternal Fire",
+   "logo": "img/teams/6628980dcdaea.webp"
+  },
+  "16215": {
+   "team": "Karmine Corp",
+   "region": "EMEA",
+   "logo": "img/teams/627403a0d9e48.webp"
+  },
+  "17086": {
+   "team": "Paper Rex",
+   "region": "Pacific",
+   "logo": "img/teams/62bbeba74d5cb.webp"
+  },
+  "18350": {
+   "team": "Mandatory",
+   "logo": "img/teams/695c961fbab82.webp"
+  },
+  "18400": {
+   "team": "Eintracht Frankfurt",
+   "logo": "img/teams/659d1013d5cf5.webp"
+  },
+  "19530": {
+   "team": "Dragon Ranger Gaming",
+   "region": "Pacific",
+   "logo": "img/teams/642233fc01f26.webp"
+  },
+  "19691": {
+   "team": "Formulation Gaming",
+   "logo": "img/teams/6583ce375398a.webp"
+  },
+  "20140": {
+   "team": "100 Thieves",
+   "region": "Americas",
+   "logo": "img/teams/603c00d5c5a08.webp"
+  },
+  "20144": {
+   "team": "Karmine Corp",
+   "region": "EMEA",
+   "logo": "img/teams/627403a0d9e48.webp"
+  },
+  "20240": {
+   "team": "2Game Esports",
+   "logo": "img/teams/67725c368d524.webp"
+  },
+  "21216": {
+   "team": "All Gamers",
+   "region": "China",
+   "logo": "img/teams/6549c2b905061.webp"
+  },
+  "21251": {
+   "team": "Leviatán",
+   "region": "Americas",
+   "logo": "img/teams/61b8888cc3860.webp"
+  },
+  "21328": {
+   "team": "FUT Esports",
+   "region": "EMEA",
+   "logo": "img/teams/632be9976b8fe.webp"
+  },
+  "21610": {
+   "team": "Mandatory",
+   "logo": "img/teams/695c961fbab82.webp"
+  },
+  "21659": {
+   "team": "G2 Esports",
+   "region": "Americas",
+   "logo": "img/teams/633822848a741.webp"
+  },
+  "21661": {
+   "team": "Leviatán",
+   "region": "Americas",
+   "logo": "img/teams/61b8888cc3860.webp"
+  },
+  "21668": {
+   "team": "MIBR",
+   "region": "Americas",
+   "logo": "img/teams/632be7626d6d9.webp",
+   "status": "inativo"
+  },
+  "22047": null,
+  "23062": {
+   "team": "Xipto Esports",
+   "logo": "img/teams/67742094e5e85.webp"
+  },
+  "23169": {
+   "team": "Fnatic",
+   "region": "EMEA",
+   "logo": "img/teams/62a40cc2b5e29.webp"
+  },
+  "23365": {
+   "team": "Enterprise Esports",
+   "logo": "img/teams/68643d0b1c72b.webp"
+  },
+  "24007": {
+   "team": "EL LEGADO"
+  },
+  "24308": {
+   "team": "Xi Lai Gaming",
+   "region": "Pacific",
+   "logo": "img/teams/671742f863b9b.webp"
+  },
+  "24344": {
+   "team": "BBL Esports",
+   "region": "EMEA",
+   "logo": "img/teams/65b8ccef5e273.webp"
+  },
+  "24895": {
+   "team": "Rex Regum Qeon",
+   "region": "Pacific",
+   "logo": "img/teams/629f17f51e7a3.webp"
+  },
+  "25017": {
+   "team": "VARREL",
+   "logo": "img/teams/6b097b6d04016.webp"
+  },
+  "25255": {
+   "team": "Paper Rex",
+   "region": "Pacific",
+   "logo": "img/teams/62bbeba74d5cb.webp"
+  },
+  "25494": {
+   "team": "All Gamers",
+   "region": "China",
+   "logo": "img/teams/6549c2b905061.webp"
+  },
+  "25949": {
+   "team": "Xunjing Esports"
+  },
+  "26171": null,
+  "27254": {
+   "team": "FULL SENSE",
+   "region": "Pacific",
+   "logo": "img/teams/6537a7954d915.webp"
+  },
+  "28400": {
+   "team": "G2 Esports",
+   "region": "Americas",
+   "logo": "img/teams/633822848a741.webp"
+  },
+  "28716": {
+   "team": "Leviatán",
+   "region": "Americas",
+   "logo": "img/teams/61b8888cc3860.webp"
+  },
+  "29242": {
+   "team": "Leviatán",
+   "region": "Americas",
+   "logo": "img/teams/61b8888cc3860.webp"
+  },
+  "29243": {
+   "team": "Leviatán",
+   "region": "Americas",
+   "logo": "img/teams/61b8888cc3860.webp"
+  },
+  "29833": {
+   "team": "T1",
+   "region": "Pacific",
+   "logo": "img/teams/62fe0b8f6b084.webp"
+  },
+  "29867": null,
+  "29873": {
+   "team": "Team Heretics",
+   "region": "EMEA",
+   "logo": "img/teams/637b755224c12.webp"
+  },
+  "29893": {
+   "team": "100 Thieves",
+   "region": "Americas",
+   "logo": "img/teams/603c00d5c5a08.webp"
+  },
+  "31207": null,
+  "31305": {
+   "team": "BBL Esports",
+   "region": "EMEA",
+   "logo": "img/teams/65b8ccef5e273.webp"
+  },
+  "31753": {
+   "team": "Dragon Ranger Gaming",
+   "region": "Pacific",
+   "logo": "img/teams/642233fc01f26.webp"
+  },
+  "31827": {
+   "team": "Gen.G",
+   "region": "Pacific",
+   "logo": "img/teams/6970c986eddc6.webp"
+  },
+  "31828": {
+   "team": "Nongshim RedForce",
+   "region": "Pacific",
+   "logo": "img/teams/6399bb707aacb.webp"
+  },
+  "31829": {
+   "team": "Nongshim RedForce",
+   "region": "Pacific",
+   "logo": "img/teams/6399bb707aacb.webp"
+  },
+  "33902": {
+   "team": "Team Vitality",
+   "region": "EMEA",
+   "logo": "img/teams/6466d79e1ed40.webp"
+  },
+  "34684": {
+   "team": "Joblife",
+   "logo": "img/teams/63a944e6cbe49.webp"
+  },
+  "34974": {
+   "team": "Gen.G",
+   "region": "Pacific",
+   "logo": "img/teams/6970c986eddc6.webp"
+  },
+  "35013": null,
+  "36169": {
+   "team": "University War",
+   "logo": "img/teams/65df25f7afcad.webp"
+  },
+  "36245": {
+   "team": "Karmine Corp",
+   "region": "EMEA",
+   "logo": "img/teams/627403a0d9e48.webp"
+  },
+  "36415": {
+   "team": "Trace Esports",
+   "region": "China",
+   "logo": "img/teams/6433a2cc3ae72.webp",
+   "status": "técnico"
+  },
+  "36685": {
+   "team": "TYLOO",
+   "region": "China",
+   "logo": "img/teams/63eb60fb08390.webp"
+  },
+  "37489": {
+   "team": "Weibo Gaming",
+   "logo": "img/teams/62232bd14e5d7.webp"
+  },
+  "37494": {
+   "team": "Trace Esports",
+   "region": "China",
+   "logo": "img/teams/6433a2cc3ae72.webp"
+  },
+  "37927": {
+   "team": "Xi Lai Gaming",
+   "region": "Pacific",
+   "logo": "img/teams/671742f863b9b.webp"
+  },
+  "39357": {
+   "team": "Eternal Fire",
+   "logo": "img/teams/6628980dcdaea.webp"
+  },
+  "39485": {
+   "team": "Any Questions Gaming",
+   "logo": "img/teams/68ecda499e5e2.webp"
+  },
+  "40845": {
+   "team": "World Sports Invictus Gaming",
+   "logo": "img/teams/69b7b6dff08e9.webp"
+  },
+  "40935": {
+   "team": "BBL Esports",
+   "region": "EMEA",
+   "logo": "img/teams/65b8ccef5e273.webp",
+   "status": "inativo"
+  },
+  "41224": {
+   "team": "LOUD",
+   "region": "Americas",
+   "logo": "img/teams/62bbec8dc1b9f.webp"
+  },
+  "41739": {
+   "team": "TYLOO",
+   "region": "China",
+   "logo": "img/teams/63eb60fb08390.webp"
+  },
+  "41774": null,
+  "42772": {
+   "team": "Nongshim RedForce",
+   "region": "Pacific",
+   "logo": "img/teams/6399bb707aacb.webp"
+  },
+  "46748": {
+   "team": "All Gamers",
+   "region": "China",
+   "logo": "img/teams/6549c2b905061.webp"
+  },
+  "48025": {
+   "team": "Cloud9",
+   "region": "Americas",
+   "logo": "img/teams/628addcbd509e.webp"
+  },
+  "48878": {
+   "team": "Bilibili Gaming",
+   "region": "China",
+   "logo": "img/teams/63f25d72216c1.webp"
+  },
+  "49476": {
+   "team": "JD Gaming",
+   "region": "China",
+   "logo": "img/teams/64f9825408326.webp"
+  },
+  "50813": {
+   "team": "Team Liquid",
+   "region": "EMEA",
+   "logo": "img/teams/640c381f0603f.webp"
+  },
+  "51244": {
+   "team": "EDward Gaming",
+   "region": "China",
+   "logo": "img/teams/62c82049253b2.webp"
+  },
+  "52904": {
+   "team": "KeepBest Gaming",
+   "logo": "img/teams/64461a1131da5.webp"
+  },
+  "55038": null,
+  "55085": {
+   "team": "Weibo Gaming",
+   "logo": "img/teams/62232bd14e5d7.webp"
+  },
+  "58959": null,
+  "64969": {
+   "team": "JD Gaming",
+   "region": "China",
+   "logo": "img/teams/64f9825408326.webp"
+  }
+ }
+}

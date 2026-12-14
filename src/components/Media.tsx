@@ -2,7 +2,7 @@ import { useState } from 'react'
 import type { CSSProperties } from 'react'
 import type { Player, TeamSeason } from '../game/types'
 
-const asset = (rel: string) => import.meta.env.BASE_URL + rel
+export const asset = (rel: string) => import.meta.env.BASE_URL + rel
 
 const teamVar = (color: string) => ({ ['--team' as string]: color }) as CSSProperties
 

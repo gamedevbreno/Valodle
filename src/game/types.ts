@@ -62,6 +62,15 @@ export interface TeamSeason {
   players: Player[]
 }
 
+/** Time de hoje do jogador, tirado do perfil dele no vlr.gg */
+export interface CurrentTeam {
+  team: string
+  /** só quando o time está na base */
+  region?: Region
+  logo?: string
+  status?: 'inativo' | 'técnico'
+}
+
 /** Um jogador já escalado, ligado à temporada de onde veio */
 export interface Pick {
   player: Player

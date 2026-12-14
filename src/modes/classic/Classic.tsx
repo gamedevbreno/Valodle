@@ -1,12 +1,13 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
 import type { ReactNode } from 'react'
 import { ROLE_LABEL } from '../../game/types'
+import type { CurrentTeam } from '../../game/types'
 import {
-  PRO_PLAYERS, DAILY_POOL, agentName, compare, countryName, dailyPlayer, normalize, today,
+  PRO_PLAYERS, DAILY_POOL, CURRENT_UPDATED, agentName, compare, countryName, dailyPlayer, normalize, today,
 } from '../../game/players'
 import type { Clue, ProPlayer } from '../../game/players'
 import RoleIcon from '../../components/RoleIcon'
-import { Avatar, TeamBadge } from '../../components/Media'
+import { Avatar, TeamBadge, asset } from '../../components/Media'
 
 const SAVE_KEY = 'valodle.classic'
 const BY_KEY = new Map(PRO_PLAYERS.map((p) => [p.key, p]))
@@ -191,7 +192,7 @@ function GuessInput({ exclude, onGuess, onGiveUp }: { exclude: Set<string>; onGu
               >
                 <Avatar player={{ ...p.seasons[p.seasons.length - 1].player, photo: p.photo }} color={p.latest.color} size="sm" />
                 <span className="sugg-name">{p.name}</span>
-                <span className="sugg-team">{p.latest.tag} {p.latest.year}</span>
+                <span className="sugg-team">{p.current?.team ?? 'Sem time'}</span>
               </button>
             </li>
           ))}
@@ -228,9 +229,9 @@ function GuessTable({ guesses, answer }: { guesses: ProPlayer[]; answer: ProPlay
                 <span className="who-name">{g.name}</span>
               </div>
               <Cell clue={c.country} delay={1}>{countryName(g.country)}</Cell>
-              <Cell clue={c.region} delay={2}>{g.latest.region}</Cell>
+              <Cell clue={c.region} delay={2}>{g.region}</Cell>
               <Cell clue={c.role} delay={3}><RoleIcon role={g.mainRole} size={20} />{ROLE_LABEL[g.mainRole]}</Cell>
-              <Cell clue={c.team} delay={4}><TeamBadge team={g.latest} small />{g.latest.tag}</Cell>
+              <Cell clue={c.team} delay={4}><CurrentTeamLabel current={g.current} /></Cell>
               <Cell clue={c.agent} delay={5}>{g.agents[0] ? agentName(g.agents[0]) : '?'}</Cell>
               <Cell clue={c.debut} delay={6}>{g.debut}</Cell>
               <Cell clue={c.titles} delay={7}>{g.titles}</Cell>
@@ -252,11 +253,24 @@ function Legend() {
         <span>▲▼ O certo é maior / menor</span>
       </div>
       <ul className="hint">
-        <li><b>Time</b> e <b>Região</b>: os do último ano do jogador na base. Parcial = ele já jogou nesse time ou nessa região.</li>
+        <li><b>Time</b>: o time de hoje (ou “Sem time”). Parcial = o jogador secreto já passou por esse time. <b>Região</b>: a do time de hoje. Parcial = ele já jogou nessa região.</li>
         <li><b>Função</b> e <b>Agente</b>: os que ele mais jogou. Parcial = também jogou essa função, ou o agente está entre os 3 mais jogados dele.</li>
         <li><b>Estreia</b>: primeiro ano dele num Masters ou Champions. <b>Títulos</b>: Masters e Champions que ganhou.</li>
       </ul>
+      <p className="hint center">Times atuais lidos do vlr.gg em {new Date(CURRENT_UPDATED + 'T12:00').toLocaleDateString('pt-BR')}.</p>
     </div>
+  )
+}
+
+/** Time de hoje: logo, nome e se ele está inativo ou é técnico. */
+function CurrentTeamLabel({ current, inline }: { current: CurrentTeam | null; inline?: boolean }) {
+  if (!current) return <span className="no-team">Sem time</span>
+  return (
+    <span className={`current-team ${inline ? 'inline' : ''}`}>
+      {current.logo && <img src={asset(current.logo)} alt="" loading="lazy" />}
+      <span>{current.team}</span>
+      {current.status && <small className="team-status">{current.status}</small>}
+    </span>
   )
 }
 
@@ -271,6 +285,7 @@ function Victory({ answer, tries, gaveUp, practice, countdown, onNext }: {
         <div>
           <div className="victory-name">{answer.name}</div>
           <div className="team-meta">{countryName(answer.country)} · {ROLE_LABEL[answer.mainRole]}</div>
+          <div className="victory-now">Hoje: <CurrentTeamLabel current={answer.current} inline /></div>
         </div>
       </div>
       <div className="career">
