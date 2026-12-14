@@ -85,21 +85,22 @@ export interface Clue {
   arrow?: 'up' | 'down'
 }
 
-const overlap = <T,>(a: Set<T>, b: Set<T>) => [...a].some((x) => b.has(x))
-
+/**
+ * Amarelo = o que aparece na célula do palpite fez parte da carreira do jogador secreto
+ * (não basta os dois terem algo em comum que não está na tela).
+ */
 export function compare(guess: ProPlayer, answer: ProPlayer) {
   const set = (hit: boolean, close: boolean): Clue => ({ verdict: hit ? 'hit' : close ? 'close' : 'miss' })
   const num = (g: number, a: number): Clue => (g === a ? { verdict: 'hit' } : { verdict: 'miss', arrow: a > g ? 'up' : 'down' })
-  const topAgents = (p: ProPlayer) => new Set(p.agents.slice(0, 3))
   return {
     country: set(!!guess.country && guess.country === answer.country, false),
-    region: set(guess.region === answer.region, overlap(guess.regions, answer.regions)),
-    role: set(guess.mainRole === answer.mainRole, overlap(guess.roles, answer.roles)),
+    region: set(guess.region === answer.region, answer.regions.has(guess.region)),
+    role: set(guess.mainRole === answer.mainRole, answer.roles.has(guess.mainRole)),
     team: set(
       (guess.current?.team ?? null) === (answer.current?.team ?? null),
       !!guess.current && answer.teams.has(guess.current.team),
     ),
-    agent: set(!!guess.agents[0] && guess.agents[0] === answer.agents[0], overlap(topAgents(guess), topAgents(answer))),
+    agent: set(!!guess.agents[0] && guess.agents[0] === answer.agents[0], answer.agents.slice(0, 3).includes(guess.agents[0])),
     debut: num(guess.debut, answer.debut),
     titles: num(guess.titles, answer.titles),
   }

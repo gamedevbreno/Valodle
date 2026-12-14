@@ -254,7 +254,7 @@ function Legend() {
       </div>
       <ul className="hint">
         <li><b>Time</b>: o time de hoje (ou “Sem time”). Parcial = o jogador secreto já passou por esse time. <b>Região</b>: a do time de hoje. Parcial = ele já jogou nessa região.</li>
-        <li><b>Função</b> e <b>Agente</b>: os que ele mais jogou. Parcial = também jogou essa função, ou o agente está entre os 3 mais jogados dele.</li>
+        <li><b>Função</b> e <b>Agente</b>: os que ele mais jogou. Parcial = o jogador secreto também já jogou nessa função, ou tem esse agente entre os 3 mais jogados.</li>
         <li><b>Estreia</b>: primeiro ano dele num Masters ou Champions. <b>Títulos</b>: Masters e Champions que ganhou.</li>
       </ul>
       <p className="hint center">Times atuais lidos do vlr.gg em {new Date(CURRENT_UPDATED + 'T12:00').toLocaleDateString('pt-BR')}.</p>
