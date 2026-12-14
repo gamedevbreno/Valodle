@@ -138,9 +138,9 @@ export default function Classic() {
 
 /** Erros necessários pra destravar cada dica */
 const HINTS = [
-  { at: 4, label: 'Primeiro time' },
-  { at: 7, label: 'Nick' },
-  { at: 10, label: 'Foto' },
+  { at: 5, label: 'Primeiro time' },
+  { at: 10, label: 'Nick' },
+  { at: 15, label: 'Foto' },
 ] as const
 
 function Hints({ answer, misses }: { answer: ProPlayer; misses: number }) {

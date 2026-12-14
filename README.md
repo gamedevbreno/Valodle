@@ -10,7 +10,7 @@ Jogos diários de adivinhação de Valorant, no estilo dos "-dle".
   - Depois o time disputa um Champions simulado com 16 times: 4 grupos (GSL, MD3), chaveamento com quartas/semi em MD3 e final em MD5. Todas as partidas são simuladas round a round, inclusive as dos outros times.
 - **Adivinhe o Pro** ✅ — adivinhe o pro-player do dia (o mesmo pra todo mundo na data). Cada palpite compara país, região, função, time, agente, ano de estreia e títulos: verde = igual, amarelo = parcial, vermelho = diferente, setas nos números. Tem modo treino com jogador aleatório.
   - O jogador do dia sai de quem tem pelo menos duas temporadas na base.
-  - Dicas: com 4 erros, o primeiro time em evento internacional; com 7, a inicial e o tamanho do nick; com 10, a foto borrada.
+  - Dicas: com 5 erros, o primeiro time em evento internacional; com 10, a inicial e o tamanho do nick; com 15, a foto borrada.
   - Time e Região são os de hoje, lidos do perfil de cada jogador no vlr.gg (`src/data/current.json`). Só mudam quando os perfis são baixados de novo (`npm run data:players`).
 - Habilidade, Falas, Emoji — em breve.
 
