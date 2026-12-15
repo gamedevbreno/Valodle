@@ -1,5 +1,5 @@
 /**
- * Gera src/data/agents.json e as imagens em public/img/agents.
+ * Gera src/data/agents.json e as imagens em public/img/agents e public/img/roles.
  *
  *   npm run data:agents
  *
@@ -13,11 +13,12 @@ import sharp from 'sharp'
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..')
 const IMG = join(ROOT, 'public', 'img', 'agents')
+const ROLES = join(ROOT, 'public', 'img', 'roles')
 
 interface ApiAgent {
   displayName: string
   displayIcon: string
-  role: { displayName: string }
+  role: { displayName: string; displayIcon: string }
   abilities: { slot: string; displayName: string; displayIcon: string | null }[]
 }
 interface Meta { gender: string; country: string | null; release: string; kit: string[] }
@@ -39,6 +40,14 @@ if (!res.ok) throw new Error(`valorant-api.com respondeu ${res.status}`)
 const { data } = (await res.json()) as { data: ApiAgent[] }
 
 mkdirSync(IMG, { recursive: true })
+mkdirSync(ROLES, { recursive: true })
+// Ícones das funções: usados como máscara em src/components/RoleIcon.tsx, então vão como vieram
+for (const [name, role] of Object.entries(ROLE)) {
+  const url = data.find((a) => a.role.displayName.trim() === name)!.role.displayIcon
+  const icon = await fetch(url)
+  if (!icon.ok) throw new Error(`${icon.status} em ${url}`)
+  writeFileSync(join(ROLES, `${role}.png`), Buffer.from(await icon.arrayBuffer()))
+}
 const agents = []
 for (const a of data.sort((x, y) => x.displayName.localeCompare(y.displayName))) {
   const id = a.displayName.toLowerCase().replace(/[^a-z0-9]/g, '')

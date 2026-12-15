@@ -92,7 +92,7 @@ footer { margin-top: 56px; padding-top: 20px; border-top: 1px solid var(--line);
   position: absolute; right: 26px; top: 50%; transform: translateY(-50%);
   display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; color: rgba(255, 70, 85, .35);
 }
-.hero-art svg:nth-child(5) { grid-column: span 2; justify-self: center; }
+.hero-art .role-icon:nth-child(5) { grid-column: span 2; justify-self: center; }
 @media (max-width: 640px) { .hero-art { display: none; } .hero-title { font-size: 36px; } }
 
 .soon-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
@@ -101,13 +101,13 @@ footer { margin-top: 56px; padding-top: 20px; border-top: 1px solid var(--line);
   display: flex; gap: 14px; align-items: center; padding: 14px 16px;
   background: var(--panel); border: 1px solid var(--line); color: var(--muted);
 }
-.mode-card svg { flex-shrink: 0; }
+.mode-card .role-icon { flex-shrink: 0; }
 .mode-name { font-family: var(--display); font-weight: 800; font-size: 18px; text-transform: uppercase; letter-spacing: 1px; color: var(--text); opacity: .6; }
 .mode-desc { font-size: 13px; }
 .soon { margin-left: auto; font-size: 11px; text-transform: uppercase; letter-spacing: 1.5px; border: 1px solid var(--line2); padding: 2px 8px; white-space: nowrap; }
 .mode-card.playable { cursor: pointer; text-align: left; padding: 18px 20px; color: #b9c3cc; border-color: var(--line2); transition: border-color .15s, transform .15s; }
 .mode-card.playable:hover { border-color: var(--red); transform: translateY(-2px); }
-.mode-card.playable svg { color: var(--red); }
+.mode-card.playable .role-icon { color: var(--red); }
 .mode-card.playable .mode-name { opacity: 1; font-size: 22px; }
 .mode-card .play { margin-left: auto; white-space: nowrap; font-family: var(--display); font-weight: 800; letter-spacing: 2px; text-transform: uppercase; color: var(--red); }
 
@@ -184,7 +184,7 @@ footer { margin-top: 56px; padding-top: 20px; border-top: 1px solid var(--line);
 }
 .team-players { display: grid; grid-template-columns: repeat(3, 1fr); gap: 5px 10px; margin-top: 12px; font-size: 14px; }
 .team-players span { display: flex; align-items: center; gap: 6px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-.team-players svg { color: var(--team); filter: brightness(1.6) saturate(.8); flex-shrink: 0; }
+.team-players .role-icon { color: var(--team); filter: brightness(1.6) saturate(.8); flex-shrink: 0; }
 .team-players .dim { opacity: .3; text-decoration: line-through; }
 @media (max-width: 520px) { .team-players { grid-template-columns: repeat(2, 1fr); } .title-badge { display: none; } }
 
@@ -567,3 +567,7 @@ footer { margin-top: 56px; padding-top: 20px; border-top: 1px solid var(--line);
 .agent-face.sm { width: 40px; height: 40px; }
 .agent-face.big { width: 88px; height: 88px; }
 .skill-hint { width: 64px; height: 64px; object-fit: contain; display: block; margin: 0 auto; }
+
+/* Ícones de função: o PNG oficial vira máscara, e a cor é a do texto */
+.role-icon { display: inline-block; flex-shrink: 0; }
+span.role-icon { background: currentColor; -webkit-mask: var(--icon) center / contain no-repeat; mask: var(--icon) center / contain no-repeat; }
