@@ -1,0 +1,549 @@
+[
+ {
+  "id": "astra",
+  "name": "Astra",
+  "role": "controller",
+  "gender": "F",
+  "country": "gh",
+  "release": "2021-03-02",
+  "kit": [
+   "concussao",
+   "fumaca"
+  ],
+  "icon": "img/agents/astra.webp",
+  "skill": {
+   "name": "Poço Gravitacional",
+   "icon": "img/agents/astra-c.webp"
+  },
+  "ult": "Divisa Cósmica"
+ },
+ {
+  "id": "breach",
+  "name": "Breach",
+  "role": "initiator",
+  "gender": "M",
+  "country": "se",
+  "release": "2020-04-07",
+  "kit": [
+   "cega",
+   "concussao",
+   "dano"
+  ],
+  "icon": "img/agents/breach.webp",
+  "skill": {
+   "name": "Pós-choque",
+   "icon": "img/agents/breach-c.webp"
+  },
+  "ult": "Onda Trovejante"
+ },
+ {
+  "id": "brimstone",
+  "name": "Brimstone",
+  "role": "controller",
+  "gender": "M",
+  "country": "us",
+  "release": "2020-04-07",
+  "kit": [
+   "fumaca",
+   "dano",
+   "mobilidade"
+  ],
+  "icon": "img/agents/brimstone.webp",
+  "skill": {
+   "name": "Sinalizador Estimulante",
+   "icon": "img/agents/brimstone-c.webp"
+  },
+  "ult": "Ataque Orbital"
+ },
+ {
+  "id": "chamber",
+  "name": "Chamber",
+  "role": "sentinel",
+  "gender": "M",
+  "country": "fr",
+  "release": "2021-11-16",
+  "kit": [
+   "mobilidade"
+  ],
+  "icon": "img/agents/chamber.webp",
+  "skill": {
+   "name": "Marca Registrada",
+   "icon": "img/agents/chamber-c.webp"
+  },
+  "ult": "Tour de Force"
+ },
+ {
+  "id": "clove",
+  "name": "Clove",
+  "role": "controller",
+  "gender": "NB",
+  "country": "gb-sct",
+  "release": "2024-03-26",
+  "kit": [
+   "fumaca",
+   "cura",
+   "mobilidade"
+  ],
+  "icon": "img/agents/clove.webp",
+  "skill": {
+   "name": "Revitalizar",
+   "icon": "img/agents/clove-c.webp"
+  },
+  "ult": "Ainda Não Morri"
+ },
+ {
+  "id": "cypher",
+  "name": "Cypher",
+  "role": "sentinel",
+  "gender": "M",
+  "country": "ma",
+  "release": "2020-04-07",
+  "kit": [
+   "fumaca",
+   "revela"
+  ],
+  "icon": "img/agents/cypher.webp",
+  "skill": {
+   "name": "Fio-armadilha",
+   "icon": "img/agents/cypher-c.webp"
+  },
+  "ult": "Assalto Neural"
+ },
+ {
+  "id": "deadlock",
+  "name": "Deadlock",
+  "role": "sentinel",
+  "gender": "F",
+  "country": "no",
+  "release": "2023-06-27",
+  "kit": [
+   "concussao"
+  ],
+  "icon": "img/agents/deadlock.webp",
+  "skill": {
+   "name": "Barreira de Contenção",
+   "icon": "img/agents/deadlock-c.webp"
+  },
+  "ult": "Aniquilação"
+ },
+ {
+  "id": "fade",
+  "name": "Fade",
+  "role": "initiator",
+  "gender": "F",
+  "country": "tr",
+  "release": "2022-04-27",
+  "kit": [
+   "cega",
+   "revela"
+  ],
+  "icon": "img/agents/fade.webp",
+  "skill": {
+   "name": "Espreitador",
+   "icon": "img/agents/fade-c.webp"
+  },
+  "ult": "Véu da Noite"
+ },
+ {
+  "id": "gekko",
+  "name": "Gekko",
+  "role": "initiator",
+  "gender": "M",
+  "country": "us",
+  "release": "2023-03-07",
+  "kit": [
+   "cega",
+   "concussao",
+   "dano"
+  ],
+  "icon": "img/agents/gekko.webp",
+  "skill": {
+   "name": "Mosh Pit",
+   "icon": "img/agents/gekko-c.webp"
+  },
+  "ult": "Thrash"
+ },
+ {
+  "id": "harbor",
+  "name": "Harbor",
+  "role": "controller",
+  "gender": "M",
+  "country": "in",
+  "release": "2022-10-18",
+  "kit": [
+   "cega",
+   "fumaca"
+  ],
+  "icon": "img/agents/harbor.webp",
+  "skill": {
+   "name": "Temporal",
+   "icon": "img/agents/harbor-c.webp"
+  },
+  "ult": "Acerto de Contas"
+ },
+ {
+  "id": "hush",
+  "name": "Hush",
+  "role": "duelist",
+  "gender": "F",
+  "country": "cn",
+  "release": "2026-10-27",
+  "kit": [
+   "cega",
+   "concussao",
+   "mobilidade"
+  ],
+  "icon": "img/agents/hush.webp",
+  "skill": {
+   "name": "Fluxo",
+   "icon": "img/agents/hush-c.webp"
+  },
+  "ult": "Suspensão"
+ },
+ {
+  "id": "iso",
+  "name": "Iso",
+  "role": "duelist",
+  "gender": "M",
+  "country": "cn",
+  "release": "2023-10-31",
+  "kit": [
+   "fumaca"
+  ],
+  "icon": "img/agents/iso.webp",
+  "skill": {
+   "name": "Contingência",
+   "icon": "img/agents/iso-c.webp"
+  },
+  "ult": "Contrato de Abate"
+ },
+ {
+  "id": "jett",
+  "name": "Jett",
+  "role": "duelist",
+  "gender": "F",
+  "country": "kr",
+  "release": "2020-04-07",
+  "kit": [
+   "fumaca",
+   "mobilidade"
+  ],
+  "icon": "img/agents/jett.webp",
+  "skill": {
+   "name": "Erupção das Brumas",
+   "icon": "img/agents/jett-c.webp"
+  },
+  "ult": "Tormenta de Aço"
+ },
+ {
+  "id": "kayo",
+  "name": "KAY/O",
+  "role": "initiator",
+  "gender": "M",
+  "country": null,
+  "release": "2021-06-22",
+  "kit": [
+   "cega",
+   "dano"
+  ],
+  "icon": "img/agents/kayo.webp",
+  "skill": {
+   "name": "FRAG/mento",
+   "icon": "img/agents/kayo-c.webp"
+  },
+  "ult": "ANULAR/cmd"
+ },
+ {
+  "id": "killjoy",
+  "name": "Killjoy",
+  "role": "sentinel",
+  "gender": "F",
+  "country": "de",
+  "release": "2020-08-04",
+  "kit": [
+   "dano"
+  ],
+  "icon": "img/agents/killjoy.webp",
+  "skill": {
+   "name": "Nanoenxame",
+   "icon": "img/agents/killjoy-c.webp"
+  },
+  "ult": "Confinamento"
+ },
+ {
+  "id": "miks",
+  "name": "Miks",
+  "role": "controller",
+  "gender": "M",
+  "country": "hr",
+  "release": "2026-03-18",
+  "kit": [
+   "fumaca",
+   "cura",
+   "mobilidade",
+   "concussao"
+  ],
+  "icon": "img/agents/miks.webp",
+  "skill": {
+   "name": "Pulso M",
+   "icon": "img/agents/miks-c.webp"
+  },
+  "ult": "Melodia Sísmica"
+ },
+ {
+  "id": "neon",
+  "name": "Neon",
+  "role": "duelist",
+  "gender": "F",
+  "country": "ph",
+  "release": "2022-01-11",
+  "kit": [
+   "fumaca",
+   "mobilidade",
+   "concussao"
+  ],
+  "icon": "img/agents/neon.webp",
+  "skill": {
+   "name": "Via Expressa",
+   "icon": "img/agents/neon-c.webp"
+  },
+  "ult": "Sobrecarga"
+ },
+ {
+  "id": "omen",
+  "name": "Omen",
+  "role": "controller",
+  "gender": "M",
+  "country": null,
+  "release": "2020-04-07",
+  "kit": [
+   "cega",
+   "fumaca",
+   "mobilidade"
+  ],
+  "icon": "img/agents/omen.webp",
+  "skill": {
+   "name": "Passos Tenebrosos",
+   "icon": "img/agents/omen-c.webp"
+  },
+  "ult": "Salto das Sombras"
+ },
+ {
+  "id": "phoenix",
+  "name": "Phoenix",
+  "role": "duelist",
+  "gender": "M",
+  "country": "gb",
+  "release": "2020-04-07",
+  "kit": [
+   "cega",
+   "fumaca",
+   "cura",
+   "dano"
+  ],
+  "icon": "img/agents/phoenix.webp",
+  "skill": {
+   "name": "Labareda",
+   "icon": "img/agents/phoenix-c.webp"
+  },
+  "ult": "Renascimento"
+ },
+ {
+  "id": "raze",
+  "name": "Raze",
+  "role": "duelist",
+  "gender": "F",
+  "country": "br",
+  "release": "2020-04-07",
+  "kit": [
+   "mobilidade",
+   "dano"
+  ],
+  "icon": "img/agents/raze.webp",
+  "skill": {
+   "name": "Bumba",
+   "icon": "img/agents/raze-c.webp"
+  },
+  "ult": "Estraga-prazeres"
+ },
+ {
+  "id": "reyna",
+  "name": "Reyna",
+  "role": "duelist",
+  "gender": "F",
+  "country": "mx",
+  "release": "2020-06-02",
+  "kit": [
+   "cega",
+   "cura"
+  ],
+  "icon": "img/agents/reyna.webp",
+  "skill": {
+   "name": "Olhar Voraz",
+   "icon": "img/agents/reyna-c.webp"
+  },
+  "ult": "Imperatriz"
+ },
+ {
+  "id": "sage",
+  "name": "Sage",
+  "role": "sentinel",
+  "gender": "F",
+  "country": "cn",
+  "release": "2020-04-07",
+  "kit": [
+   "cura"
+  ],
+  "icon": "img/agents/sage.webp",
+  "skill": {
+   "name": "Orbe de Barreira",
+   "icon": "img/agents/sage-c.webp"
+  },
+  "ult": "Ressurreição"
+ },
+ {
+  "id": "skye",
+  "name": "Skye",
+  "role": "initiator",
+  "gender": "F",
+  "country": "au",
+  "release": "2020-10-27",
+  "kit": [
+   "cega",
+   "cura",
+   "concussao"
+  ],
+  "icon": "img/agents/skye.webp",
+  "skill": {
+   "name": "Reflorescer",
+   "icon": "img/agents/skye-c.webp"
+  },
+  "ult": "Rastreadores"
+ },
+ {
+  "id": "sova",
+  "name": "Sova",
+  "role": "initiator",
+  "gender": "M",
+  "country": "ru",
+  "release": "2020-04-07",
+  "kit": [
+   "revela",
+   "dano"
+  ],
+  "icon": "img/agents/sova.webp",
+  "skill": {
+   "name": "Drone Coruja",
+   "icon": "img/agents/sova-c.webp"
+  },
+  "ult": "Fúria do Caçador"
+ },
+ {
+  "id": "tejo",
+  "name": "Tejo",
+  "role": "initiator",
+  "gender": "M",
+  "country": "co",
+  "release": "2025-01-08",
+  "kit": [
+   "revela",
+   "concussao",
+   "dano"
+  ],
+  "icon": "img/agents/tejo.webp",
+  "skill": {
+   "name": "Drone Furtivo",
+   "icon": "img/agents/tejo-c.webp"
+  },
+  "ult": "Armagedom"
+ },
+ {
+  "id": "veto",
+  "name": "Veto",
+  "role": "sentinel",
+  "gender": "M",
+  "country": "sn",
+  "release": "2025-10-07",
+  "kit": [
+   "cura",
+   "mobilidade"
+  ],
+  "icon": "img/agents/veto.webp",
+  "skill": {
+   "name": "Travessia",
+   "icon": "img/agents/veto-c.webp"
+  },
+  "ult": "Evolução"
+ },
+ {
+  "id": "viper",
+  "name": "Viper",
+  "role": "controller",
+  "gender": "F",
+  "country": "us",
+  "release": "2020-04-07",
+  "kit": [
+   "fumaca",
+   "dano"
+  ],
+  "icon": "img/agents/viper.webp",
+  "skill": {
+   "name": "Veneno de Cobra",
+   "icon": "img/agents/viper-c.webp"
+  },
+  "ult": "Poço Peçonhento"
+ },
+ {
+  "id": "vyse",
+  "name": "Vyse",
+  "role": "sentinel",
+  "gender": "F",
+  "country": null,
+  "release": "2024-08-28",
+  "kit": [
+   "cega",
+   "dano"
+  ],
+  "icon": "img/agents/vyse.webp",
+  "skill": {
+   "name": "Espinheiro Cortante",
+   "icon": "img/agents/vyse-c.webp"
+  },
+  "ult": "Jardim de Aço"
+ },
+ {
+  "id": "waylay",
+  "name": "Waylay",
+  "role": "duelist",
+  "gender": "F",
+  "country": "th",
+  "release": "2025-03-04",
+  "kit": [
+   "mobilidade"
+  ],
+  "icon": "img/agents/waylay.webp",
+  "skill": {
+   "name": "Saturação",
+   "icon": "img/agents/waylay-c.webp"
+  },
+  "ult": "Caminhos Convergentes"
+ },
+ {
+  "id": "yoru",
+  "name": "Yoru",
+  "role": "duelist",
+  "gender": "M",
+  "country": "jp",
+  "release": "2021-01-12",
+  "kit": [
+   "cega",
+   "mobilidade"
+  ],
+  "icon": "img/agents/yoru.webp",
+  "skill": {
+   "name": "Distração",
+   "icon": "img/agents/yoru-c.webp"
+  },
+  "ult": "Espionagem Dimensional"
+ }
+]

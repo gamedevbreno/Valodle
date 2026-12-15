@@ -9,7 +9,8 @@
     "preview": "vite preview",
     "data": "node scripts/build-data.ts",
     "data:refresh": "node scripts/build-data.ts --refresh",
-    "data:players": "node scripts/build-data.ts --refresh-players"
+    "data:players": "node scripts/build-data.ts --refresh-players",
+    "data:agents": "node scripts/build-agents.ts"
   },
   "dependencies": {
     "@fontsource/barlow": "^5.3.1",

@@ -13,6 +13,9 @@ Jogos diários de adivinhação de Valorant, no estilo dos "-dle".
   - Dicas: com 5 erros, o primeiro time em evento internacional; com 10, a inicial e o tamanho do nick; com 15, a foto borrada.
   - Agente é o mais jogado na carreira toda (perfil do vlr.gg com timespan=all); amarelo = está no top 3 da carreira do jogador secreto.
   - Time e Região são os de hoje, lidos do perfil de cada jogador no vlr.gg (`src/data/current.json`). Só mudam quando os perfis são baixados de novo (`npm run data:players`).
+- **Adivinhe o Agente** ✅ — o agente do dia, com pistas de função, gênero, país, kit, lançamento e quantos pros da base jogam com ele. Também tem treino e dicas (3, 5 e 7 erros).
+  - Nenhum agente repete até todos terem saído.
+  - Agente novo: adicione em `scripts/data/agents-meta.json` e rode `npm run data:agents` (nomes, habilidades e imagens vêm da valorant-api.com).
 - Habilidade, Falas, Emoji — em breve.
 
 ## Rodando
@@ -48,7 +51,7 @@ Para adicionar um evento novo, inclua o id/slug dele na lista `EVENTS` de `scrip
 
 O site é publicado no GitHub Pages (https://gamedevbreno.github.io/Valodle/) pelo workflow `.github/workflows/deploy.yml` a cada push na `main`. O `base` do Vite é `/Valodle/` no build; com domínio próprio, troque para `/`.
 
-Visitas: GoatCounter (sem cookies), painel em https://brenoh1810.goatcounter.com. Além da abertura do site, cada modo aberto conta como uma página (`/pro` e `/mayhem`). Acessos em localhost não são contados.
+Visitas: GoatCounter (sem cookies), painel em https://brenoh1810.goatcounter.com. Além da abertura do site, cada modo aberto conta como uma página (`/pro`, `/agente` e `/mayhem`). Acessos em localhost não são contados.
 
 ## Estrutura
 
@@ -59,6 +62,8 @@ Visitas: GoatCounter (sem cookies), painel em https://brenoh1810.goatcounter.com
 - `src/game/players.ts` — junta as temporadas de cada pro-player e compara os palpites
 - `src/modes/mayhem/` — interface do modo Champions Mayhem
 - `src/modes/classic/` — interface do modo Adivinhe o Pro
+- `src/modes/agent/` — interface do modo Adivinhe o Agente (comparação em `src/game/agents.ts`)
+- `src/components/Guess.tsx` e `src/game/daily.ts` — peças comuns dos modos de adivinhar
 
 ## Aviso
 

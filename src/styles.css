@@ -560,3 +560,10 @@ footer { margin-top: 56px; padding-top: 20px; border-top: 1px solid var(--line);
 }
 .nick-hint { font-family: var(--display); font-weight: 800; font-size: 22px; letter-spacing: 3px; white-space: nowrap; }
 .photo-hint { width: 96px; height: 96px; object-fit: cover; object-position: top; filter: blur(4px); display: block; margin: 0 auto; background: var(--panel2); }
+
+/* ── Adivinhe o Agente ── */
+.guess-table.agents .guess-row { grid-template-columns: 1.4fr 1fr 1fr 1fr 1.5fr 1fr .7fr; }
+.agent-face { width: 48px; height: 48px; flex-shrink: 0; object-fit: cover; background: linear-gradient(135deg, var(--line2), var(--bg2)); }
+.agent-face.sm { width: 40px; height: 40px; }
+.agent-face.big { width: 88px; height: 88px; }
+.skill-hint { width: 64px; height: 64px; object-fit: contain; display: block; margin: 0 auto; }

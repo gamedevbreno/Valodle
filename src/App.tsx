@@ -1,11 +1,12 @@
 import { useState } from 'react'
 import Mayhem from './modes/mayhem/Mayhem'
 import Classic from './modes/classic/Classic'
+import AgentGuess from './modes/agent/AgentGuess'
 import RoleIcon from './components/RoleIcon'
 import type { Role } from './game/types'
 import { trackMode } from './game/analytics'
 
-type Mode = 'mayhem' | 'classic' | 'ability' | 'quote' | 'emoji'
+type Mode = 'mayhem' | 'classic' | 'agent' | 'ability' | 'quote' | 'emoji'
 
 const SOON: { id: Mode; name: string; desc: string; icon: Role }[] = [
   { id: 'ability', name: 'Habilidade', desc: 'Uma habilidade, um agente', icon: 'duelist' },
@@ -18,6 +19,7 @@ export default function App() {
   function setMode(next: Mode | null) {
     if (next === 'mayhem') trackMode('/mayhem', 'Champions Mayhem')
     if (next === 'classic') trackMode('/pro', 'Adivinhe o Pro')
+    if (next === 'agent') trackMode('/agente', 'Adivinhe o Agente')
     setModeState(next)
   }
 
@@ -56,6 +58,14 @@ export default function App() {
               </div>
               <span className="play">Jogar →</span>
             </button>
+            <button className="mode-card playable" onClick={() => setMode('agent')}>
+              <RoleIcon role="duelist" size={26} />
+              <div>
+                <div className="mode-name">Adivinhe o Agente</div>
+                <div className="mode-desc">Um agente por dia. Pistas de função, país, kit, lançamento…</div>
+              </div>
+              <span className="play">Jogar →</span>
+            </button>
             <div className="soon-grid">
               {SOON.map((m) => (
                 <div key={m.id} className="mode-card">
@@ -72,6 +82,7 @@ export default function App() {
         )}
         {mode === 'mayhem' && <Mayhem />}
         {mode === 'classic' && <Classic />}
+        {mode === 'agent' && <AgentGuess />}
       </main>
 
       <footer>
