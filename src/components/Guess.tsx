@@ -4,7 +4,7 @@ import { normalize } from '../game/players'
 import type { Clue } from '../game/players'
 import { shareText } from '../game/share'
 
-/* Peças comuns dos modos de adivinhar (Pro e Agente). */
+/* Peças comuns dos modos de adivinhar. */
 
 /** Título, placar e abas Do dia / Treino. */
 export function GuessHead({ eyebrow, title, desc, save, practice, onDaily, onPractice }: {
@@ -180,12 +180,13 @@ export function ResultActions({ mode, day, rows, practice, gaveUp, noun, onNext 
 
 const SQUARE = { hit: '🟩', close: '🟨', miss: '🟥' } as const
 
-/** Texto estilo Wordle: um quadrado por coluna de cada palpite, sem revelar a resposta. */
+/** Texto estilo Wordle, sem revelar a resposta: um quadrado por coluna de cada palpite, ou tudo numa linha só se o modo tem uma pista. */
 function ShareResult({ title, rows }: { title: string; rows: Clue[][] }) {
   const [state, setState] = useState<'idle' | 'copied' | 'failed'>('idle')
   async function share() {
     const MAX_ROWS = 8
-    const lines = rows.map((r) => r.map((x) => SQUARE[x.verdict]).join(''))
+    const squares = rows.map((r) => r.map((x) => SQUARE[x.verdict]).join(''))
+    const lines = rows.every((r) => r.length === 1) ? [squares.join('')] : squares
     const shown = lines.length > MAX_ROWS
       ? [...lines.slice(0, MAX_ROWS - 1), `… +${lines.length - MAX_ROWS} …`, lines[lines.length - 1]]
       : lines

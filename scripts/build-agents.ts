@@ -48,6 +48,8 @@ for (const [name, role] of Object.entries(ROLE)) {
   if (!icon.ok) throw new Error(`${icon.status} em ${url}`)
   writeFileSync(join(ROLES, `${role}.png`), Buffer.from(await icon.arrayBuffer()))
 }
+// Tecla de cada habilidade; a passiva fica de fora
+const SLOTS = [['c', 'Grenade'], ['q', 'Ability1'], ['e', 'Ability2'], ['x', 'Ultimate']]
 const agents = []
 for (const a of data.sort((x, y) => x.displayName.localeCompare(y.displayName))) {
   const id = a.displayName.toLowerCase().replace(/[^a-z0-9]/g, '')
@@ -57,16 +59,18 @@ for (const a of data.sort((x, y) => x.displayName.localeCompare(y.displayName)))
     console.warn(`⚠ ${a.displayName} ficou de fora: falta em agents-meta.json ou função desconhecida`)
     continue
   }
-  const skill = a.abilities.find((b) => b.slot === 'Grenade')!
-  const ult = a.abilities.find((b) => b.slot === 'Ultimate')!
+  const abilities = []
+  for (const [slot, api] of SLOTS) {
+    const b = a.abilities.find((x) => x.slot === api)!
+    abilities.push({ slot, name: b.displayName, icon: await saveImage(b.displayIcon!, `${id}-${slot}.webp`, 96) })
+  }
   agents.push({
     id,
     name: a.displayName,
     role,
     ...m,
     icon: await saveImage(a.displayIcon, `${id}.webp`, 128),
-    skill: { name: skill.displayName, icon: await saveImage(skill.displayIcon!, `${id}-c.webp`, 96) },
-    ult: ult.displayName,
+    abilities,
   })
 }
 writeFileSync(join(ROOT, 'src', 'data', 'agents.json'), JSON.stringify(agents, null, 1) + '\n')

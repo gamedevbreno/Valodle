@@ -2,24 +2,33 @@ import { useState } from 'react'
 import Mayhem from './modes/mayhem/Mayhem'
 import Classic from './modes/classic/Classic'
 import AgentGuess from './modes/agent/AgentGuess'
+import { AbilityGuess, EmojiGuess, QuoteGuess } from './modes/puzzle/modes'
 import RoleIcon from './components/RoleIcon'
 import type { Role } from './game/types'
 import { trackMode } from './game/analytics'
 
 type Mode = 'mayhem' | 'classic' | 'agent' | 'ability' | 'quote' | 'emoji'
 
-const SOON: { id: Mode; name: string; desc: string; icon: Role }[] = [
-  { id: 'ability', name: 'Habilidade', desc: 'Uma habilidade, um agente', icon: 'duelist' },
-  { id: 'quote', name: 'Falas', desc: 'Adivinhe pela fala', icon: 'controller' },
-  { id: 'emoji', name: 'Emoji', desc: 'Adivinhe pelos emojis', icon: 'flex' },
+/** Caminho e nome de cada modo no contador de visitas */
+const TRACK: Record<Mode, [path: string, title: string]> = {
+  mayhem: ['/mayhem', 'Champions Mayhem'],
+  classic: ['/pro', 'Adivinhe o Pro'],
+  agent: ['/agente', 'Adivinhe o Agente'],
+  ability: ['/habilidade', 'Habilidade'],
+  quote: ['/falas', 'Falas'],
+  emoji: ['/emoji', 'Emoji'],
+}
+
+const SMALL: { id: Mode; name: string; desc: string; icon: Role }[] = [
+  { id: 'ability', name: 'Habilidade', desc: 'De quem é esse ícone?', icon: 'sentinel' },
+  { id: 'quote', name: 'Falas', desc: 'Quem disse isso?', icon: 'controller' },
+  { id: 'emoji', name: 'Emoji', desc: 'Um agente em emojis', icon: 'flex' },
 ]
 
 export default function App() {
   const [mode, setModeState] = useState<Mode | null>(null)
   function setMode(next: Mode | null) {
-    if (next === 'mayhem') trackMode('/mayhem', 'Champions Mayhem')
-    if (next === 'classic') trackMode('/pro', 'Adivinhe o Pro')
-    if (next === 'agent') trackMode('/agente', 'Adivinhe o Agente')
+    if (next) trackMode(...TRACK[next])
     setModeState(next)
   }
 
@@ -66,16 +75,15 @@ export default function App() {
               </div>
               <span className="play">Jogar →</span>
             </button>
-            <div className="soon-grid">
-              {SOON.map((m) => (
-                <div key={m.id} className="mode-card">
+            <div className="small-grid">
+              {SMALL.map((m) => (
+                <button key={m.id} className="mode-card playable" onClick={() => setMode(m.id)}>
                   <RoleIcon role={m.icon} size={22} />
                   <div>
                     <div className="mode-name">{m.name}</div>
                     <div className="mode-desc">{m.desc}</div>
                   </div>
-                  <span className="soon">Em breve</span>
-                </div>
+                </button>
               ))}
             </div>
           </div>
@@ -83,6 +91,9 @@ export default function App() {
         {mode === 'mayhem' && <Mayhem />}
         {mode === 'classic' && <Classic />}
         {mode === 'agent' && <AgentGuess />}
+        {mode === 'ability' && <AbilityGuess />}
+        {mode === 'quote' && <QuoteGuess />}
+        {mode === 'emoji' && <EmojiGuess />}
       </main>
 
       <footer>

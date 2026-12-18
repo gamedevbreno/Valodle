@@ -11,11 +11,28 @@
    "fumaca"
   ],
   "icon": "img/agents/astra.webp",
-  "skill": {
-   "name": "Poço Gravitacional",
-   "icon": "img/agents/astra-c.webp"
-  },
-  "ult": "Divisa Cósmica"
+  "abilities": [
+   {
+    "slot": "c",
+    "name": "Poço Gravitacional",
+    "icon": "img/agents/astra-c.webp"
+   },
+   {
+    "slot": "q",
+    "name": "Pulso Nova",
+    "icon": "img/agents/astra-q.webp"
+   },
+   {
+    "slot": "e",
+    "name": "Nebulosa",
+    "icon": "img/agents/astra-e.webp"
+   },
+   {
+    "slot": "x",
+    "name": "Divisa Cósmica",
+    "icon": "img/agents/astra-x.webp"
+   }
+  ]
  },
  {
   "id": "breach",
@@ -30,11 +47,28 @@
    "dano"
   ],
   "icon": "img/agents/breach.webp",
-  "skill": {
-   "name": "Pós-choque",
-   "icon": "img/agents/breach-c.webp"
-  },
-  "ult": "Onda Trovejante"
+  "abilities": [
+   {
+    "slot": "c",
+    "name": "Pós-choque",
+    "icon": "img/agents/breach-c.webp"
+   },
+   {
+    "slot": "q",
+    "name": "Estopim",
+    "icon": "img/agents/breach-q.webp"
+   },
+   {
+    "slot": "e",
+    "name": "Falha Tectônica",
+    "icon": "img/agents/breach-e.webp"
+   },
+   {
+    "slot": "x",
+    "name": "Onda Trovejante",
+    "icon": "img/agents/breach-x.webp"
+   }
+  ]
  },
  {
   "id": "brimstone",
@@ -49,11 +83,28 @@
    "mobilidade"
   ],
   "icon": "img/agents/brimstone.webp",
-  "skill": {
-   "name": "Sinalizador Estimulante",
-   "icon": "img/agents/brimstone-c.webp"
-  },
-  "ult": "Ataque Orbital"
+  "abilities": [
+   {
+    "slot": "c",
+    "name": "Sinalizador Estimulante",
+    "icon": "img/agents/brimstone-c.webp"
+   },
+   {
+    "slot": "q",
+    "name": "Incendiário",
+    "icon": "img/agents/brimstone-q.webp"
+   },
+   {
+    "slot": "e",
+    "name": "Fumaça Celeste",
+    "icon": "img/agents/brimstone-e.webp"
+   },
+   {
+    "slot": "x",
+    "name": "Ataque Orbital",
+    "icon": "img/agents/brimstone-x.webp"
+   }
+  ]
  },
  {
   "id": "chamber",
@@ -66,11 +117,28 @@
    "mobilidade"
   ],
   "icon": "img/agents/chamber.webp",
-  "skill": {
-   "name": "Marca Registrada",
-   "icon": "img/agents/chamber-c.webp"
-  },
-  "ult": "Tour de Force"
+  "abilities": [
+   {
+    "slot": "c",
+    "name": "Marca Registrada",
+    "icon": "img/agents/chamber-c.webp"
+   },
+   {
+    "slot": "q",
+    "name": "Caçador de Cabeças",
+    "icon": "img/agents/chamber-q.webp"
+   },
+   {
+    "slot": "e",
+    "name": "Rendezvous",
+    "icon": "img/agents/chamber-e.webp"
+   },
+   {
+    "slot": "x",
+    "name": "Tour de Force",
+    "icon": "img/agents/chamber-x.webp"
+   }
+  ]
  },
  {
   "id": "clove",
@@ -85,11 +153,28 @@
    "mobilidade"
   ],
   "icon": "img/agents/clove.webp",
-  "skill": {
-   "name": "Revitalizar",
-   "icon": "img/agents/clove-c.webp"
-  },
-  "ult": "Ainda Não Morri"
+  "abilities": [
+   {
+    "slot": "c",
+    "name": "Revitalizar",
+    "icon": "img/agents/clove-c.webp"
+   },
+   {
+    "slot": "q",
+    "name": "Desvitalização",
+    "icon": "img/agents/clove-q.webp"
+   },
+   {
+    "slot": "e",
+    "name": "Artimanha",
+    "icon": "img/agents/clove-e.webp"
+   },
+   {
+    "slot": "x",
+    "name": "Ainda Não Morri",
+    "icon": "img/agents/clove-x.webp"
+   }
+  ]
  },
  {
   "id": "cypher",
@@ -103,11 +188,28 @@
    "revela"
   ],
   "icon": "img/agents/cypher.webp",
-  "skill": {
-   "name": "Fio-armadilha",
-   "icon": "img/agents/cypher-c.webp"
-  },
-  "ult": "Assalto Neural"
+  "abilities": [
+   {
+    "slot": "c",
+    "name": "Fio-armadilha",
+    "icon": "img/agents/cypher-c.webp"
+   },
+   {
+    "slot": "q",
+    "name": "Jaula Cibernética",
+    "icon": "img/agents/cypher-q.webp"
+   },
+   {
+    "slot": "e",
+    "name": "Câmera de Vigilância",
+    "icon": "img/agents/cypher-e.webp"
+   },
+   {
+    "slot": "x",
+    "name": "Assalto Neural",
+    "icon": "img/agents/cypher-x.webp"
+   }
+  ]
  },
  {
   "id": "deadlock",
@@ -120,11 +222,28 @@
    "concussao"
   ],
   "icon": "img/agents/deadlock.webp",
-  "skill": {
-   "name": "Barreira de Contenção",
-   "icon": "img/agents/deadlock-c.webp"
-  },
-  "ult": "Aniquilação"
+  "abilities": [
+   {
+    "slot": "c",
+    "name": "Barreira de Contenção",
+    "icon": "img/agents/deadlock-c.webp"
+   },
+   {
+    "slot": "q",
+    "name": "Sensor Sônico",
+    "icon": "img/agents/deadlock-q.webp"
+   },
+   {
+    "slot": "e",
+    "name": "GravNet",
+    "icon": "img/agents/deadlock-e.webp"
+   },
+   {
+    "slot": "x",
+    "name": "Aniquilação",
+    "icon": "img/agents/deadlock-x.webp"
+   }
+  ]
  },
  {
   "id": "fade",
@@ -138,11 +257,28 @@
    "revela"
   ],
   "icon": "img/agents/fade.webp",
-  "skill": {
-   "name": "Espreitador",
-   "icon": "img/agents/fade-c.webp"
-  },
-  "ult": "Véu da Noite"
+  "abilities": [
+   {
+    "slot": "c",
+    "name": "Espreitador",
+    "icon": "img/agents/fade-c.webp"
+   },
+   {
+    "slot": "q",
+    "name": "Clausura",
+    "icon": "img/agents/fade-q.webp"
+   },
+   {
+    "slot": "e",
+    "name": "Assombrar",
+    "icon": "img/agents/fade-e.webp"
+   },
+   {
+    "slot": "x",
+    "name": "Véu da Noite",
+    "icon": "img/agents/fade-x.webp"
+   }
+  ]
  },
  {
   "id": "gekko",
@@ -157,11 +293,28 @@
    "dano"
   ],
   "icon": "img/agents/gekko.webp",
-  "skill": {
-   "name": "Mosh Pit",
-   "icon": "img/agents/gekko-c.webp"
-  },
-  "ult": "Thrash"
+  "abilities": [
+   {
+    "slot": "c",
+    "name": "Mosh Pit",
+    "icon": "img/agents/gekko-c.webp"
+   },
+   {
+    "slot": "q",
+    "name": "Wingman",
+    "icon": "img/agents/gekko-q.webp"
+   },
+   {
+    "slot": "e",
+    "name": "Dizzy",
+    "icon": "img/agents/gekko-e.webp"
+   },
+   {
+    "slot": "x",
+    "name": "Thrash",
+    "icon": "img/agents/gekko-x.webp"
+   }
+  ]
  },
  {
   "id": "harbor",
@@ -175,11 +328,28 @@
    "fumaca"
   ],
   "icon": "img/agents/harbor.webp",
-  "skill": {
-   "name": "Temporal",
-   "icon": "img/agents/harbor-c.webp"
-  },
-  "ult": "Acerto de Contas"
+  "abilities": [
+   {
+    "slot": "c",
+    "name": "Temporal",
+    "icon": "img/agents/harbor-c.webp"
+   },
+   {
+    "slot": "q",
+    "name": "Maré Alta",
+    "icon": "img/agents/harbor-q.webp"
+   },
+   {
+    "slot": "e",
+    "name": "Enseada",
+    "icon": "img/agents/harbor-e.webp"
+   },
+   {
+    "slot": "x",
+    "name": "Acerto de Contas",
+    "icon": "img/agents/harbor-x.webp"
+   }
+  ]
  },
  {
   "id": "hush",
@@ -194,11 +364,28 @@
    "mobilidade"
   ],
   "icon": "img/agents/hush.webp",
-  "skill": {
-   "name": "Fluxo",
-   "icon": "img/agents/hush-c.webp"
-  },
-  "ult": "Suspensão"
+  "abilities": [
+   {
+    "slot": "c",
+    "name": "Fluxo",
+    "icon": "img/agents/hush-c.webp"
+   },
+   {
+    "slot": "q",
+    "name": "Lampejo",
+    "icon": "img/agents/hush-q.webp"
+   },
+   {
+    "slot": "e",
+    "name": "Deslocamento",
+    "icon": "img/agents/hush-e.webp"
+   },
+   {
+    "slot": "x",
+    "name": "Suspensão",
+    "icon": "img/agents/hush-x.webp"
+   }
+  ]
  },
  {
   "id": "iso",
@@ -211,11 +398,28 @@
    "fumaca"
   ],
   "icon": "img/agents/iso.webp",
-  "skill": {
-   "name": "Contingência",
-   "icon": "img/agents/iso-c.webp"
-  },
-  "ult": "Contrato de Abate"
+  "abilities": [
+   {
+    "slot": "c",
+    "name": "Contingência",
+    "icon": "img/agents/iso-c.webp"
+   },
+   {
+    "slot": "q",
+    "name": "Centelha Debilitante",
+    "icon": "img/agents/iso-q.webp"
+   },
+   {
+    "slot": "e",
+    "name": "Fluxo Protetor",
+    "icon": "img/agents/iso-e.webp"
+   },
+   {
+    "slot": "x",
+    "name": "Contrato de Abate",
+    "icon": "img/agents/iso-x.webp"
+   }
+  ]
  },
  {
   "id": "jett",
@@ -229,11 +433,28 @@
    "mobilidade"
   ],
   "icon": "img/agents/jett.webp",
-  "skill": {
-   "name": "Erupção das Brumas",
-   "icon": "img/agents/jett-c.webp"
-  },
-  "ult": "Tormenta de Aço"
+  "abilities": [
+   {
+    "slot": "c",
+    "name": "Erupção das Brumas",
+    "icon": "img/agents/jett-c.webp"
+   },
+   {
+    "slot": "q",
+    "name": "Corrente Ascendente",
+    "icon": "img/agents/jett-q.webp"
+   },
+   {
+    "slot": "e",
+    "name": "Brisa de Impulso",
+    "icon": "img/agents/jett-e.webp"
+   },
+   {
+    "slot": "x",
+    "name": "Tormenta de Aço",
+    "icon": "img/agents/jett-x.webp"
+   }
+  ]
  },
  {
   "id": "kayo",
@@ -247,11 +468,28 @@
    "dano"
   ],
   "icon": "img/agents/kayo.webp",
-  "skill": {
-   "name": "FRAG/mento",
-   "icon": "img/agents/kayo-c.webp"
-  },
-  "ult": "ANULAR/cmd"
+  "abilities": [
+   {
+    "slot": "c",
+    "name": "FRAG/mento",
+    "icon": "img/agents/kayo-c.webp"
+   },
+   {
+    "slot": "q",
+    "name": "GRANADA/clarão",
+    "icon": "img/agents/kayo-q.webp"
+   },
+   {
+    "slot": "e",
+    "name": "PONTO/zero",
+    "icon": "img/agents/kayo-e.webp"
+   },
+   {
+    "slot": "x",
+    "name": "ANULAR/cmd",
+    "icon": "img/agents/kayo-x.webp"
+   }
+  ]
  },
  {
   "id": "killjoy",
@@ -264,11 +502,28 @@
    "dano"
   ],
   "icon": "img/agents/killjoy.webp",
-  "skill": {
-   "name": "Nanoenxame",
-   "icon": "img/agents/killjoy-c.webp"
-  },
-  "ult": "Confinamento"
+  "abilities": [
+   {
+    "slot": "c",
+    "name": "Nanoenxame",
+    "icon": "img/agents/killjoy-c.webp"
+   },
+   {
+    "slot": "q",
+    "name": "Robô de Alarme",
+    "icon": "img/agents/killjoy-q.webp"
+   },
+   {
+    "slot": "e",
+    "name": "Torreta",
+    "icon": "img/agents/killjoy-e.webp"
+   },
+   {
+    "slot": "x",
+    "name": "Confinamento",
+    "icon": "img/agents/killjoy-x.webp"
+   }
+  ]
  },
  {
   "id": "miks",
@@ -284,11 +539,28 @@
    "concussao"
   ],
   "icon": "img/agents/miks.webp",
-  "skill": {
-   "name": "Pulso M",
-   "icon": "img/agents/miks-c.webp"
-  },
-  "ult": "Melodia Sísmica"
+  "abilities": [
+   {
+    "slot": "c",
+    "name": "Pulso M",
+    "icon": "img/agents/miks-c.webp"
+   },
+   {
+    "slot": "q",
+    "name": "Harmonia",
+    "icon": "img/agents/miks-q.webp"
+   },
+   {
+    "slot": "e",
+    "name": "Ressonância",
+    "icon": "img/agents/miks-e.webp"
+   },
+   {
+    "slot": "x",
+    "name": "Melodia Sísmica",
+    "icon": "img/agents/miks-x.webp"
+   }
+  ]
  },
  {
   "id": "neon",
@@ -303,11 +575,28 @@
    "concussao"
   ],
   "icon": "img/agents/neon.webp",
-  "skill": {
-   "name": "Via Expressa",
-   "icon": "img/agents/neon-c.webp"
-  },
-  "ult": "Sobrecarga"
+  "abilities": [
+   {
+    "slot": "c",
+    "name": "Via Expressa",
+    "icon": "img/agents/neon-c.webp"
+   },
+   {
+    "slot": "q",
+    "name": "Ricochete Elétrico",
+    "icon": "img/agents/neon-q.webp"
+   },
+   {
+    "slot": "e",
+    "name": "Equipamento Voltaico",
+    "icon": "img/agents/neon-e.webp"
+   },
+   {
+    "slot": "x",
+    "name": "Sobrecarga",
+    "icon": "img/agents/neon-x.webp"
+   }
+  ]
  },
  {
   "id": "omen",
@@ -322,11 +611,28 @@
    "mobilidade"
   ],
   "icon": "img/agents/omen.webp",
-  "skill": {
-   "name": "Passos Tenebrosos",
-   "icon": "img/agents/omen-c.webp"
-  },
-  "ult": "Salto das Sombras"
+  "abilities": [
+   {
+    "slot": "c",
+    "name": "Passos Tenebrosos",
+    "icon": "img/agents/omen-c.webp"
+   },
+   {
+    "slot": "q",
+    "name": "Paranoia",
+    "icon": "img/agents/omen-q.webp"
+   },
+   {
+    "slot": "e",
+    "name": "Manto Sombrio",
+    "icon": "img/agents/omen-e.webp"
+   },
+   {
+    "slot": "x",
+    "name": "Salto das Sombras",
+    "icon": "img/agents/omen-x.webp"
+   }
+  ]
  },
  {
   "id": "phoenix",
@@ -342,11 +648,28 @@
    "dano"
   ],
   "icon": "img/agents/phoenix.webp",
-  "skill": {
-   "name": "Labareda",
-   "icon": "img/agents/phoenix-c.webp"
-  },
-  "ult": "Renascimento"
+  "abilities": [
+   {
+    "slot": "c",
+    "name": "Labareda",
+    "icon": "img/agents/phoenix-c.webp"
+   },
+   {
+    "slot": "q",
+    "name": "Mãos Quentes",
+    "icon": "img/agents/phoenix-q.webp"
+   },
+   {
+    "slot": "e",
+    "name": "Bola Curva",
+    "icon": "img/agents/phoenix-e.webp"
+   },
+   {
+    "slot": "x",
+    "name": "Renascimento",
+    "icon": "img/agents/phoenix-x.webp"
+   }
+  ]
  },
  {
   "id": "raze",
@@ -360,11 +683,28 @@
    "dano"
   ],
   "icon": "img/agents/raze.webp",
-  "skill": {
-   "name": "Bumba",
-   "icon": "img/agents/raze-c.webp"
-  },
-  "ult": "Estraga-prazeres"
+  "abilities": [
+   {
+    "slot": "c",
+    "name": "Bumba",
+    "icon": "img/agents/raze-c.webp"
+   },
+   {
+    "slot": "q",
+    "name": "Carga de Explosivos",
+    "icon": "img/agents/raze-q.webp"
+   },
+   {
+    "slot": "e",
+    "name": "Cartuchos de Tinta",
+    "icon": "img/agents/raze-e.webp"
+   },
+   {
+    "slot": "x",
+    "name": "Estraga-prazeres",
+    "icon": "img/agents/raze-x.webp"
+   }
+  ]
  },
  {
   "id": "reyna",
@@ -378,11 +718,28 @@
    "cura"
   ],
   "icon": "img/agents/reyna.webp",
-  "skill": {
-   "name": "Olhar Voraz",
-   "icon": "img/agents/reyna-c.webp"
-  },
-  "ult": "Imperatriz"
+  "abilities": [
+   {
+    "slot": "c",
+    "name": "Olhar Voraz",
+    "icon": "img/agents/reyna-c.webp"
+   },
+   {
+    "slot": "q",
+    "name": "Devorar",
+    "icon": "img/agents/reyna-q.webp"
+   },
+   {
+    "slot": "e",
+    "name": "Dispensar",
+    "icon": "img/agents/reyna-e.webp"
+   },
+   {
+    "slot": "x",
+    "name": "Imperatriz",
+    "icon": "img/agents/reyna-x.webp"
+   }
+  ]
  },
  {
   "id": "sage",
@@ -395,11 +752,28 @@
    "cura"
   ],
   "icon": "img/agents/sage.webp",
-  "skill": {
-   "name": "Orbe de Barreira",
-   "icon": "img/agents/sage-c.webp"
-  },
-  "ult": "Ressurreição"
+  "abilities": [
+   {
+    "slot": "c",
+    "name": "Orbe de Barreira",
+    "icon": "img/agents/sage-c.webp"
+   },
+   {
+    "slot": "q",
+    "name": "Orbe de Lentidão",
+    "icon": "img/agents/sage-q.webp"
+   },
+   {
+    "slot": "e",
+    "name": "Orbe Curativo",
+    "icon": "img/agents/sage-e.webp"
+   },
+   {
+    "slot": "x",
+    "name": "Ressurreição",
+    "icon": "img/agents/sage-x.webp"
+   }
+  ]
  },
  {
   "id": "skye",
@@ -414,11 +788,28 @@
    "concussao"
   ],
   "icon": "img/agents/skye.webp",
-  "skill": {
-   "name": "Reflorescer",
-   "icon": "img/agents/skye-c.webp"
-  },
-  "ult": "Rastreadores"
+  "abilities": [
+   {
+    "slot": "c",
+    "name": "Reflorescer",
+    "icon": "img/agents/skye-c.webp"
+   },
+   {
+    "slot": "q",
+    "name": "Predador Explosivo",
+    "icon": "img/agents/skye-q.webp"
+   },
+   {
+    "slot": "e",
+    "name": "Luz Desbravadora",
+    "icon": "img/agents/skye-e.webp"
+   },
+   {
+    "slot": "x",
+    "name": "Rastreadores",
+    "icon": "img/agents/skye-x.webp"
+   }
+  ]
  },
  {
   "id": "sova",
@@ -432,11 +823,28 @@
    "dano"
   ],
   "icon": "img/agents/sova.webp",
-  "skill": {
-   "name": "Drone Coruja",
-   "icon": "img/agents/sova-c.webp"
-  },
-  "ult": "Fúria do Caçador"
+  "abilities": [
+   {
+    "slot": "c",
+    "name": "Drone Coruja",
+    "icon": "img/agents/sova-c.webp"
+   },
+   {
+    "slot": "q",
+    "name": "Flecha de Choque",
+    "icon": "img/agents/sova-q.webp"
+   },
+   {
+    "slot": "e",
+    "name": "Flecha Rastreadora",
+    "icon": "img/agents/sova-e.webp"
+   },
+   {
+    "slot": "x",
+    "name": "Fúria do Caçador",
+    "icon": "img/agents/sova-x.webp"
+   }
+  ]
  },
  {
   "id": "tejo",
@@ -451,11 +859,28 @@
    "dano"
   ],
   "icon": "img/agents/tejo.webp",
-  "skill": {
-   "name": "Drone Furtivo",
-   "icon": "img/agents/tejo-c.webp"
-  },
-  "ult": "Armagedom"
+  "abilities": [
+   {
+    "slot": "c",
+    "name": "Drone Furtivo",
+    "icon": "img/agents/tejo-c.webp"
+   },
+   {
+    "slot": "q",
+    "name": "Entrega Especial",
+    "icon": "img/agents/tejo-q.webp"
+   },
+   {
+    "slot": "e",
+    "name": "Rajada Guiada",
+    "icon": "img/agents/tejo-e.webp"
+   },
+   {
+    "slot": "x",
+    "name": "Armagedom",
+    "icon": "img/agents/tejo-x.webp"
+   }
+  ]
  },
  {
   "id": "veto",
@@ -469,11 +894,28 @@
    "mobilidade"
   ],
   "icon": "img/agents/veto.webp",
-  "skill": {
-   "name": "Travessia",
-   "icon": "img/agents/veto-c.webp"
-  },
-  "ult": "Evolução"
+  "abilities": [
+   {
+    "slot": "c",
+    "name": "Travessia",
+    "icon": "img/agents/veto-c.webp"
+   },
+   {
+    "slot": "q",
+    "name": "Imobilidade",
+    "icon": "img/agents/veto-q.webp"
+   },
+   {
+    "slot": "e",
+    "name": "Interceptador",
+    "icon": "img/agents/veto-e.webp"
+   },
+   {
+    "slot": "x",
+    "name": "Evolução",
+    "icon": "img/agents/veto-x.webp"
+   }
+  ]
  },
  {
   "id": "viper",
@@ -487,11 +929,28 @@
    "dano"
   ],
   "icon": "img/agents/viper.webp",
-  "skill": {
-   "name": "Veneno de Cobra",
-   "icon": "img/agents/viper-c.webp"
-  },
-  "ult": "Poço Peçonhento"
+  "abilities": [
+   {
+    "slot": "c",
+    "name": "Veneno de Cobra",
+    "icon": "img/agents/viper-c.webp"
+   },
+   {
+    "slot": "q",
+    "name": "Nuvem Venenosa",
+    "icon": "img/agents/viper-q.webp"
+   },
+   {
+    "slot": "e",
+    "name": "Cortina Tóxica",
+    "icon": "img/agents/viper-e.webp"
+   },
+   {
+    "slot": "x",
+    "name": "Poço Peçonhento",
+    "icon": "img/agents/viper-x.webp"
+   }
+  ]
  },
  {
   "id": "vyse",
@@ -505,11 +964,28 @@
    "dano"
   ],
   "icon": "img/agents/vyse.webp",
-  "skill": {
-   "name": "Espinheiro Cortante",
-   "icon": "img/agents/vyse-c.webp"
-  },
-  "ult": "Jardim de Aço"
+  "abilities": [
+   {
+    "slot": "c",
+    "name": "Espinheiro Cortante",
+    "icon": "img/agents/vyse-c.webp"
+   },
+   {
+    "slot": "q",
+    "name": "Cerca-Viva",
+    "icon": "img/agents/vyse-q.webp"
+   },
+   {
+    "slot": "e",
+    "name": "Rosa Arcana",
+    "icon": "img/agents/vyse-e.webp"
+   },
+   {
+    "slot": "x",
+    "name": "Jardim de Aço",
+    "icon": "img/agents/vyse-x.webp"
+   }
+  ]
  },
  {
   "id": "waylay",
@@ -522,11 +998,28 @@
    "mobilidade"
   ],
   "icon": "img/agents/waylay.webp",
-  "skill": {
-   "name": "Saturação",
-   "icon": "img/agents/waylay-c.webp"
-  },
-  "ult": "Caminhos Convergentes"
+  "abilities": [
+   {
+    "slot": "c",
+    "name": "Saturação",
+    "icon": "img/agents/waylay-c.webp"
+   },
+   {
+    "slot": "q",
+    "name": "Velocidade da Luz",
+    "icon": "img/agents/waylay-q.webp"
+   },
+   {
+    "slot": "e",
+    "name": "Refração",
+    "icon": "img/agents/waylay-e.webp"
+   },
+   {
+    "slot": "x",
+    "name": "Caminhos Convergentes",
+    "icon": "img/agents/waylay-x.webp"
+   }
+  ]
  },
  {
   "id": "yoru",
@@ -540,10 +1033,27 @@
    "mobilidade"
   ],
   "icon": "img/agents/yoru.webp",
-  "skill": {
-   "name": "Distração",
-   "icon": "img/agents/yoru-c.webp"
-  },
-  "ult": "Espionagem Dimensional"
+  "abilities": [
+   {
+    "slot": "c",
+    "name": "Distração",
+    "icon": "img/agents/yoru-c.webp"
+   },
+   {
+    "slot": "q",
+    "name": "Ponto Cego",
+    "icon": "img/agents/yoru-q.webp"
+   },
+   {
+    "slot": "e",
+    "name": "Passagem Dimensional",
+    "icon": "img/agents/yoru-e.webp"
+   },
+   {
+    "slot": "x",
+    "name": "Espionagem Dimensional",
+    "icon": "img/agents/yoru-x.webp"
+   }
+  ]
  }
 ]

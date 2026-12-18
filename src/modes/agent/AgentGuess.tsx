@@ -69,7 +69,7 @@ export default function AgentGuess() {
             key={`${practice}-${answer.key}`}
             misses={guesses.length}
             hints={[
-              { at: 3, label: 'Habilidade', body: <img className="skill-hint" src={asset(answer.skill.icon)} alt="Ícone de uma habilidade do agente" /> },
+              { at: 3, label: 'Habilidade', body: <img className="skill-hint" src={asset(answer.abilities[0].icon)} alt="Ícone de uma habilidade do agente" /> },
               { at: 5, label: 'Ultimate', body: <>A ultimate se chama <b>{answer.ult}</b>.</> },
               { at: 7, label: 'Rosto', body: <img className="photo-hint" src={asset(answer.icon)} alt="Rosto borrado do agente" /> },
             ]}

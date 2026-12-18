@@ -36,15 +36,48 @@ export function dayNumber(date: string, launch: string) {
   return (time(date) - time(launch)) / 86_400_000 + 1
 }
 
+/** Ordem sorteada de cada volta: nada repete até tudo ter saído. */
+function cycleOrder<T>(items: T[], name: string, cycle: number): T[] {
+  let seed = 2166136261
+  for (const c of `valodle:${name}:${cycle}`) seed = Math.imul(seed ^ c.charCodeAt(0), 16777619)
+  const random = () => {
+    seed = (seed + 0x6d2b79f5) | 0
+    let t = Math.imul(seed ^ (seed >>> 15), 1 | seed)
+    t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t
+    return ((t ^ (t >>> 14)) >>> 0) / 4294967296
+  }
+  const order = [...items]
+  for (let i = order.length - 1; i > 0; i--) {
+    const j = Math.floor(random() * (i + 1))
+    const tmp = order[i]
+    order[i] = order[j]
+    order[j] = tmp
+  }
+  return order
+}
+
+/** Item do dia número `day` (começa em 1), igual pra todo mundo. */
+export function dailyPick<T>(items: T[], name: string, day: number): T {
+  const n = items.length
+  const i = day - 1
+  return cycleOrder(items, name, Math.floor(i / n))[((i % n) + n) % n]
+}
+
+export function randomPick<T>(items: T[], not?: T): T {
+  const pool = items.filter((x) => x !== not)
+  return pool[Math.floor(Math.random() * pool.length)]
+}
+
 /** Progresso de um modo diário (salvo no navegador) e do treino (não salvo). */
-export function useDaily<T extends { key: string }>({ saveKey, items, daily, random }: {
+export function useDaily<T extends { key: string }, A extends T = T>({ saveKey, items, daily, random }: {
   saveKey: string
   items: Map<string, T>
-  daily: (date: string) => T
-  random: (not?: T) => T
+  /** a resposta pode trazer mais dados que um palpite (ex.: o enigma do dia) */
+  daily: (date: string) => A
+  random: (not?: A) => A
 }) {
   const [save, setSave] = useState<Save>(() => load(saveKey))
-  const [practice, setPractice] = useState<{ answer: T; guesses: string[]; gaveUp?: boolean } | null>(null)
+  const [practice, setPractice] = useState<{ answer: A; guesses: string[]; gaveUp?: boolean } | null>(null)
 
   useEffect(() => {
     localStorage.setItem(saveKey, JSON.stringify(save))

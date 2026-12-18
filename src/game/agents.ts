@@ -2,7 +2,7 @@ import data from '../data/agents.json'
 import profiles from '../data/current.json'
 import { countryName } from './players'
 import type { Clue } from './players'
-import { dayNumber } from './daily'
+import { dailyPick, dayNumber, randomPick } from './daily'
 import type { Role } from './types'
 
 export interface Agent {
@@ -17,7 +17,8 @@ export interface Agent {
   release: string
   kit: string[]
   icon: string
-  skill: { name: string; icon: string }
+  /** C, Q, E e X (ultimate) */
+  abilities: { slot: string; name: string; icon: string }[]
   ult: string
   /** quantos pros da base têm este agente entre os 3 mais jogados da carreira */
   pros: number
@@ -33,6 +34,7 @@ export const AGENTS: Agent[] = data.map(({ id, role, gender, ...a }) => ({
   key: id,
   role: role as Role,
   gender: gender as Agent['gender'],
+  ult: a.abilities.find((b) => b.slot === 'x')!.name,
   pros: pros.get(id) ?? 0,
 }))
 
@@ -88,33 +90,5 @@ export function compareAgents(guess: Agent, answer: Agent) {
 /** Dia 1 do agente do dia */
 export const AGENT_LAUNCH = '2026-12-15'
 
-/** Ordem sorteada dos agentes em cada volta: ninguém repete até todos terem saído. */
-function cycleOrder(cycle: number): Agent[] {
-  let seed = 2166136261
-  for (const c of `valodle:agente:${cycle}`) seed = Math.imul(seed ^ c.charCodeAt(0), 16777619)
-  const random = () => {
-    seed = (seed + 0x6d2b79f5) | 0
-    let t = Math.imul(seed ^ (seed >>> 15), 1 | seed)
-    t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t
-    return ((t ^ (t >>> 14)) >>> 0) / 4294967296
-  }
-  const order = [...AGENTS]
-  for (let i = order.length - 1; i > 0; i--) {
-    const j = Math.floor(random() * (i + 1))
-    const tmp = order[i]
-    order[i] = order[j]
-    order[j] = tmp
-  }
-  return order
-}
-
-export function dailyAgent(date: string): Agent {
-  const day = dayNumber(date, AGENT_LAUNCH) - 1
-  const n = AGENTS.length
-  return cycleOrder(Math.floor(day / n))[((day % n) + n) % n]
-}
-
-export function randomAgent(not?: Agent): Agent {
-  const pool = AGENTS.filter((a) => a !== not)
-  return pool[Math.floor(Math.random() * pool.length)]
-}
+export const dailyAgent = (date: string) => dailyPick(AGENTS, 'agente', dayNumber(date, AGENT_LAUNCH))
+export const randomAgent = (not?: Agent) => randomPick(AGENTS, not)

@@ -16,7 +16,9 @@ Jogos diários de adivinhação de Valorant, no estilo dos "-dle".
 - **Adivinhe o Agente** ✅ — o agente do dia, com pistas de função, gênero, país, kit, lançamento e quantos pros da base jogam com ele. Também tem treino e dicas (3, 5 e 7 erros).
   - Nenhum agente repete até todos terem saído.
   - Agente novo: adicione em `scripts/data/agents-meta.json` e rode `npm run data:agents` (nomes, habilidades e imagens vêm da valorant-api.com).
-- Habilidade, Falas, Emoji — em breve.
+- **Habilidade** ✅ — descubra o agente pelo ícone (girado) de uma habilidade.
+- **Falas** ✅ — descubra o agente por uma fala curta em inglês, com tradução nossa. Frases em `src/data/quotes.json`; agente sem fala conferida fica de fora.
+- **Emoji** ✅ — cinco emojis por agente, um a mais a cada erro. Lista em `src/data/emojis.json`.
 
 ## Rodando
 
@@ -51,7 +53,7 @@ Para adicionar um evento novo, inclua o id/slug dele na lista `EVENTS` de `scrip
 
 O site é publicado no GitHub Pages (https://gamedevbreno.github.io/Valodle/) pelo workflow `.github/workflows/deploy.yml` a cada push na `main`. O `base` do Vite é `/Valodle/` no build; com domínio próprio, troque para `/`.
 
-Visitas: GoatCounter (sem cookies), painel em https://brenoh1810.goatcounter.com. Além da abertura do site, cada modo aberto conta como uma página (`/pro`, `/agente` e `/mayhem`). Acessos em localhost não são contados.
+Visitas: GoatCounter (sem cookies), painel em https://brenoh1810.goatcounter.com. Além da abertura do site, cada modo aberto conta como uma página (`/pro`, `/agente`, `/habilidade`, `/falas`, `/emoji` e `/mayhem`). Acessos em localhost não são contados.
 
 ## Estrutura
 
@@ -63,6 +65,7 @@ Visitas: GoatCounter (sem cookies), painel em https://brenoh1810.goatcounter.com
 - `src/modes/mayhem/` — interface do modo Champions Mayhem
 - `src/modes/classic/` — interface do modo Adivinhe o Pro
 - `src/modes/agent/` — interface do modo Adivinhe o Agente (comparação em `src/game/agents.ts`)
+- `src/modes/puzzle/` — modos Habilidade, Falas e Emoji (base comum em `AgentPuzzle.tsx`)
 - `src/components/Guess.tsx` e `src/game/daily.ts` — peças comuns dos modos de adivinhar
 
 ## Aviso
