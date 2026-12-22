@@ -11,7 +11,7 @@ interface Save {
   lastWin?: string
 }
 
-function load(saveKey: string): Save {
+export function loadDaily(saveKey: string): Save {
   const empty: Save = { date: today(), guesses: [], wins: 0, streak: 0, best: 0 }
   try {
     const s = { ...empty, ...JSON.parse(localStorage.getItem(saveKey) ?? '{}') } as Save
@@ -89,7 +89,7 @@ export function useDaily<T extends { key: string }, A extends T = T>({ saveKey, 
   daily: (date: string) => A
   random: (not?: A) => A
 }) {
-  const [save, setSave] = useState<Save>(() => load(saveKey))
+  const [save, setSave] = useState<Save>(() => loadDaily(saveKey))
   const [practice, setPractice] = useState<{ answer: A; guesses: string[]; gaveUp?: boolean } | null>(null)
 
   useEffect(() => {

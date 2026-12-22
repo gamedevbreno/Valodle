@@ -228,7 +228,7 @@ function ShareResult({ title, rows }: { title: string; rows: Clue[][] }) {
 }
 
 /** Tempo até a meia-noite. */
-function Countdown() {
+export function Countdown() {
   const [left, setLeft] = useState('')
   useEffect(() => {
     const tick = () => {

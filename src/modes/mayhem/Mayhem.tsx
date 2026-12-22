@@ -10,25 +10,10 @@ import RoleIcon from '../../components/RoleIcon'
 import { Avatar, TeamBadge } from '../../components/Media'
 import Tournament from './Tournament'
 import { agentName } from '../../game/labels'
+import { loadStats, STATS_KEY, type Stats } from './stats'
 
 const MAX_REROLLS = 3
 const ROLL_MS = 650
-const STATS_KEY = 'valodle.mayhem.stats'
-
-interface Stats {
-  played: number
-  titles: number
-  finals: number
-}
-
-function loadStats(): Stats {
-  try {
-    return { played: 0, titles: 0, finals: 0, ...JSON.parse(localStorage.getItem(STATS_KEY) ?? '{}') }
-  } catch {
-    return { played: 0, titles: 0, finals: 0 }
-  }
-}
-
 /** Em qual vaga o jogador entraria agora (função dele primeiro, depois Flex). */
 function slotFor(player: Player, picks: Pick[]): Role | null {
   if (picks.some((p) => p.player.name === player.name)) return null
