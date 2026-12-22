@@ -288,7 +288,6 @@ main.classic, .mode-card.classic { --accent: #ff586a; }
   transition: box-shadow .15s, transform .15s;
 }
 .team-card:hover:not(:disabled) { box-shadow: inset 0 0 0 1px var(--team), inset 4px 0 0 var(--team); transform: translateX(3px); }
-.team-card[aria-pressed="true"] { box-shadow: inset 0 0 0 1px var(--team), inset 4px 0 0 var(--team); }
 .team-card:disabled { cursor: default; }
 .is-rolling .team-card { animation: none; filter: blur(.6px); opacity: .85; }
 .is-rolling .team-players { visibility: hidden; }
@@ -314,9 +313,6 @@ main.classic, .mode-card.classic { --accent: #ff586a; }
 .team-players .dim { opacity: .3; text-decoration: line-through; }
 @media (max-width: 520px) { .team-players { grid-template-columns: repeat(2, 1fr); } .title-badge { display: none; } }
 
-.team-confirm { margin-top: 14px; padding: 12px; border: 1px solid var(--line2); background: var(--bg2); }
-.team-confirm p { margin: 0 0 10px; }
-.team-confirm-actions { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 8px; }
 .reroll { display: flex; align-items: center; justify-content: center; gap: 14px; margin-top: 16px; }
 .pips { display: flex; gap: 5px; }
 .pips i { width: 10px; height: 10px; border: 1px solid var(--line2); transform: rotate(45deg); }

@@ -34,7 +34,6 @@ export default function Mayhem() {
   const [picks, setPicks] = useState<Pick[]>([])
   const [offer, setOffer] = useState<TeamSeason[] | null>(null)
   const [rolling, setRolling] = useState<TeamSeason[] | null>(null)
-  const [pendingTeam, setPendingTeam] = useState<TeamSeason | null>(null)
   const [chosen, setChosen] = useState<TeamSeason | null>(null)
   const [rerolls, setRerolls] = useState(MAX_REROLLS)
   const [result, setResult] = useState<TournamentResult | null>(null)
@@ -56,7 +55,6 @@ export default function Mayhem() {
   /** Sorteio com efeito de "roleta" antes de revelar os 3 times. */
   function spin() {
     const final = drawTeams(picks)
-    setPendingTeam(null)
     setOffer(null)
     const started = Date.now()
     setRolling(shuffle(TEAMS).slice(0, 3))
@@ -76,12 +74,6 @@ export default function Mayhem() {
     if (rerolls === 0 || rolling || chosen) return
     setRerolls(rerolls - 1)
     spin()
-  }
-
-  function confirmTeam() {
-    if (!pendingTeam || rolling || chosen) return
-    setChosen(pendingTeam)
-    setPendingTeam(null)
   }
 
   function pickPlayer(player: Player) {
@@ -111,7 +103,6 @@ export default function Mayhem() {
 
   function reset() {
     setPicks([])
-    setPendingTeam(null)
     setOffer(null)
     setChosen(null)
     setRerolls(MAX_REROLLS)
@@ -163,8 +154,7 @@ export default function Mayhem() {
                         key={rolling ? `r${i}` : t.id}
                         className="team-card"
                         style={{ ...teamVar(t.color), animationDelay: rolling ? '0s' : `${i * 70}ms` }}
-                        aria-pressed={pendingTeam?.id === t.id}
-                        onClick={() => setPendingTeam(t)}
+                        onClick={() => setChosen(t)}
                         disabled={!!rolling}
                       >
                         <div className="team-card-head">
@@ -187,18 +177,6 @@ export default function Mayhem() {
                       </button>
                     ))}
                   </div>
-                  {pendingTeam && (
-                    <div className="team-confirm">
-                      <p>
-                        Confirmar <strong>{pendingTeam.team} {pendingTeam.year}</strong>?
-                        Os ratings serão revelados e o time ficará travado nesta rodada.
-                      </p>
-                      <div className="team-confirm-actions">
-                        <button className="btn ghost" onClick={() => setPendingTeam(null)}>Cancelar</button>
-                        <button className="btn primary" autoFocus onClick={confirmTeam}>Escolher este time</button>
-                      </div>
-                    </div>
-                  )}
                   <div className="reroll">
                     <button className="btn ghost" disabled={rerolls === 0 || !!rolling} onClick={reroll}>
                       ↻ Novo sorteio
@@ -313,7 +291,7 @@ export default function Mayhem() {
           </div>
           <p className="hint">
             Cada jogador entra na vaga da função dele; se ela já estiver ocupada, vai pro Flex.
-            Os ratings só aparecem quando o elenco fecha.
+            Na escalação, os ratings aparecem quando o elenco fecha.
           </p>
         </section>
       </div>
