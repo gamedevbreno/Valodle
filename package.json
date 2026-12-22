@@ -11,7 +11,7 @@
     "data:refresh": "node scripts/build-data.ts --refresh",
     "data:players": "node scripts/build-data.ts --refresh-players",
     "data:agents": "node scripts/build-agents.ts",
-    "test": "node --test scripts/test-daily.mjs"
+    "test": "node --test scripts/test-daily.mjs scripts/test-tournament.mjs"
   },
   "dependencies": {
     "@fontsource/barlow": "^5.3.1",

@@ -1,4 +1,5 @@
-import { useMemo, useState } from 'react'
+import { useEffect, useMemo, useRef, useState } from 'react'
+import MatchCenter, { MatchPreview } from './MatchCenter'
 import { TeamBadge } from '../../components/Media'
 import { PHASE, PLACEMENT_LABEL } from '../../game/simulate'
 import { shareText } from '../../game/share'
@@ -34,6 +35,10 @@ export default function Tournament({ result, picks, onUserDone, onReset }: {
   const [tab, setTab] = useState<Tab>('groups')
   const [selectedId, setSelectedId] = useState<string | null>(null)
 
+  const [playing, setPlaying] = useState<Match | null>(null)
+  const [speed, setSpeed] = useState(1)
+  const center = useRef<HTMLDivElement>(null)
+  const upcoming = result.userMatches.find(m => m.phase > step)
   const userDone = step >= result.userLastPhase
   const allDone = step >= PHASE.final
   // O detalhe só aparece na aba a que a partida pertence.
@@ -45,54 +50,62 @@ export default function Tournament({ result, picks, onUserDone, onReset }: {
     setStep(next)
     setTab(next >= PHASE.quarters ? 'bracket' : 'groups')
     const shown = result.userMatches.filter((m) => m.phase <= next)
-    setSelectedId(next >= PHASE.final && userDone ? 'f' : shown[shown.length - 1]?.id ?? null)
+    setSelectedId(next === PHASE.final && (userDone || result.userLastPhase < PHASE.quarters)
+      ? 'f' : shown.at(-1)?.id ?? null)
     if (!userDone && next >= result.userLastPhase) onUserDone(result.placement)
   }
 
-  function advance() {
-    let next = step + 1
-    // Quem classificou (ou caiu) sem decisiva não precisa de um clique só pra ela.
-    if (next === PHASE.second && !result.userMatches.some((m) => m.phase === PHASE.decider)) next = PHASE.decider
-    revealUpTo(next)
+  function finishMatch() {
+    if (!playing) return
+    setPlaying(null)
+    // Reprises não mexem no andamento nem no histórico de campanhas.
+    if (playing.phase <= step) return
+    const skipDecider = playing.phase === PHASE.second && !result.userMatches.some(m => m.phase === PHASE.decider)
+    revealUpTo(skipDecider ? PHASE.decider : playing.phase)
   }
 
-  const groupsOver = step === PHASE.decider && !userDone
+  useEffect(() => {
+    center.current?.scrollIntoView({ block: 'start' })
+  }, [playing, selectedId])
+
   const phaseMatches = (phase: number) => result.matches.filter((m) => m.phase === phase)
 
   return (
-    <div className="tournament">
-      <div className="panel-title">
-        <small>Champions</small>
-        <h2>{tab === 'groups' ? 'Fase de grupos' : 'Chaveamento'}</h2>
-      </div>
+    <div className="tournament" ref={center}>
+      {userDone && !playing && <Finale placement={result.placement} />}
+
+      {playing ? (
+        <MatchCenter key={`live-${playing.id}`} match={playing}
+          playback={{ speed, onSpeed: setSpeed, onFinish: finishMatch }} />
+      ) : selected ? (
+        <MatchCenter key={selected.id} match={selected} onReplay={() => setPlaying(selected)} />
+      ) : upcoming && <MatchPreview match={upcoming} />}
+
+      {!playing && (
+        <div className="tournament-actions">
+          {upcoming && (
+            <button className="btn primary big" onClick={() => setPlaying(upcoming)}>
+              {PLAY_LABEL[upcoming.phase]} · {upcoming.a.isUser ? upcoming.b.team?.tag : upcoming.a.team?.tag}
+            </button>
+          )}
+          {userDone && (
+            <>
+              <button className="btn primary big" onClick={onReset}>Jogar de novo</button>
+              <ShareButton picks={picks} result={result} />
+            </>
+          )}
+          {!allDone && (
+            <button className="btn ghost" onClick={() => revealUpTo(PHASE.final)}>
+              {userDone ? 'Ver quem foi campeão' : 'Ver tudo'}
+            </button>
+          )}
+        </div>
+      )}
 
       <div className="tabs">
         <button className={tab === 'groups' ? 'on' : ''} aria-pressed={tab === 'groups'} onClick={() => setTab('groups')}>Grupos</button>
         <button className={tab === 'bracket' ? 'on' : ''} aria-pressed={tab === 'bracket'} onClick={() => setTab('bracket')}>Chaveamento</button>
       </div>
-
-      {userDone && <Finale placement={result.placement} />}
-
-      <div className="tournament-actions">
-        {!userDone && (groupsOver && tab === 'groups' ? (
-          <button className="btn primary big" onClick={() => setTab('bracket')}><span>Ver chaveamento</span></button>
-        ) : (
-          <button className="btn primary big" onClick={advance}><span>{PLAY_LABEL[step + 1]}</span></button>
-        ))}
-        {userDone && (
-          <>
-            <button className="btn primary big" onClick={onReset}><span>Jogar de novo</span></button>
-            <ShareButton picks={picks} result={result} />
-          </>
-        )}
-        {!allDone && (
-          <button className="btn ghost" onClick={() => revealUpTo(PHASE.final)}>
-            {userDone ? 'Ver quem foi campeão' : 'Ver tudo'}
-          </button>
-        )}
-      </div>
-
-      {selected && <MatchDetail key={selected.id} match={selected} />}
 
       {tab === 'groups' ? (
         <div className="groups">
@@ -103,6 +116,7 @@ export default function Tournament({ result, picks, onUserDone, onReset }: {
               matches={result.matches.filter((m) => m.group === g.name && m.phase <= step)}
               selectedId={selectedId}
               onSelect={setSelectedId}
+              disabled={!!playing}
             />
           ))}
         </div>
@@ -123,6 +137,7 @@ export default function Tournament({ result, picks, onUserDone, onReset }: {
                         match={m}
                         known={step >= phase - 1}
                         played={step >= phase}
+                        disabled={!!playing}
                         selected={selectedId === m.id}
                         onSelect={() => setSelectedId(m.id)}
                       />
@@ -145,7 +160,7 @@ export default function Tournament({ result, picks, onUserDone, onReset }: {
           </div>
         </div>
       )}
-      <p className="hint center">Clique em qualquer partida já jogada pra ver os mapas.</p>
+      {step >= 0 && !playing && <p className="hint center">Selecione uma partida para rever os rounds e as estatísticas.</p>}
     </div>
   )
 }
@@ -160,8 +175,8 @@ function EntrantName({ entrant }: { entrant: Entrant }) {
   )
 }
 
-function BracketMatch({ match: m, known, played, selected, onSelect }: {
-  match: Match; known: boolean; played: boolean; selected: boolean; onSelect: () => void
+function BracketMatch({ match: m, known, played, selected, disabled, onSelect }: {
+  match: Match; known: boolean; played: boolean; selected: boolean; disabled: boolean; onSelect: () => void
 }) {
   const side = (e: Entrant, score: number) => (
     <span className={`bm-side ${played ? (m.winner === e ? 'won' : 'lost') : ''}`}>
@@ -172,7 +187,7 @@ function BracketMatch({ match: m, known, played, selected, onSelect }: {
   return (
     <button
       className={`bm ${known && isUserMatch(m) ? 'mine' : ''} ${selected && played ? 'selected' : ''}`}
-      disabled={!played}
+      disabled={!played || disabled}
       onClick={onSelect}
     >
       {side(m.a, m.scoreA)}
@@ -181,8 +196,8 @@ function BracketMatch({ match: m, known, played, selected, onSelect }: {
   )
 }
 
-function GroupCard({ group, matches, selectedId, onSelect }: {
-  group: Group; matches: Match[]; selectedId: string | null; onSelect: (id: string) => void
+function GroupCard({ group, matches, selectedId, disabled, onSelect }: {
+  group: Group; matches: Match[]; selectedId: string | null; disabled: boolean; onSelect: (id: string) => void
 }) {
   const rows = group.teams
     .map((t) => ({
@@ -212,6 +227,7 @@ function GroupCard({ group, matches, selectedId, onSelect }: {
               key={m.id}
               className={`gm ${selectedId === m.id ? 'selected' : ''} ${isUserMatch(m) ? 'mine' : ''}`}
               title={`${m.label}: ${m.a.name} ${m.scoreA} a ${m.scoreB} ${m.b.name}`}
+              disabled={disabled}
               onClick={() => onSelect(m.id)}
             >
               <small>{m.label}</small>
@@ -222,39 +238,6 @@ function GroupCard({ group, matches, selectedId, onSelect }: {
           ))}
         </div>
       )}
-    </div>
-  )
-}
-
-/** Placar e mapas da partida selecionada; o time do jogador fica sempre à esquerda. */
-function MatchDetail({ match: m }: { match: Match }) {
-  const flip = m.b.isUser
-  const [left, right] = flip ? [m.b, m.a] : [m.a, m.b]
-  const [sl, sr] = flip ? [m.scoreB, m.scoreA] : [m.scoreA, m.scoreB]
-  const mine = isUserMatch(m)
-  const tone = mine ? (m.winner.isUser ? 'win' : 'loss') : 'neutral'
-  return (
-    <div className={`match ${tone}`}>
-      <div className="match-head">
-        <span className="stage">{m.group ? `Grupo ${m.group} · ` : ''}{m.label} · MD{m.bestOf}</span>
-        {mine && <span className={`result-tag ${tone}`}>{m.winner.isUser ? 'Vitória' : 'Derrota'}</span>}
-      </div>
-      <div className="match-line">
-        <span className="side left"><EntrantName entrant={left} /></span>
-        <span className="score">{sl}<i>:</i>{sr}</span>
-        <span className="side"><EntrantName entrant={right} /></span>
-      </div>
-      <div className="maps">
-        {m.maps.map((x, k) => {
-          const [l, r] = flip ? [x.b, x.a] : [x.a, x.b]
-          return (
-            <span key={x.map} className={mine ? (l > r ? 'mw' : 'ml') : ''} style={{ animationDelay: `${100 + k * 180}ms` }}>
-              <small>{x.map}</small>
-              <b>{l}–{r}</b>
-            </span>
-          )
-        })}
-      </div>
     </div>
   )
 }

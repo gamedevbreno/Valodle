@@ -1,4 +1,4 @@
-import type { TeamSeason } from './types'
+import type { Player, TeamSeason } from './types'
 import { teamStrength } from './strength'
 
 export const MAP_POOL = [
@@ -25,12 +25,25 @@ export interface Entrant {
   id: string
   name: string
   strength: number
+  players: Player[]
   /** ausente no time do jogador */
   team?: TeamSeason
   isUser: boolean
 }
 
+export type Side = 'a' | 'b'
+
+export interface Round {
+  winner: Side
+  attack: Side
+  reason: 'Eliminação' | 'Spike detonada' | 'Spike desarmada' | 'Tempo esgotado'
+  // Índices no elenco de cada lado. Cada abate tem uma morte correspondente.
+  kills: Record<Side, number[]>
+  deaths: Record<Side, number[]>
+}
+
 export interface MapResult {
+  rounds: Round[]
   map: string
   a: number
   b: number
@@ -64,22 +77,69 @@ export interface Group {
   qualified: [Entrant, Entrant]
 }
 
-/** Simula um mapa round a round: primeiro a 13, prorrogação com vantagem de 2. */
-function playMap(map: string, strengthA: number, strengthB: number): MapResult {
-  // "Forma do dia" em cada mapa, pra permitir zebras.
-  const a = strengthA + gaussian() * 2.5
-  const b = strengthB + gaussian() * 2.5
-  const p = 1 / (1 + Math.exp(-(a - b) / 22))
+/** Cada metade tem seu pistol. No overtime a troca de lado é a cada round. */
+function attackingSide(first: Side, round: number): Side {
+  const same = round < 12 || (round >= 24 && round % 2 === 0)
+  return same ? first : first === 'a' ? 'b' : 'a'
+}
+
+/** Distribui os abates simulados pelo elenco com peso maior para os ratings altos. */
+function shooter(players: Player[]): number {
+  const weights = players.map(p => Math.exp((p.rating - 85) / 24))
+  let draw = Math.random() * weights.reduce((sum, weight) => sum + weight, 0)
+  for (let i = 0; i < weights.length; i++) {
+    draw -= weights[i]
+    if (draw <= 0) return i
+  }
+  return weights.length - 1
+}
+
+function playRound(a: Entrant, b: Entrant, attack: Side, winner: Side): Round {
+  const byObjective = Math.random() < 0.27
+  const reason = !byObjective ? 'Eliminação' : winner === attack ? 'Spike detonada'
+    : Math.random() < 0.8 ? 'Spike desarmada' : 'Tempo esgotado'
+  const kills: Round['kills'] = { a: [], b: [] }
+  const deaths: Round['deaths'] = { a: [], b: [] }
+  const alive = { a: [0, 1, 2, 3, 4], b: [0, 1, 2, 3, 4] }
+  const teams = { a, b }
+  const loser = winner === 'a' ? 'b' : 'a'
+  const losingKills = alive[loser].slice(1).filter(() => Math.random() < 0.65).length
+  const winningKills = byObjective ? 2 + Math.floor(Math.random() * 3) : 5
+  // A última eliminação encerra o round. Nos demais, a ordem das trocas varia.
+  const trades = shuffle<Side>([
+    ...Array<Side>(losingKills).fill(loser),
+    ...Array<Side>(winningKills - 1).fill(winner),
+  ])
+  for (const side of [...trades, winner]) {
+    const target = side === 'a' ? 'b' : 'a'
+    const index = shooter(alive[side].map(i => teams[side].players[i]))
+    kills[side].push(alive[side][index])
+    const [victim] = alive[target].splice(Math.floor(Math.random() * alive[target].length), 1)
+    deaths[target].push(victim)
+  }
+  return { winner, attack, reason, kills, deaths }
+}
+
+/** A vantagem econômica é maior após o pistol e zera na troca de lados e no OT. */
+function playMap(map: string, a: Entrant, b: Entrant): MapResult {
+  const form = a.strength - b.strength + (gaussian() - gaussian()) * 2.5
+  const first = Math.random() < 0.5 ? 'a' : 'b'
+  const rounds: Round[] = []
   let x = 0
   let y = 0
-  for (;;) {
-    if (Math.random() < p) x++
+  while (Math.max(x, y) < 13 || Math.abs(x - y) < 2) {
+    const n = rounds.length
+    const attack = attackingSide(first, n)
+    const halfRound = n % 12
+    const economy = n >= 24 || !halfRound ? 0 : halfRound === 1 ? 22 : 3
+    const edge = rounds[n - 1]?.winner === 'a' ? economy : -economy
+    const p = 1 / (1 + Math.exp(-(form + edge) / 22))
+    const winner = Math.random() < p ? 'a' : 'b'
+    rounds.push(playRound(a, b, attack, winner))
+    if (winner === 'a') x++
     else y++
-    const overtime = x >= 12 && y >= 12
-    if (!overtime && (x === 13 || y === 13)) break
-    if (overtime && Math.abs(x - y) === 2) break
   }
-  return { map, a: x, b: y }
+  return { map, a: x, b: y, rounds }
 }
 
 function playMatch(
@@ -92,7 +152,7 @@ function playMatch(
   let scoreA = 0
   let scoreB = 0
   for (const name of shuffle(MAP_POOL).slice(0, info.bestOf)) {
-    const r = playMap(name, a.strength, b.strength)
+    const r = playMap(name, a, b)
     maps.push(r)
     if (r.a > r.b) scoreA++
     else scoreB++
@@ -126,14 +186,14 @@ export interface TournamentResult {
 const GROUP_NAMES = ['A', 'B', 'C', 'D']
 
 /** 15 times históricos (um por organização) + o time do jogador. */
-function drawEntrants(usStrength: number, pool: TeamSeason[]): Entrant[] {
+function drawEntrants(usStrength: number, pool: TeamSeason[], players: Player[]): Entrant[] {
   const orgs = new Set<string>()
-  const entrants: Entrant[] = [{ id: 'user', name: 'Seu time', strength: usStrength, isUser: true }]
+  const entrants: Entrant[] = [{ id: 'user', name: 'Seu time', strength: usStrength, players, isUser: true }]
   for (const team of shuffle(pool)) {
     if (entrants.length === 16) break
     if (orgs.has(team.team)) continue
     orgs.add(team.team)
-    entrants.push({ id: team.id, name: team.team, strength: teamStrength(team), team, isUser: false })
+    entrants.push({ id: team.id, name: team.team, strength: teamStrength(team), players: team.players, team, isUser: false })
   }
   return entrants
 }
@@ -144,8 +204,8 @@ function drawEntrants(usStrength: number, pool: TeamSeason[]): Entrant[] {
  * - quartas e semi em MD3, final em MD5
  * Os grupos são sorteados por potes de força, um time de cada pote.
  */
-export function runTournament(usStrength: number, pool: TeamSeason[]): TournamentResult {
-  const seeded = drawEntrants(usStrength, pool).sort((x, y) => y.strength - x.strength)
+export function runTournament(usStrength: number, pool: TeamSeason[], players: Player[]): TournamentResult {
+  const seeded = drawEntrants(usStrength, pool, players).sort((x, y) => y.strength - x.strength)
   const pots = [0, 1, 2, 3].map((i) => shuffle(seeded.slice(i * 4, i * 4 + 4)))
   const matches: Match[] = []
 

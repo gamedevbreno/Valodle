@@ -499,36 +499,6 @@ main.classic, .mode-card.classic { --accent: #ff586a; }
 .champion-box.on { border: 1px solid var(--gold); background: rgba(245, 197, 66, .08); animation: pop .4s ease both; }
 .champion-box.on .cup { filter: none; opacity: 1; }
 
-/* Detalhe da partida */
-.match {
-  background: var(--bg2); box-shadow: inset 0 0 0 1px var(--line); padding: 12px 16px; margin-top: 18px;
-  border-left: 4px solid var(--line2); animation: slide-in .35s ease both;
-}
-.match.win { border-left-color: var(--green); }
-.match.loss { border-left-color: var(--red); }
-.match-head { display: flex; justify-content: space-between; align-items: center; font-size: 12px; color: var(--muted); text-transform: uppercase; letter-spacing: 1.5px; }
-.result-tag { font-family: var(--display); font-weight: 800; letter-spacing: 2px; }
-.result-tag.win { color: var(--green); }
-.result-tag.loss { color: var(--red); }
-.match-line { display: grid; grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr); gap: 14px; align-items: center; margin: 6px 0 10px; }
-.side { font-family: var(--display); font-weight: 800; font-size: 17px; text-transform: uppercase; letter-spacing: .5px; }
-.side { min-width: 0; display: flex; }
-.side.left { justify-content: flex-end; }
-.score { font-family: var(--display); font-weight: 800; font-size: 32px; line-height: 1; }
-.score i { font-style: normal; color: var(--muted); margin: 0 4px; }
-.maps { display: flex; flex-wrap: wrap; gap: 6px; justify-content: center; }
-.maps span {
-  display: grid; justify-items: center; min-width: 74px; padding: 4px 10px;
-  background: var(--panel); box-shadow: inset 0 -2px 0 var(--line2);
-  animation: pop .3s ease both;
-}
-.maps small { font-size: 11px; text-transform: uppercase; letter-spacing: 1px; color: var(--muted); }
-.maps b { font-family: var(--display); font-weight: 800; font-size: 17px; }
-.maps .mw { box-shadow: inset 0 -2px 0 var(--green); }
-.maps .mw b { color: var(--green); }
-.maps .ml { box-shadow: inset 0 -2px 0 var(--red); }
-.maps .ml b { color: var(--red); }
-
 .tournament-actions { display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; margin-top: 18px; }
 
 .placement { position: relative; text-align: center; padding: 4px 0 0; }
@@ -560,9 +530,6 @@ main.classic, .mode-card.classic { --accent: #ff586a; }
 @media (max-width: 560px) {
   .mayhem-head h1 { font-size: 38px; }
   .panel { padding: 14px; }
-  .side { font-size: 14px; }
-  .match-line { gap: 8px; }
-  .score { font-size: 26px; }
   .groups { grid-template-columns: minmax(0, 1fr) !important; }
   .group.mine { order: -1; }
   .gauge-value { font-size: 60px; }

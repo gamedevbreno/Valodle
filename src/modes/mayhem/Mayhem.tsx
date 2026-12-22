@@ -87,7 +87,7 @@ export default function Mayhem() {
   }
 
   function startTournament() {
-    if (strength) setResult(runTournament(strength.total, TEAMS))
+    if (strength) setResult(runTournament(strength.total, TEAMS, picks.map(p => p.player)))
   }
 
   /** Só conta quando a campanha termina na tela, pra não entregar o resultado antes. */
@@ -98,7 +98,11 @@ export default function Mayhem() {
       finals: stats.finals + (placement === 'champion' || placement === 'final' ? 1 : 0),
     }
     setStats(next)
-    localStorage.setItem(STATS_KEY, JSON.stringify(next))
+    try {
+      localStorage.setItem(STATS_KEY, JSON.stringify(next))
+    } catch {
+      // Mesmo sem armazenamento, o placar da sessão continua disponível.
+    }
   }
 
   function reset() {
