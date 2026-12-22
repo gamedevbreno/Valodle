@@ -147,9 +147,6 @@
 @media (max-width: 750px) {
   .score-tables { grid-template-columns: minmax(0, 1fr); padding-inline: 8px; }
   .tournament .gm { min-height: 42px; }
-  .tournament .bracket { min-width: 0; grid-template-columns: minmax(0, 1fr); gap: 18px; }
-  .tournament .bracket-body { min-height: auto; gap: 8px; margin-top: 8px; }
-  .tournament .bracket-slot::after, .tournament .bracket-slot::before { display: none; }
 }
 @media (max-width: 560px) {
   .in-tournament .main-panel { padding: 10px; min-width: 0; }

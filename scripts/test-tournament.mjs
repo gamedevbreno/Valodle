@@ -17,10 +17,10 @@ const { matchView, playerScores } = await server.ssrLoadModule('/src/game/matchV
 const { default: MatchCenter } = await server.ssrLoadModule('/src/modes/mayhem/MatchCenter.tsx')
 const tournament = runTournament(88, TEAMS, TEAMS[0].players)
 
-test('os 27 confrontos respeitam os formatos da série, a troca de lado e o overtime', () => {
-  assert.equal(tournament.matches.length, 27)
+test('os 34 confrontos respeitam os formatos da série, a troca de lado e o overtime', () => {
+  assert.equal(tournament.matches.length, 34)
   for (const match of tournament.matches) {
-    const need = match.id === 'f' ? 3 : 2
+    const need = ['lf', 'f'].includes(match.id) ? 3 : 2
     assert.equal(Math.max(match.scoreA, match.scoreB), need)
     assert.equal(new Set(match.maps.map(m => m.map)).size, match.scoreA + match.scoreB)
     assert.equal(match.scoreA, match.maps.filter(m => m.a > m.b).length)
@@ -83,4 +83,22 @@ test('a reprise mantém o time do jogador à esquerda sem antecipar rounds, mapa
   const recap = renderToStaticMarkup(createElement(MatchCenter, { match }))
   assert.ok(recap.includes('MVP'))
   assert.ok(recap.includes(match.maps[1].map))
+})
+
+test('a chave inferior recebe quem perde na superior', () => {
+  const playoffs = tournament.matches.filter(m => m.bracket)
+  assert.equal(playoffs.length, 14)
+  for (const team of tournament.groups.flatMap(g => g.qualified)) {
+    const path = playoffs.filter(m => m.a === team || m.b === team)
+    assert.equal(new Set(path.map(m => m.phase)).size, path.length)
+    let lost = false
+    for (const m of path) {
+      if (m.bracket !== 'final') assert.equal(m.bracket, lost ? 'lower' : 'upper')
+      if (m.loser === team) lost = true
+    }
+    if (team !== tournament.champion) {
+      assert.equal(path.at(-1).loser, team)
+      if (path.at(-1).bracket !== 'final') assert.equal(path.filter(m => m.loser === team).length, 2)
+    }
+  }
 })

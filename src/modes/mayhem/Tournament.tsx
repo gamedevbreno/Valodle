@@ -9,14 +9,11 @@ import type { Pick } from '../../game/types'
 
 type Tab = 'groups' | 'bracket'
 
-const PLAY_LABEL = [
-  'Jogar abertura',
-  'Jogar 2ª rodada',
-  'Jogar decisiva',
-  'Jogar quartas',
-  'Jogar semifinal',
-  'Jogar a final',
-]
+const paths = [
+  { key: 'upper', title: 'Chave superior', rounds: ['Quartas', 'Semifinais', 'Final'] },
+  { key: 'lower', title: 'Chave inferior', rounds: ['1ª rodada', '2ª rodada', 'Semifinal', 'Final'] },
+  { key: 'final', title: 'Grande final', rounds: ['Decisão'] },
+] as const
 
 const isUserMatch = (m: Match) => m.a.isUser || m.b.isUser
 
@@ -60,15 +57,15 @@ export default function Tournament({ result, picks, onUserDone, onReset }: {
     setPlaying(null)
     // Reprises não mexem no andamento nem no histórico de campanhas.
     if (playing.phase <= step) return
-    const skipDecider = playing.phase === PHASE.second && !result.userMatches.some(m => m.phase === PHASE.decider)
-    revealUpTo(skipDecider ? PHASE.decider : playing.phase)
+    // Resolve as partidas intermediárias que definem o próximo adversário.
+    const next = result.userMatches.find(m => m.phase > playing.phase)
+    revealUpTo(next ? next.phase - 1 : playing.phase)
   }
 
   useEffect(() => {
     center.current?.scrollIntoView({ block: 'start' })
   }, [playing, selectedId])
 
-  const phaseMatches = (phase: number) => result.matches.filter((m) => m.phase === phase)
 
   return (
     <div className="tournament" ref={center}>
@@ -81,11 +78,16 @@ export default function Tournament({ result, picks, onUserDone, onReset }: {
         <MatchCenter key={selected.id} match={selected} onReplay={() => setPlaying(selected)} />
       ) : upcoming && <MatchPreview match={upcoming} />}
 
+      {!playing && upcoming?.bracket && (
+        <p className="hint center">{upcoming.bracket === 'lower' ? 'Chave inferior · Uma derrota encerra sua campanha.'
+          : upcoming.bracket === 'upper' ? 'Chave superior · Se perder, você segue pela chave inferior.'
+          : 'Grande final · Quem vencer três mapas leva a taça.'}</p>
+      )}
       {!playing && (
         <div className="tournament-actions">
           {upcoming && (
             <button className="btn primary big" onClick={() => setPlaying(upcoming)}>
-              {PLAY_LABEL[upcoming.phase]} · {upcoming.a.isUser ? upcoming.b.team?.tag : upcoming.a.team?.tag}
+              Jogar · {upcoming.label} · {upcoming.a.isUser ? upcoming.b.team?.tag : upcoming.a.team?.tag}
             </button>
           )}
           {userDone && (
@@ -121,43 +123,37 @@ export default function Tournament({ result, picks, onUserDone, onReset }: {
           ))}
         </div>
       ) : (
-        <div className="bracket-scroll">
-          <div className="bracket">
-            {[
-              { title: 'Quartas · MD3', phase: PHASE.quarters },
-              { title: 'Semifinal · MD3', phase: PHASE.semis },
-              { title: 'Final · MD5', phase: PHASE.final },
-            ].map(({ title, phase }) => (
-              <div key={phase} className="bracket-col">
-                <div className="bracket-title">{title}</div>
-                <div className="bracket-body">
-                  {phaseMatches(phase).map((m) => (
-                    <div key={m.id} className="bracket-slot">
-                      <BracketMatch
-                        match={m}
-                        known={step >= phase - 1}
-                        played={step >= phase}
-                        disabled={!!playing}
-                        selected={selectedId === m.id}
-                        onSelect={() => setSelectedId(m.id)}
-                      />
+        <div className="playoffs">
+          {paths.map(path => {
+            const games = result.matches.filter(m => m.bracket === path.key)
+            const phases = [...new Set(games.map(m => m.phase))]
+            return (
+              <section key={path.key}>
+                <h3>{path.title}</h3>
+                <div className="playoff-grid">
+                  {phases.map((phase, i) => {
+                    const matches = games.filter(m => m.phase === phase)
+                    return (
+                      <div key={phase} className="bracket-col">
+                        <div className="bracket-title">{path.rounds[i]} · MD{matches[0].bestOf}</div>
+                        {matches.map(m => (
+                          <BracketMatch key={m.id} match={m} step={step}
+                            played={step >= phase} disabled={!!playing}
+                            selected={selectedId === m.id} onSelect={() => setSelectedId(m.id)} />
+                        ))}
+                      </div>
+                    )
+                  })}
+                  {path.key === 'final' && (
+                    <div className={`champion-box ${allDone ? 'on' : ''}`}>
+                      <span className="cup">🏆</span>
+                      {allDone ? <EntrantName entrant={result.champion} /> : <span className="tbd">A definir</span>}
                     </div>
-                  ))}
+                  )}
                 </div>
-              </div>
-            ))}
-            <div className="bracket-col">
-              <div className="bracket-title">Campeão</div>
-              <div className="bracket-body">
-                <div className="bracket-slot">
-                  <div className={`champion-box ${allDone ? 'on' : ''}`}>
-                    <span className="cup">🏆</span>
-                    {allDone ? <EntrantName entrant={result.champion} /> : <span className="tbd">A definir</span>}
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
+              </section>
+            )
+          })}
         </div>
       )}
       {step >= 0 && !playing && <p className="hint center">Selecione uma partida para rever os rounds e as estatísticas.</p>}
@@ -175,18 +171,20 @@ function EntrantName({ entrant }: { entrant: Entrant }) {
   )
 }
 
-function BracketMatch({ match: m, known, played, selected, disabled, onSelect }: {
-  match: Match; known: boolean; played: boolean; selected: boolean; disabled: boolean; onSelect: () => void
+function BracketMatch({ match: m, step, played, selected, disabled, onSelect }: {
+  match: Match; step: number; played: boolean; selected: boolean; disabled: boolean; onSelect: () => void
 }) {
+  // O vencedor e o perdedor da final superior aguardam a definição da chave inferior.
+  const known = (e: Entrant) => step >= (e === m.a && m.phase >= PHASE.lowerFinal ? PHASE.upperFinal : m.phase - 1)
   const side = (e: Entrant, score: number) => (
     <span className={`bm-side ${played ? (m.winner === e ? 'won' : 'lost') : ''}`}>
-      {known ? <EntrantName entrant={e} /> : <span className="tbd">A definir</span>}
+      {known(e) ? <EntrantName entrant={e} /> : <span className="tbd">A definir</span>}
       <b>{played ? score : ''}</b>
     </span>
   )
   return (
     <button
-      className={`bm ${known && isUserMatch(m) ? 'mine' : ''} ${selected && played ? 'selected' : ''}`}
+      className={`bm ${(known(m.a) && m.a.isUser) || (known(m.b) && m.b.isUser) ? 'mine' : ''} ${selected && played ? 'selected' : ''}`}
       disabled={!played || disabled}
       onClick={onSelect}
     >

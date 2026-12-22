@@ -49,15 +49,16 @@ export interface MapResult {
   b: number
 }
 
-/**
- * Fases na ordem em que são jogadas (e reveladas na tela):
- * 0 abertura · 1 vencedores/eliminação · 2 decisiva · 3 quartas · 4 semi · 5 final
- */
-export const PHASE = { opening: 0, second: 1, decider: 2, quarters: 3, semis: 4, final: 5 } as const
+// Fases simultâneas em chaves distintas compartilham o passo de revelação.
+export const PHASE = {
+  opening: 0, second: 1, decider: 2, quarters: 3, semis: 4, upperFinal: 5,
+  lowerSemi: 6, lowerFinal: 7, final: 8,
+} as const
 
 export interface Match {
   id: string
   phase: number
+  bracket?: 'upper' | 'lower' | 'final'
   label: string
   group?: string
   bestOf: number
@@ -162,13 +163,15 @@ function playMatch(
   return { ...info, a, b, maps, scoreA, scoreB, winner: aWon ? a : b, loser: aWon ? b : a }
 }
 
-export type Placement = 'champion' | 'final' | 'semis' | 'quarters' | 'groups'
+export type Placement = 'champion' | 'final' | 'third' | 'fourth' | 'fifth' | 'seventh' | 'groups'
 
 export const PLACEMENT_LABEL: Record<Placement, string> = {
   champion: 'CAMPEÃO DO CHAMPIONS',
   final: 'Vice-campeão',
-  semis: 'Eliminado na semifinal',
-  quarters: 'Eliminado nas quartas',
+  third: '3º lugar',
+  fourth: '4º lugar',
+  fifth: '5º–6º lugar',
+  seventh: '7º–8º lugar',
   groups: 'Eliminado na fase de grupos',
 }
 
@@ -201,7 +204,7 @@ function drawEntrants(usStrength: number, pool: TeamSeason[], players: Player[])
 /**
  * Simula o Champions inteiro, inclusive as partidas dos outros times:
  * - 4 grupos de 4 (GSL, MD3): 2 vitórias classificam, 2 derrotas eliminam
- * - quartas e semi em MD3, final em MD5
+ * - dupla eliminação, final inferior e grande final em MD5
  * Os grupos são sorteados por potes de força, um time de cada pote.
  */
 export function runTournament(usStrength: number, pool: TeamSeason[], players: Player[]): TournamentResult {
@@ -224,20 +227,27 @@ export function runTournament(usStrength: number, pool: TeamSeason[], players: P
     return { name, teams, qualified: [win.winner, dec.winner] }
   })
 
-  const [A, B, C, D] = groups.map((g) => g.qualified)
-  const knockout = (id: string, phase: number, label: string, bestOf: number, a: Entrant, b: Entrant) => {
-    const m = playMatch({ id, phase, label, bestOf }, a, b)
-    matches.push(m)
-    return m
+  const [A, B, C, D] = shuffle(groups).map((g) => g.qualified)
+  const playoff = (id: string, phase: number, bracket: NonNullable<Match['bracket']>, label: string, a: Entrant, b: Entrant) => {
+    const bestOf = phase >= PHASE.lowerFinal ? 5 : 3
+    const match = { ...playMatch({ id, phase, label, bestOf }, a, b), bracket }
+    matches.push(match)
+    return match
   }
-  // Times do mesmo grupo só podem se reencontrar na final.
-  const q = ([[A[0], B[1]], [C[0], D[1]], [B[0], A[1]], [D[0], C[1]]] as const).map(([a, b], i) =>
-    knockout(`q${i}`, PHASE.quarters, 'Quartas de final', 3, a, b),
-  )
-  const s = [0, 1].map((i) =>
-    knockout(`s${i}`, PHASE.semis, 'Semifinal', 3, q[i * 2].winner, q[i * 2 + 1].winner),
-  )
-  const final = knockout('f', PHASE.final, 'Grande Final', 5, s[0].winner, s[1].winner)
+  // Primeiro contra segundo de outro grupo, com companheiros de grupo em metades opostas.
+  const q = [[A[0], B[1]], [C[0], D[1]], [B[0], A[1]], [D[0], C[1]]].map(([a, b], i) =>
+    playoff(`q${i}`, PHASE.quarters, 'upper', 'Quartas superiores', a, b))
+  const semi = [0, 1].map(i =>
+    playoff(`s${i}`, PHASE.semis, 'upper', 'Semifinal superior', q[i * 2].winner, q[i * 2 + 1].winner))
+  const lower = [0, 1].map(i =>
+    playoff(`l${i}`, PHASE.semis, 'lower', 'Inferior · 1ª rodada', q[i * 2].loser, q[i * 2 + 1].loser))
+  // Cruzamento para evitar revanche imediata.
+  const second = lower.map((m, i) =>
+    playoff(`r${i}`, PHASE.upperFinal, 'lower', 'Inferior · 2ª rodada', m.winner, semi[1 - i].loser))
+  const upper = playoff('uf', PHASE.upperFinal, 'upper', 'Final superior', semi[0].winner, semi[1].winner)
+  const lowerSemi = playoff('ls', PHASE.lowerSemi, 'lower', 'Semifinal inferior', second[0].winner, second[1].winner)
+  const lowerFinal = playoff('lf', PHASE.lowerFinal, 'lower', 'Final inferior', upper.loser, lowerSemi.winner)
+  const final = playoff('f', PHASE.final, 'final', 'Grande final', upper.winner, lowerFinal.winner)
 
   matches.sort((x, y) => x.phase - y.phase)
   const userMatches = matches.filter((m) => m.a.isUser || m.b.isUser)
@@ -245,8 +255,10 @@ export function runTournament(usStrength: number, pool: TeamSeason[], players: P
   const placement: Placement = final.winner.isUser
     ? 'champion'
     : last.phase === PHASE.final ? 'final'
-    : last.phase === PHASE.semis ? 'semis'
-    : last.phase === PHASE.quarters ? 'quarters'
+    : last.phase === PHASE.lowerFinal ? 'third'
+    : last.phase === PHASE.lowerSemi ? 'fourth'
+    : last.phase === PHASE.upperFinal ? 'fifth'
+    : last.phase === PHASE.semis ? 'seventh'
     : 'groups'
 
   return { groups, matches, userMatches, userLastPhase: last.phase, placement, champion: final.winner }
