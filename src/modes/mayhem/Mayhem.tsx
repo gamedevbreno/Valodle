@@ -49,14 +49,20 @@ export default function Mayhem() {
   const [picks, setPicks] = useState<Pick[]>([])
   const [offer, setOffer] = useState<TeamSeason[] | null>(null)
   const [rolling, setRolling] = useState<TeamSeason[] | null>(null)
+  const [pendingTeam, setPendingTeam] = useState<TeamSeason | null>(null)
   const [chosen, setChosen] = useState<TeamSeason | null>(null)
   const [rerolls, setRerolls] = useState(MAX_REROLLS)
   const [result, setResult] = useState<TournamentResult | null>(null)
   const [stats, setStats] = useState<Stats>(loadStats)
   const [lastSlot, setLastSlot] = useState<Role | null>(null)
+  const playerHeading = useRef<HTMLHeadingElement>(null)
   const timer = useRef<number | undefined>(undefined)
 
   useEffect(() => () => window.clearInterval(timer.current), [])
+
+  useEffect(() => {
+    if (chosen) playerHeading.current?.focus()
+  }, [chosen])
 
   const round = Math.min(picks.length + 1, 5)
   const done = picks.length === 5
@@ -65,7 +71,7 @@ export default function Mayhem() {
   /** Sorteio com efeito de "roleta" antes de revelar os 3 times. */
   function spin() {
     const final = drawTeams(picks)
-    setChosen(null)
+    setPendingTeam(null)
     setOffer(null)
     const started = Date.now()
     setRolling(shuffle(TEAMS).slice(0, 3))
@@ -82,9 +88,15 @@ export default function Mayhem() {
   }
 
   function reroll() {
-    if (rerolls === 0 || rolling) return
+    if (rerolls === 0 || rolling || chosen) return
     setRerolls(rerolls - 1)
     spin()
+  }
+
+  function confirmTeam() {
+    if (!pendingTeam || rolling || chosen) return
+    setChosen(pendingTeam)
+    setPendingTeam(null)
   }
 
   function pickPlayer(player: Player) {
@@ -114,6 +126,7 @@ export default function Mayhem() {
 
   function reset() {
     setPicks([])
+    setPendingTeam(null)
     setOffer(null)
     setChosen(null)
     setRerolls(MAX_REROLLS)
@@ -145,7 +158,7 @@ export default function Mayhem() {
               </div>
               <div className="panel-title">
                 <small>Rodada {round} / 5</small>
-                <h2>{chosen ? 'Escolha seu jogador' : 'Escolha um time'}</h2>
+                <h2 ref={playerHeading} tabIndex={-1}>{chosen ? 'Escolha seu jogador' : 'Escolha um time'}</h2>
               </div>
 
               {!offer && !rolling && (
@@ -165,7 +178,8 @@ export default function Mayhem() {
                         key={rolling ? `r${i}` : t.id}
                         className="team-card"
                         style={{ ...teamVar(t.color), animationDelay: rolling ? '0s' : `${i * 70}ms` }}
-                        onClick={() => !rolling && setChosen(t)}
+                        aria-pressed={pendingTeam?.id === t.id}
+                        onClick={() => setPendingTeam(t)}
                         disabled={!!rolling}
                       >
                         <div className="team-card-head">
@@ -188,6 +202,18 @@ export default function Mayhem() {
                       </button>
                     ))}
                   </div>
+                  {pendingTeam && (
+                    <div className="team-confirm">
+                      <p>
+                        Confirmar <strong>{pendingTeam.team} {pendingTeam.year}</strong>?
+                        Os ratings serão revelados e o time ficará travado nesta rodada.
+                      </p>
+                      <div className="team-confirm-actions">
+                        <button className="btn ghost" onClick={() => setPendingTeam(null)}>Cancelar</button>
+                        <button className="btn primary" autoFocus onClick={confirmTeam}>Escolher este time</button>
+                      </div>
+                    </div>
+                  )}
                   <div className="reroll">
                     <button className="btn ghost" disabled={rerolls === 0 || !!rolling} onClick={reroll}>
                       ↻ Novo sorteio
@@ -202,7 +228,6 @@ export default function Mayhem() {
               {chosen && (
                 <>
                   <div className="chosen-head" style={teamVar(chosen.color)}>
-                    <button className="back" onClick={() => setChosen(null)} title="Voltar aos times">←</button>
                     <TeamBadge team={chosen} />
                     <div>
                       <div className="team-name">{chosen.team}</div>
@@ -226,9 +251,12 @@ export default function Mayhem() {
                             {p.name} {p.igl && <em className="igl">IGL</em>}
                             {p.stats && <small className="agents">{p.stats.agents.map(agentName).join(' · ')}</small>}
                           </span>
-                          <span className="player-role"><RoleIcon role={p.role} size={16} /> {ROLE_LABEL[p.role]}</span>
-                          <span className="player-slot">
-                            {slot ? (slot === p.role ? 'Escalar' : 'Escalar no Flex') : already ? 'Já escalado' : 'Sem vaga'}
+                          <span className="player-details">
+                            <span className="player-role"><RoleIcon role={p.role} size={16} /> {ROLE_LABEL[p.role]}</span>
+                            <span className="player-rating">Rating <b>{p.rating}</b></span>
+                            <span className="player-slot">
+                              {slot ? (slot === p.role ? 'Escalar' : 'Escalar no Flex') : already ? 'Já escalado' : 'Sem vaga'}
+                            </span>
                           </span>
                         </button>
                       )
