@@ -56,7 +56,7 @@ test('a meia-noite local limpa palpites e conserva o historico', () => {
 
 test('os seis modos carregam e renderizam o estado inicial', async () => {
   const modes = [
-    ['mayhem/Mayhem', 'Mayhem'],
+    ['mayhem/Mayhem', 'Draft'],
     ['classic/Classic', 'Adivinhe o'],
     ['agent/AgentGuess', 'Adivinhe o'],
     ['puzzle/AbilityGuess', 'Habilidade do dia'],

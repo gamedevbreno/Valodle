@@ -14,7 +14,7 @@ type Mode = 'mayhem' | 'classic' | 'agent' | 'ability' | 'quote' | 'emoji'
 
 /** Caminho e nome de cada modo no contador de visitas */
 const TRACK: Record<Mode, [path: string, title: string]> = {
-  mayhem: ['/mayhem', 'Champions Mayhem'],
+  mayhem: ['/mayhem', 'Champions Draft'],
   classic: ['/pro', 'Adivinhe o Pro'],
   agent: ['/agente', 'Adivinhe o Agente'],
   ability: ['/habilidade', 'Habilidade'],
@@ -51,7 +51,7 @@ export default function App() {
           <div className="home">
             <button className="hero-card" onClick={() => setMode('mayhem')}>
               <span className="hero-badge">Novo</span>
-              <span className="hero-title">Champions <b>Mayhem</b></span>
+              <span className="hero-title">Champions <b>Draft</b></span>
               <span className="hero-desc">
                 Monte o time dos sonhos com pro-players de 2021 a 2026 e tente levantar a taça do Champions.
               </span>

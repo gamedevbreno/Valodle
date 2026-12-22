@@ -289,7 +289,7 @@ function ShareButton({ picks, result }: { picks: Pick[]; result: TournamentResul
   const [state, setState] = useState<'idle' | 'copied' | 'failed'>('idle')
   async function share() {
     const text = [
-      `Valodle · Champions Mayhem`,
+      `Valodle · Champions Draft`,
       `${result.placement === 'champion' ? '🏆' : '❌'} ${PLACEMENT_LABEL[result.placement]}`,
       result.userMatches.map((m) => (m.winner.isUser ? '🟩' : '🟥')).join(''),
       ...ROLES.map((r) => {

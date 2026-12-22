@@ -4,7 +4,7 @@ Jogos diários de adivinhação de Valorant, no estilo dos "-dle".
 
 ## Modos
 
-- **Champions Mayhem** ✅ — monte o time dos sonhos com pro-players de todas as eras e tente ganhar o Champions.
+- **Champions Draft** ✅ — monte o time dos sonhos com pro-players de todas as eras e tente ganhar o Champions.
   - 5 rodadas: são sorteados 3 times históricos (time + ano); escolha um e pegue um jogador dele.
   - Vagas: Duelista, Iniciador, Controlador, Sentinela e Flex. 3 rerolls por partida.
   - Depois o time disputa um Champions simulado com 16 times: 4 grupos (GSL, MD3), chaveamento com quartas/semi em MD3 e final em MD5. Todas as partidas são simuladas round a round, inclusive as dos outros times.
@@ -74,7 +74,7 @@ Visitas: GoatCounter (sem cookies), painel em https://brenoh1810.goatcounter.com
 - `src/game/strength.ts` — cálculo da força do time (média, estrela, elo fraco, IGL, entrosamento)
 - `src/game/simulate.ts` — simulação de mapas, partidas e do campeonato
 - `src/game/players.ts` — junta as temporadas de cada pro-player e compara os palpites
-- `src/modes/mayhem/` — interface do modo Champions Mayhem
+- `src/modes/mayhem/` — interface do modo Champions Draft
 - `src/modes/classic/` — interface do modo Adivinhe o Pro
 - `src/modes/agent/` — interface do modo Adivinhe o Agente (comparação em `src/game/agents.ts`)
 - `src/modes/puzzle/` — modos Habilidade, Falas e Emoji (base comum em `AgentPuzzle.tsx`)

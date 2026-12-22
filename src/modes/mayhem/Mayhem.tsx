@@ -138,7 +138,7 @@ export default function Mayhem() {
     <div className="mayhem">
       <div className="mayhem-head">
         <div className="eyebrow">Modo de draft</div>
-        <h1>Champions <span>Mayhem</span></h1>
+        <h1>Champions <span>Draft</span></h1>
         <p>Monte o time dos sonhos com pro-players de todas as eras e tente ganhar o Champions.</p>
         <div className="stats">
           <div><b>{stats.played}</b><span>Jogos</span></div>
