@@ -23,6 +23,8 @@ export type Region = 'Americas' | 'EMEA' | 'Pacific' | 'China'
 export interface PlayerStats {
   /** rating do vlr.gg no(s) evento(s) do ano */
   r: number
+  /** Inclui eventos sem rating no VLR, estimados pelo ACS da função. */
+  estimated?: boolean
   acs: number
   rounds: number
   /** agentes mais jogados */

@@ -107,7 +107,7 @@ interface StatRow {
   country: string
   agents: Record<string, number> // agente -> fração dos mapas
   rounds: number
-  rating: number
+  rating: number | null
   acs: number
 }
 
@@ -123,6 +123,7 @@ function parseStats(html: string): StatRow[] {
     for (const m of tr.matchAll(/agents\/([a-z0-9_-]+)\.png"[^>]*>\s*<span class="st-agent-n">(\d+)%/g)) {
       agents[m[1]] = Number(m[2]) / 100
     }
+    const rating = col('rating')
     rows.push({
       playerId: id,
       name: decode(name),
@@ -130,7 +131,7 @@ function parseStats(html: string): StatRow[] {
       country: tr.match(/flag mod-([a-z]+)/)?.[1] ?? '',
       agents,
       rounds: Number(col('rnd')) || 0,
-      rating: Number(col('rating')) || 0,
+      rating: rating && Number.isFinite(Number(rating)) ? Number(rating) : null,
       acs: Number(col('acs')) || 0,
     })
   }
@@ -271,7 +272,7 @@ interface Agg {
   name: string
   country: string
   rounds: number
-  ratingSum: number
+  samples: StatRow[]
   acsSum: number
   agentRounds: Record<string, number>
 }
@@ -384,11 +385,11 @@ async function main() {
       }
       let p = ty.players.get(row.playerId)
       if (!p) {
-        p = { playerId: row.playerId, name: row.name, country: row.country, rounds: 0, ratingSum: 0, acsSum: 0, agentRounds: {} }
+        p = { playerId: row.playerId, name: row.name, country: row.country, rounds: 0, samples: [], acsSum: 0, agentRounds: {} }
         ty.players.set(row.playerId, p)
       }
       p.rounds += row.rounds
-      p.ratingSum += row.rating * row.rounds
+      p.samples.push(row)
       p.acsSum += row.acs * row.rounds
       for (const [a, f] of Object.entries(row.agents)) p.agentRounds[a] = (p.agentRounds[a] ?? 0) + f * row.rounds
     }
@@ -426,7 +427,7 @@ async function main() {
         const [mainRole, share] = Object.entries(roleShare).sort((a, b) => b[1] - a[1])[0] ?? ['flex', 0]
         const role: Role = total > 0 && share / total >= 0.6 ? (mainRole as Role) : 'flex'
         const agents = Object.entries(agg.agentRounds).sort((a, b) => b[1] - a[1]).slice(0, 3).map(([a]) => a)
-        return { agg, role, r: agg.ratingSum / agg.rounds, acs: agg.acsSum / agg.rounds, agents }
+        return { agg, role, r: 0, acs: agg.acsSum / agg.rounds, agents }
       }),
     })
   }
@@ -439,6 +440,22 @@ async function main() {
   const roleMean = new Map<Role, number>()
   for (const role of new Set(all.map((p) => p.role))) {
     const ps = all.filter((p) => p.role === role)
+    // Ajuste linear ACS → rating por função, ponderado pelos rounds observados.
+    // Shanghai 2024 tem ACS, mas o VLR não informa rating para o evento.
+    const known = ps.flatMap(p => p.agg.samples).filter(s => s.rating !== null && s.acs > 0 && s.rounds > 0)
+    if (!known.length) throw new Error(`Sem amostras para estimar rating de ${role}`)
+    const sum = (value: (s: StatRow) => number) => known.reduce((n, s) => n + s.rounds * value(s), 0)
+    const weight = sum(() => 1)
+    const avgACS = sum(s => s.acs) / weight
+    const avgR = sum(s => s.rating!) / weight
+    const variance = sum(s => (s.acs - avgACS) ** 2)
+    const slope = variance ? sum(s => (s.acs - avgACS) * (s.rating! - avgR)) / variance : 0
+    for (const p of ps) {
+      p.r = p.agg.samples.reduce((total, s) => {
+        const estimate = s.acs > 0 ? avgR + slope * (s.acs - avgACS) : avgR
+        return total + (s.rating ?? estimate) * s.rounds
+      }, 0) / p.agg.rounds
+    }
     roleMean.set(role, ps.reduce((s, p) => s + p.r * p.agg.rounds, 0) / ps.reduce((s, p) => s + p.agg.rounds, 0))
   }
   const shrunkOf = new Map<(typeof all)[number], number>()
@@ -526,13 +543,18 @@ async function main() {
           rating,
           ...(photoOf.has(p.agg.playerId) ? { photo: photoOf.get(p.agg.playerId) } : {}),
           ...(iglName && p.agg.name.toLowerCase() === iglName.toLowerCase() ? { igl: true } : {}),
-          stats: { r: Number(p.r.toFixed(2)), acs: Math.round(p.acs), rounds: p.agg.rounds, agents: p.agents },
+          stats: {
+            r: Number(p.r.toFixed(2)),
+            ...(p.agg.samples.some(s => s.rating === null && s.rounds > 0) && { estimated: true }),
+            acs: Math.round(p.acs), rounds: p.agg.rounds, agents: p.agents,
+          },
         }
       }),
     }
   }).sort((a, b) => a.year - b.year || a.team.localeCompare(b.team))
 
   writeFileSync(OUT, JSON.stringify(teams, null, 1) + '\n')
+  if (process.argv.includes('--teams-only')) return
 
   // ── Time atual de cada jogador, lido do perfil no vlr.gg ──
   {

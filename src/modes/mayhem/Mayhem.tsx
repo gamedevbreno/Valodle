@@ -220,7 +220,7 @@ export default function Mayhem() {
                           </span>
                           <span className="player-details">
                             <span className="player-role"><RoleIcon role={p.role} size={16} /> {ROLE_LABEL[p.role]}</span>
-                            <span className="player-rating">Rating <b>{p.rating}</b></span>
+                            <span className="player-rating">Rating <b>{p.rating}</b>{p.stats?.estimated && ' (est.)'}</span>
                             <span className="player-slot">
                               {slot ? (slot === p.role ? 'Escalar' : 'Escalar no Flex') : already ? 'Já escalado' : 'Sem vaga'}
                             </span>
@@ -279,7 +279,7 @@ export default function Mayhem() {
                       </span>
                       <small>
                         {ROLE_LABEL[role]} · {p.team.tag} {p.team.year}
-                        {done && p.player.stats && <> · R {p.player.stats.r.toFixed(2)} · ACS {p.player.stats.acs}</>}
+                        {done && p.player.stats && <> · R {p.player.stats.estimated && '≈'}{p.player.stats.r.toFixed(2)} · ACS {p.player.stats.acs}</>}
                       </small>
                     </span>
                   ) : (
