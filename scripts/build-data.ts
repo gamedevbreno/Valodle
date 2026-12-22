@@ -19,6 +19,7 @@ import { mkdirSync, readFileSync, writeFileSync, existsSync, statSync } from 'no
 import { dirname, join } from 'node:path'
 import { fileURLToPath } from 'node:url'
 import sharp from 'sharp'
+import { validateUpdate } from './validate-update.ts'
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..')
 const CACHE = join(ROOT, 'scripts', '.cache')
@@ -28,6 +29,8 @@ const OVERRIDES = join(ROOT, 'scripts', 'data', 'overrides.json')
 const IGLS = join(ROOT, 'scripts', 'data', 'igls.json')
 const REFRESH = process.argv.includes('--refresh')
 const NO_IMAGES = process.argv.includes('--no-images')
+const STRICT = process.argv.includes('--strict')
+const CHECK_ONLY = process.argv.includes('--check-only')
 const REFRESH_PLAYERS = REFRESH || process.argv.includes('--refresh-players')
 const DELAY_MS = 1500
 const UA = 'valodle-data-script/0.1'
@@ -311,11 +314,13 @@ async function main() {
       eventHtml = await get(`https://www.vlr.gg/event/${ev.id}/${ev.slug}`)
       matchesHtml = await get(`https://www.vlr.gg/event/matches/${ev.id}/${ev.slug}/?series_id=all`)
     } catch (e) {
+      if (STRICT) throw e
       warnings.push(`${ev.name}: falha ao baixar (${(e as Error).message})`)
       continue
     }
     const stats = parseStats(statsHtml)
     if (stats.length === 0) {
+      if (STRICT) throw new Error(`${ev.name}: sem estatísticas`)
       warnings.push(`${ev.name}: sem estatísticas (evento ainda não aconteceu?)`)
       continue
     }
@@ -366,6 +371,7 @@ async function main() {
     }
 
     const champion = findChampion(matches)
+    if (STRICT && (!champion || !eventTeams.length)) throw new Error(`${ev.name}: evento incompleto`)
     if (!champion) warnings.push(`${ev.name}: campeão não encontrado`)
 
     for (const row of stats) {
@@ -553,8 +559,11 @@ async function main() {
     }
   }).sort((a, b) => a.year - b.year || a.team.localeCompare(b.team))
 
-  writeFileSync(OUT, JSON.stringify(teams, null, 1) + '\n')
-  if (process.argv.includes('--teams-only')) return
+  const saveTeams = () => writeFileSync(OUT, JSON.stringify(teams, null, 1) + '\n')
+  if (process.argv.includes('--teams-only')) {
+    if (!CHECK_ONLY) saveTeams()
+    return
+  }
 
   // ── Time atual de cada jogador, lido do perfil no vlr.gg ──
   {
@@ -613,12 +622,24 @@ async function main() {
         }
         players[id] = { team: match?.team ?? cur.name, ...(match ? { region: match.region } : {}), ...(logo ? { logo } : {}), ...(cur.status ? { status: cur.status } : {}) }
       } catch (e) {
+        if (STRICT) throw e
         failed++
         warnings.push(`time atual do jogador ${id}: ${(e as Error).message}`)
       }
     }
     const updated = new Date(oldest).toISOString().slice(0, 10)
+    if (STRICT) {
+      const previous = JSON.parse(readFileSync(OUT, 'utf8')) as typeof teams
+      const current = JSON.parse(readFileSync(OUT_CURRENT, 'utf8'))
+      validateUpdate(previous, teams, current, { players, agents, careerRoles })
+    }
+    if (CHECK_ONLY) {
+      if (failed) throw new Error('Perfis incompletos')
+      console.log('Validação concluída sem gravar a base.')
+      return
+    }
     if (!failed) {
+      saveTeams()
       writeFileSync(OUT_CURRENT, JSON.stringify({ updated, players, past, agents, careerRoles }, null, 1) + '\n')
     }
     const withTeam = Object.values(players).filter(Boolean).length
@@ -628,7 +649,7 @@ async function main() {
       process.exitCode = 1
     }
   }
-  console.log(`\n✔ ${teams.length} times-temporada gravados em ${OUT}`)
+  if (!process.exitCode) console.log(`\n✔ ${teams.length} times-temporada gravados em ${OUT}`)
   if (warnings.length) {
     console.log(`\n⚠ ${warnings.length} avisos:`)
     for (const w of [...new Set(warnings)]) console.log('  - ' + w)
