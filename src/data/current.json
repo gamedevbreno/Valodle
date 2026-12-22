@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12",
+ "updated": "2026-12-22",
  "players": {
   "4": {
    "team": "T1",
@@ -73,8 +73,7 @@
   "457": {
    "team": "Team Liquid",
    "region": "EMEA",
-   "logo": "img/teams/640c381f0603f.webp",
-   "status": "inativo"
+   "logo": "img/teams/640c381f0603f.webp"
   },
   "458": {
    "team": "Team Vitality",
@@ -204,7 +203,11 @@
   },
   "1026": null,
   "1046": null,
-  "1129": null,
+  "1129": {
+   "team": "EDward Gaming",
+   "region": "China",
+   "logo": "img/teams/62c82049253b2.webp"
+  },
   "1139": null,
   "1144": {
    "team": "Aurora Gaming",
@@ -290,10 +293,7 @@
   "1684": null,
   "1711": null,
   "1743": null,
-  "1818": {
-   "team": "Yellow Dragon Gaming",
-   "logo": "img/teams/6afd0bad47358.webp"
-  },
+  "1818": null,
   "1916": null,
   "1952": null,
   "1970": null,
@@ -306,7 +306,10 @@
    "team": "Aurora Gaming",
    "logo": "img/teams/6af4cc31af5f5.webp"
   },
-  "2170": null,
+  "2170": {
+   "team": "Weibo Gaming",
+   "logo": "img/teams/62232bd14e5d7.webp"
+  },
   "2172": {
    "team": "Sentinels",
    "region": "Americas",
@@ -330,9 +333,7 @@
   },
   "2442": null,
   "2452": null,
-  "2462": {
-   "team": "EL LEGADO"
-  },
+  "2462": null,
   "2468": null,
   "2489": null,
   "2567": {
@@ -592,7 +593,11 @@
    "region": "Americas",
    "logo": "img/teams/62bbec8dc1b9f.webp"
   },
-  "6022": null,
+  "6022": {
+   "team": "EDward Gaming",
+   "region": "China",
+   "logo": "img/teams/62c82049253b2.webp"
+  },
   "6193": {
    "team": "Team Solid",
    "logo": "img/teams/689d0fc04ad22.webp"
@@ -634,7 +639,11 @@
   },
   "7716": null,
   "7718": null,
-  "7754": null,
+  "7754": {
+   "team": "Rex Regum Qeon",
+   "region": "Pacific",
+   "logo": "img/teams/629f17f51e7a3.webp"
+  },
   "7841": null,
   "7849": {
    "team": "TYLOO",
@@ -658,10 +667,7 @@
    "logo": "img/teams/633822848a741.webp"
   },
   "7888": null,
-  "8041": {
-   "team": "Fire Flux Esports",
-   "logo": "img/teams/68e6e1bcca45d.webp"
-  },
+  "8041": null,
   "8044": null,
   "8286": {
    "team": "Cloud9",
@@ -680,7 +686,8 @@
   "8447": {
    "team": "KRÜ Esports",
    "region": "Americas",
-   "logo": "img/teams/63976677069e1.webp"
+   "logo": "img/teams/63976677069e1.webp",
+   "status": "inativo"
   },
   "8480": {
    "team": "FUT Esports",
@@ -753,7 +760,11 @@
   "10486": {
    "team": "Hyper Tide Gaming"
   },
-  "10557": null,
+  "10557": {
+   "team": "KRÜ Esports",
+   "region": "Americas",
+   "logo": "img/teams/63976677069e1.webp"
+  },
   "10698": {
    "team": "Bilibili Gaming",
    "region": "China",
@@ -777,7 +788,11 @@
    "region": "Americas",
    "logo": "img/teams/6610f026c1a9e.webp"
   },
-  "11134": null,
+  "11134": {
+   "team": "Team Liquid",
+   "region": "EMEA",
+   "logo": "img/teams/640c381f0603f.webp"
+  },
   "11218": {
    "team": "JD Gaming",
    "region": "China",
@@ -803,12 +818,7 @@
    "region": "China",
    "logo": "img/teams/6433a2cc3ae72.webp"
   },
-  "11527": {
-   "team": "Xi Lai Gaming",
-   "region": "Pacific",
-   "logo": "img/teams/671742f863b9b.webp",
-   "status": "inativo"
-  },
+  "11527": null,
   "11600": {
    "team": "VARREL",
    "logo": "img/teams/6b097b6d04016.webp"
@@ -948,12 +958,7 @@
    "region": "Americas",
    "logo": "img/teams/61b8888cc3860.webp"
   },
-  "21668": {
-   "team": "MIBR",
-   "region": "Americas",
-   "logo": "img/teams/632be7626d6d9.webp",
-   "status": "inativo"
-  },
+  "21668": null,
   "22047": null,
   "23062": {
    "team": "Xipto Esports",
@@ -969,7 +974,9 @@
    "logo": "img/teams/68643d0b1c72b.webp"
   },
   "24007": {
-   "team": "EL LEGADO"
+   "team": "KRÜ Esports",
+   "region": "Americas",
+   "logo": "img/teams/63976677069e1.webp"
   },
   "24308": {
    "team": "Xi Lai Gaming",
@@ -1034,7 +1041,11 @@
    "region": "Pacific",
    "logo": "img/teams/62fe0b8f6b084.webp"
   },
-  "29867": null,
+  "29867": {
+   "team": "Team Heretics",
+   "region": "EMEA",
+   "logo": "img/teams/637b755224c12.webp"
+  },
   "29873": {
    "team": "Team Heretics",
    "region": "EMEA",
@@ -1193,7 +1204,11 @@
    "team": "Weibo Gaming",
    "logo": "img/teams/62232bd14e5d7.webp"
   },
-  "58959": null,
+  "58959": {
+   "team": "EDward Gaming",
+   "region": "China",
+   "logo": "img/teams/62c82049253b2.webp"
+  },
   "64969": {
    "team": "JD Gaming",
    "region": "China",
@@ -1453,6 +1468,7 @@
    "together we are terrific"
   ],
   "457": [
+   "Team Liquid",
    "M3 Champions",
    "Gambit Esports",
    "FishkaVTom"
@@ -2196,6 +2212,7 @@
    "BOOM Esports"
   ],
   "1818": [
+   "Yellow Dragon Gaming",
    "Germany",
    "MIBR",
    "Leviatán",
@@ -2341,6 +2358,7 @@
    "Thailand Attitude"
   ],
   "2462": [
+   "EL LEGADO",
    "Chile",
    "ENVY",
    "KRÜ Esports",
@@ -3182,6 +3200,8 @@
    "AVALON Gaming"
   ],
   "8041": [
+   "Fire Flux Esports",
+   "Lider Pide",
    "Misa Esports",
    "Eternal Fire",
    "BBL Esports",
@@ -3509,6 +3529,7 @@
   ],
   "11527": [
    "Hong Kong",
+   "Xi Lai Gaming",
    "ESC Gaming",
    "Rare Atom",
    "eQuizers",
@@ -3703,7 +3724,7 @@
   ],
   "20144": [
    "BBL Esports",
-   "Galatasaray Esports",
+   "Galatasaray",
    "PCIFIC Esports",
    "KÖSTEBEKGİLLER",
    "Wofdex Esports"
@@ -3765,6 +3786,7 @@
    "blowzin e amigos"
   ],
   "21668": [
+   "MIBR",
    "NRG",
    "Oxygen Esports",
    "Oxygen Academy"
@@ -3802,6 +3824,7 @@
    "AboveClouds"
   ],
   "24007": [
+   "EL LEGADO",
    "FURIA",
    "Chile",
    "BESTIA",
@@ -4733,11 +4756,11 @@
    ],
    [
     "breach",
-    12
+    11
    ],
    [
     "sova",
-    9
+    10
    ]
   ],
   "448": [
@@ -5029,7 +5052,7 @@
   "573": [
    [
     "jett",
-    61
+    60
    ],
    [
     "raze",
@@ -5045,7 +5068,7 @@
    ],
    [
     "neon",
-    5
+    6
    ]
   ],
   "601": [
@@ -5066,7 +5089,7 @@
     10
    ],
    [
-    "skye",
+    "sage",
     7
    ]
   ],
@@ -5535,7 +5558,7 @@
   "872": [
    [
     "jett",
-    33
+    32
    ],
    [
     "cypher",
@@ -5975,11 +5998,11 @@
   "1265": [
    [
     "chamber",
-    14
+    13
    ],
    [
     "viper",
-    13
+    12
    ],
    [
     "cypher",
@@ -6283,7 +6306,7 @@
   "1533": [
    [
     "sova",
-    56
+    55
    ],
    [
     "fade",
@@ -6761,7 +6784,7 @@
    ],
    [
     "vyse",
-    5
+    4
    ]
   ],
   "2173": [
@@ -7383,7 +7406,7 @@
   "3401": [
    [
     "jett",
-    15
+    14
    ],
    [
     "breach",
@@ -7394,11 +7417,11 @@
     9
    ],
    [
-    "cypher",
+    "omen",
     8
    ],
    [
-    "killjoy",
+    "cypher",
     8
    ]
   ],
@@ -7581,7 +7604,7 @@
   "3828": [
    [
     "jett",
-    40
+    39
    ],
    [
     "raze",
@@ -7592,11 +7615,11 @@
     10
    ],
    [
-    "yoru",
-    9
+    "neon",
+    10
    ],
    [
-    "neon",
+    "yoru",
     9
    ]
   ],
@@ -7615,7 +7638,7 @@
    ],
    [
     "skye",
-    10
+    9
    ],
    [
     "brimstone",
@@ -7629,7 +7652,7 @@
    ],
    [
     "astra",
-    32
+    31
    ],
    [
     "brimstone",
@@ -7761,7 +7784,7 @@
    ],
    [
     "sova",
-    26
+    25
    ],
    [
     "chamber",
@@ -7809,7 +7832,7 @@
    ],
    [
     "fade",
-    8
+    9
    ],
    [
     "raze",
@@ -8333,7 +8356,7 @@
    ],
    [
     "cypher",
-    12
+    13
    ],
    [
     "breach",
@@ -8369,7 +8392,7 @@
   "4880": [
    [
     "viper",
-    25
+    24
    ],
    [
     "omen",
@@ -8377,14 +8400,14 @@
    ],
    [
     "astra",
-    11
+    10
    ],
    [
     "brimstone",
     10
    ],
    [
-    "killjoy",
+    "sova",
     8
    ]
   ],
@@ -8589,11 +8612,11 @@
   "5565": [
    [
     "sova",
-    65
+    64
    ],
    [
     "fade",
-    13
+    14
    ],
    [
     "breach",
@@ -8615,7 +8638,7 @@
    ],
    [
     "raze",
-    25
+    24
    ],
    [
     "omen",
@@ -8677,7 +8700,7 @@
   "5957": [
    [
     "jett",
-    16
+    15
    ],
    [
     "kayo",
@@ -8689,7 +8712,7 @@
    ],
    [
     "viper",
-    7
+    8
    ],
    [
     "astra",
@@ -8945,7 +8968,7 @@
    ],
    [
     "raze",
-    23
+    22
    ],
    [
     "yoru",
@@ -8957,7 +8980,7 @@
    ],
    [
     "omen",
-    5
+    6
    ]
   ],
   "7603": [
@@ -9029,7 +9052,7 @@
   "7754": [
    [
     "sova",
-    11
+    12
    ],
    [
     "breach",
@@ -9037,7 +9060,7 @@
    ],
    [
     "raze",
-    10
+    9
    ],
    [
     "cypher",
@@ -9275,7 +9298,7 @@
    ],
    [
     "killjoy",
-    23
+    22
    ],
    [
     "viper",
@@ -9337,11 +9360,11 @@
   "8480": [
    [
     "jett",
-    49
+    48
    ],
    [
     "raze",
-    25
+    26
    ],
    [
     "reyna",
@@ -9353,20 +9376,20 @@
    ],
    [
     "waylay",
-    3
+    4
    ]
   ],
   "8497": [
    [
     "omen",
-    23
-   ],
-   [
-    "jett",
-    18
+    22
    ],
    [
     "neon",
+    18
+   ],
+   [
+    "jett",
     18
    ],
    [
@@ -9513,11 +9536,11 @@
   "9554": [
    [
     "jett",
-    29
+    28
    ],
    [
     "yoru",
-    22
+    21
    ],
    [
     "raze",
@@ -9525,7 +9548,7 @@
    ],
    [
     "neon",
-    11
+    12
    ],
    [
     "omen",
@@ -9645,7 +9668,7 @@
   "9810": [
    [
     "killjoy",
-    34
+    33
    ],
    [
     "raze",
@@ -9657,7 +9680,7 @@
    ],
    [
     "chamber",
-    9
+    10
    ],
    [
     "viper",
@@ -9711,11 +9734,11 @@
   "10307": [
    [
     "yoru",
-    27
+    26
    ],
    [
     "jett",
-    22
+    23
    ],
    [
     "raze",
@@ -10027,11 +10050,11 @@
    ],
    [
     "raze",
-    16
+    15
    ],
    [
     "chamber",
-    11
+    12
    ],
    [
     "brimstone",
@@ -10181,7 +10204,7 @@
    ],
    [
     "chamber",
-    11
+    12
    ],
    [
     "cypher",
@@ -10217,7 +10240,7 @@
   "13768": [
    [
     "breach",
-    17
+    16
    ],
    [
     "fade",
@@ -10229,7 +10252,7 @@
    ],
    [
     "skye",
-    9
+    8
    ],
    [
     "omen",
@@ -10309,7 +10332,7 @@
    ],
    [
     "omen",
-    17
+    18
    ],
    [
     "skye",
@@ -10317,7 +10340,7 @@
    ],
    [
     "breach",
-    12
+    11
    ],
    [
     "kayo",
@@ -10383,7 +10406,7 @@
    ],
    [
     "tejo",
-    12
+    11
    ],
    [
     "viper",
@@ -10415,14 +10438,14 @@
   "15735": [
    [
     "sova",
+    15
+   ],
+   [
+    "fade",
     14
    ],
    [
     "kayo",
-    13
-   ],
-   [
-    "fade",
     13
    ],
    [
@@ -10485,7 +10508,7 @@
    ],
    [
     "neon",
-    22
+    23
    ],
    [
     "raze",
@@ -10493,7 +10516,7 @@
    ],
    [
     "yoru",
-    15
+    14
    ],
    [
     "kayo",
@@ -10503,7 +10526,7 @@
   "18400": [
    [
     "jett",
-    25
+    24
    ],
    [
     "neon",
@@ -10679,7 +10702,7 @@
   "21328": [
    [
     "jett",
-    15
+    14
    ],
    [
     "raze",
@@ -10713,7 +10736,7 @@
    ],
    [
     "chamber",
-    7
+    8
    ],
    [
     "kayo",
@@ -10837,11 +10860,11 @@
    ],
    [
     "killjoy",
-    18
+    17
    ],
    [
     "viper",
-    11
+    12
    ],
    [
     "chamber",
@@ -11105,7 +11128,7 @@
    ],
    [
     "waylay",
-    16
+    17
    ],
    [
     "neon",
@@ -11113,7 +11136,7 @@
    ],
    [
     "phoenix",
-    8
+    7
    ]
   ],
   "28716": [
@@ -11255,15 +11278,15 @@
    ],
    [
     "raze",
-    22
+    21
    ],
    [
     "neon",
-    19
+    20
    ],
    [
     "yoru",
-    11
+    10
    ],
    [
     "waylay",
@@ -11295,7 +11318,7 @@
   "31305": [
    [
     "breach",
-    29
+    28
    ],
    [
     "raze",
@@ -11311,7 +11334,7 @@
    ],
    [
     "neon",
-    8
+    7
    ]
   ],
   "31753": [
@@ -11339,7 +11362,7 @@
   "31827": [
    [
     "neon",
-    54
+    53
    ],
    [
     "raze",
@@ -11351,7 +11374,7 @@
    ],
    [
     "jett",
-    7
+    6
    ],
    [
     "phoenix",
@@ -11361,15 +11384,15 @@
   "31828": [
    [
     "yoru",
-    30
+    29
    ],
    [
     "fade",
-    11
+    12
    ],
    [
     "sova",
-    10
+    11
    ],
    [
     "breach",
@@ -11449,7 +11472,7 @@
   "34974": [
    [
     "omen",
-    56
+    55
    ],
    [
     "astra",
@@ -11655,11 +11678,11 @@
    ],
    [
     "yoru",
-    13
+    12
    ],
    [
     "chamber",
-    4
+    5
    ],
    [
     "waylay",
@@ -11735,18 +11758,18 @@
   "41224": [
    [
     "neon",
-    32
+    33
    ],
    [
     "jett",
-    22
-   ],
-   [
-    "raze",
-    16
+    21
    ],
    [
     "yoru",
+    15
+   ],
+   [
+    "raze",
     15
    ],
    [
@@ -11805,11 +11828,11 @@
    ],
    [
     "sova",
-    17
+    16
    ],
    [
     "yoru",
-    13
+    14
    ],
    [
     "phoenix",
@@ -11817,7 +11840,7 @@
    ],
    [
     "omen",
-    9
+    10
    ]
   ],
   "46748": [
@@ -11911,7 +11934,7 @@
   "50813": [
    [
     "yoru",
-    21
+    20
    ],
    [
     "kayo",
@@ -12062,5 +12085,2122 @@
     5
    ]
   ]
+ },
+ "careerRoles": {
+  "4": {
+   "initiator": 563,
+   "sentinel": 42,
+   "controller": 20,
+   "duelist": 8
+  },
+  "9": {
+   "duelist": 326,
+   "controller": 74,
+   "initiator": 40,
+   "sentinel": 27
+  },
+  "10": {
+   "duelist": 166,
+   "sentinel": 80,
+   "initiator": 76,
+   "controller": 61
+  },
+  "11": {
+   "duelist": 308,
+   "initiator": 257,
+   "sentinel": 51,
+   "controller": 21
+  },
+  "19": {
+   "duelist": 106,
+   "controller": 44,
+   "sentinel": 33,
+   "initiator": 19
+  },
+  "45": {
+   "sentinel": 133,
+   "duelist": 110,
+   "initiator": 69,
+   "controller": 33
+  },
+  "46": {
+   "initiator": 250,
+   "duelist": 164,
+   "sentinel": 15,
+   "controller": 3
+  },
+  "47": {
+   "controller": 329
+  },
+  "57": {
+   "initiator": 163,
+   "controller": 42,
+   "duelist": 13,
+   "sentinel": 7
+  },
+  "65": {
+   "initiator": 248,
+   "sentinel": 84,
+   "controller": 44,
+   "duelist": 1
+  },
+  "92": {
+   "duelist": 267,
+   "sentinel": 37,
+   "initiator": 36
+  },
+  "93": {
+   "duelist": 190,
+   "controller": 51,
+   "sentinel": 76,
+   "initiator": 30
+  },
+  "97": {
+   "sentinel": 159,
+   "initiator": 75,
+   "controller": 75
+  },
+  "98": {
+   "initiator": 179,
+   "duelist": 121,
+   "sentinel": 88,
+   "controller": 4
+  },
+  "99": {
+   "controller": 187,
+   "sentinel": 128,
+   "duelist": 65,
+   "initiator": 47
+  },
+  "101": {
+   "initiator": 284,
+   "duelist": 112,
+   "controller": 50,
+   "sentinel": 33
+  },
+  "109": {
+   "controller": 299,
+   "initiator": 133,
+   "sentinel": 24,
+   "duelist": 24
+  },
+  "114": {
+   "initiator": 546,
+   "duelist": 24,
+   "sentinel": 27,
+   "controller": 16
+  },
+  "252": {
+   "duelist": 384,
+   "sentinel": 42,
+   "initiator": 35,
+   "controller": 17
+  },
+  "261": {
+   "duelist": 267,
+   "initiator": 104,
+   "sentinel": 52,
+   "controller": 44
+  },
+  "263": {
+   "controller": 358,
+   "sentinel": 30,
+   "initiator": 19,
+   "duelist": 9
+  },
+  "292": {
+   "duelist": 370,
+   "initiator": 196,
+   "controller": 15,
+   "sentinel": 26
+  },
+  "309": {
+   "controller": 269,
+   "initiator": 264,
+   "duelist": 97,
+   "sentinel": 19
+  },
+  "312": {
+   "duelist": 184,
+   "sentinel": 157,
+   "controller": 37,
+   "initiator": 65
+  },
+  "320": {
+   "sentinel": 129,
+   "duelist": 41,
+   "initiator": 27,
+   "controller": 20
+  },
+  "339": {
+   "initiator": 223,
+   "controller": 100,
+   "sentinel": 32,
+   "duelist": 7
+  },
+  "384": {
+   "initiator": 289,
+   "sentinel": 69,
+   "controller": 120,
+   "duelist": 40
+  },
+  "424": {
+   "duelist": 305,
+   "sentinel": 49,
+   "controller": 29,
+   "initiator": 19
+  },
+  "438": {
+   "controller": 463,
+   "initiator": 160,
+   "sentinel": 9,
+   "duelist": 8
+  },
+  "448": {
+   "sentinel": 442,
+   "initiator": 75,
+   "controller": 51,
+   "duelist": 5
+  },
+  "454": {
+   "sentinel": 415,
+   "controller": 98,
+   "initiator": 40,
+   "duelist": 3
+  },
+  "457": {
+   "sentinel": 386,
+   "controller": 198,
+   "initiator": 8,
+   "duelist": 1
+  },
+  "458": {
+   "controller": 214,
+   "initiator": 264,
+   "sentinel": 161,
+   "duelist": 54
+  },
+  "471": {
+   "duelist": 72,
+   "initiator": 13,
+   "controller": 19,
+   "sentinel": 10
+  },
+  "473": {
+   "controller": 140,
+   "duelist": 30,
+   "initiator": 3,
+   "sentinel": 2
+  },
+  "474": {
+   "initiator": 228,
+   "duelist": 21,
+   "controller": 40,
+   "sentinel": 7
+  },
+  "485": {
+   "initiator": 536,
+   "controller": 60,
+   "sentinel": 20,
+   "duelist": 8
+  },
+  "488": {
+   "duelist": 238,
+   "controller": 158,
+   "initiator": 136,
+   "sentinel": 76
+  },
+  "562": {
+   "duelist": 211,
+   "initiator": 305,
+   "sentinel": 25,
+   "controller": 18
+  },
+  "565": {
+   "initiator": 310,
+   "sentinel": 65,
+   "controller": 90,
+   "duelist": 77
+  },
+  "568": {
+   "sentinel": 244,
+   "controller": 94,
+   "initiator": 89,
+   "duelist": 3
+  },
+  "569": {
+   "sentinel": 362,
+   "initiator": 140,
+   "controller": 30,
+   "duelist": 10
+  },
+  "573": {
+   "duelist": 437,
+   "sentinel": 72,
+   "controller": 13,
+   "initiator": 1
+  },
+  "601": {
+   "duelist": 448,
+   "initiator": 172,
+   "sentinel": 52,
+   "controller": 31
+  },
+  "604": {
+   "duelist": 272,
+   "sentinel": 208,
+   "controller": 38,
+   "initiator": 72
+  },
+  "612": {
+   "sentinel": 288,
+   "initiator": 285,
+   "duelist": 47,
+   "controller": 27
+  },
+  "619": {
+   "initiator": 333,
+   "controller": 119,
+   "sentinel": 129,
+   "duelist": 13
+  },
+  "651": {
+   "initiator": 222,
+   "sentinel": 137,
+   "controller": 37,
+   "duelist": 61
+  },
+  "659": {
+   "initiator": 332,
+   "duelist": 20,
+   "controller": 16,
+   "sentinel": 6
+  },
+  "681": {
+   "duelist": 228,
+   "sentinel": 41,
+   "initiator": 47,
+   "controller": 6
+  },
+  "683": {
+   "controller": 277,
+   "sentinel": 79,
+   "duelist": 29
+  },
+  "725": {
+   "initiator": 308,
+   "duelist": 27,
+   "sentinel": 6,
+   "controller": 4
+  },
+  "727": {
+   "initiator": 215,
+   "sentinel": 162,
+   "controller": 89,
+   "duelist": 20
+  },
+  "729": {
+   "initiator": 165,
+   "sentinel": 206,
+   "controller": 118,
+   "duelist": 154
+  },
+  "733": {
+   "controller": 289,
+   "sentinel": 438,
+   "initiator": 267,
+   "duelist": 9
+  },
+  "754": {
+   "controller": 1174,
+   "initiator": 184,
+   "sentinel": 76,
+   "duelist": 4
+  },
+  "771": {
+   "sentinel": 228,
+   "controller": 42,
+   "initiator": 3,
+   "duelist": 1
+  },
+  "772": {
+   "initiator": 247,
+   "sentinel": 42,
+   "controller": 31
+  },
+  "773": {
+   "initiator": 355,
+   "duelist": 34,
+   "controller": 10,
+   "sentinel": 3
+  },
+  "783": {
+   "initiator": 271,
+   "duelist": 111,
+   "controller": 76,
+   "sentinel": 89
+  },
+  "796": {
+   "initiator": 541,
+   "controller": 27,
+   "sentinel": 3
+  },
+  "804": {
+   "duelist": 477,
+   "sentinel": 103,
+   "controller": 40,
+   "initiator": 14
+  },
+  "817": {
+   "sentinel": 309,
+   "controller": 94,
+   "initiator": 74,
+   "duelist": 5
+  },
+  "824": {
+   "duelist": 113,
+   "controller": 143,
+   "sentinel": 112,
+   "initiator": 8
+  },
+  "864": {
+   "initiator": 350,
+   "controller": 43,
+   "sentinel": 37,
+   "duelist": 24
+  },
+  "872": {
+   "duelist": 359,
+   "sentinel": 153,
+   "controller": 58,
+   "initiator": 16
+  },
+  "881": {
+   "duelist": 193,
+   "sentinel": 180,
+   "initiator": 38,
+   "controller": 21
+  },
+  "882": {
+   "controller": 119,
+   "sentinel": 156,
+   "initiator": 47,
+   "duelist": 1
+  },
+  "937": {
+   "sentinel": 141,
+   "controller": 58,
+   "initiator": 1
+  },
+  "938": {
+   "duelist": 201,
+   "sentinel": 34,
+   "initiator": 20
+  },
+  "950": {
+   "sentinel": 127,
+   "controller": 98,
+   "initiator": 61
+  },
+  "985": {
+   "sentinel": 198,
+   "initiator": 62,
+   "controller": 11,
+   "duelist": 1
+  },
+  "993": {
+   "initiator": 111,
+   "sentinel": 140,
+   "controller": 44,
+   "duelist": 38
+  },
+  "999": {
+   "sentinel": 193,
+   "initiator": 72,
+   "controller": 31,
+   "duelist": 33
+  },
+  "1000": {
+   "initiator": 227,
+   "duelist": 26,
+   "controller": 12,
+   "sentinel": 12
+  },
+  "1002": {
+   "duelist": 124,
+   "sentinel": 28,
+   "initiator": 26,
+   "controller": 55
+  },
+  "1003": {
+   "duelist": 116,
+   "initiator": 82,
+   "controller": 99,
+   "sentinel": 77
+  },
+  "1026": {
+   "controller": 125,
+   "duelist": 4,
+   "initiator": 2,
+   "sentinel": 1
+  },
+  "1046": {
+   "duelist": 231,
+   "controller": 13,
+   "initiator": 10,
+   "sentinel": 7
+  },
+  "1129": {
+   "controller": 240,
+   "initiator": 236,
+   "sentinel": 109,
+   "duelist": 1
+  },
+  "1139": {
+   "initiator": 284,
+   "sentinel": 115,
+   "duelist": 66,
+   "controller": 3
+  },
+  "1144": {
+   "controller": 550,
+   "sentinel": 50,
+   "initiator": 49,
+   "duelist": 1
+  },
+  "1162": {
+   "initiator": 329,
+   "sentinel": 115,
+   "duelist": 67,
+   "controller": 47
+  },
+  "1219": {
+   "controller": 253
+  },
+  "1221": {
+   "initiator": 172,
+   "controller": 62,
+   "duelist": 12,
+   "sentinel": 6
+  },
+  "1265": {
+   "sentinel": 253,
+   "controller": 157,
+   "duelist": 84,
+   "initiator": 121
+  },
+  "1291": {
+   "initiator": 116,
+   "controller": 182,
+   "duelist": 12,
+   "sentinel": 3
+  },
+  "1294": {
+   "duelist": 182,
+   "sentinel": 261,
+   "controller": 75,
+   "initiator": 3
+  },
+  "1311": {
+   "controller": 397,
+   "initiator": 35,
+   "sentinel": 32,
+   "duelist": 17
+  },
+  "1369": {
+   "duelist": 259,
+   "initiator": 199,
+   "sentinel": 86,
+   "controller": 47
+  },
+  "1380": {
+   "initiator": 228,
+   "sentinel": 73,
+   "controller": 72,
+   "duelist": 16
+  },
+  "1395": {
+   "duelist": 157,
+   "sentinel": 76,
+   "initiator": 110,
+   "controller": 17
+  },
+  "1411": {
+   "duelist": 412,
+   "controller": 76,
+   "sentinel": 42,
+   "initiator": 36
+  },
+  "1427": {
+   "initiator": 338,
+   "controller": 214,
+   "sentinel": 15,
+   "duelist": 12
+  },
+  "1428": {
+   "sentinel": 170,
+   "initiator": 133,
+   "duelist": 80,
+   "controller": 23
+  },
+  "1430": {
+   "initiator": 346,
+   "controller": 69,
+   "sentinel": 38,
+   "duelist": 11
+  },
+  "1457": {
+   "controller": 447,
+   "initiator": 53,
+   "sentinel": 44,
+   "duelist": 1
+  },
+  "1475": {
+   "controller": 198,
+   "duelist": 62,
+   "sentinel": 109,
+   "initiator": 157
+  },
+  "1507": {
+   "controller": 520,
+   "sentinel": 24,
+   "duelist": 12,
+   "initiator": 3
+  },
+  "1533": {
+   "initiator": 587,
+   "sentinel": 61,
+   "duelist": 13,
+   "controller": 10
+  },
+  "1565": {
+   "controller": 83,
+   "sentinel": 22,
+   "duelist": 1
+  },
+  "1566": {
+   "duelist": 129,
+   "initiator": 151,
+   "sentinel": 123,
+   "controller": 54
+  },
+  "1567": {
+   "sentinel": 138,
+   "controller": 54,
+   "duelist": 80,
+   "initiator": 63
+  },
+  "1575": {
+   "duelist": 306,
+   "sentinel": 105,
+   "controller": 40,
+   "initiator": 7
+  },
+  "1576": {
+   "controller": 231,
+   "sentinel": 41,
+   "initiator": 25,
+   "duelist": 2
+  },
+  "1578": {
+   "initiator": 357,
+   "controller": 45,
+   "sentinel": 21,
+   "duelist": 34
+  },
+  "1585": {
+   "duelist": 92,
+   "initiator": 74,
+   "sentinel": 66,
+   "controller": 42
+  },
+  "1595": {
+   "sentinel": 161,
+   "controller": 61,
+   "initiator": 90
+  },
+  "1607": {
+   "initiator": 403,
+   "duelist": 44,
+   "sentinel": 19
+  },
+  "1684": {
+   "initiator": 379,
+   "controller": 8,
+   "duelist": 4,
+   "sentinel": 1
+  },
+  "1711": {
+   "controller": 192,
+   "sentinel": 123,
+   "duelist": 2,
+   "initiator": 2
+  },
+  "1743": {
+   "initiator": 275,
+   "controller": 126,
+   "sentinel": 34,
+   "duelist": 2
+  },
+  "1818": {
+   "duelist": 220,
+   "sentinel": 261,
+   "initiator": 92,
+   "controller": 42
+  },
+  "1916": {
+   "sentinel": 144,
+   "initiator": 92,
+   "controller": 48,
+   "duelist": 39
+  },
+  "1952": {
+   "sentinel": 179,
+   "initiator": 174,
+   "duelist": 23,
+   "controller": 18
+  },
+  "1970": {
+   "duelist": 98,
+   "initiator": 90,
+   "sentinel": 143,
+   "controller": 52
+  },
+  "2107": {
+   "duelist": 199,
+   "initiator": 140,
+   "sentinel": 45,
+   "controller": 2
+  },
+  "2134": {
+   "initiator": 97,
+   "sentinel": 123,
+   "duelist": 18,
+   "controller": 23
+  },
+  "2168": {
+   "duelist": 172,
+   "initiator": 205,
+   "sentinel": 26,
+   "controller": 24
+  },
+  "2170": {
+   "duelist": 351,
+   "sentinel": 130,
+   "controller": 14,
+   "initiator": 12
+  },
+  "2172": {
+   "initiator": 781,
+   "sentinel": 55,
+   "duelist": 20,
+   "controller": 17
+  },
+  "2173": {
+   "sentinel": 319,
+   "controller": 90,
+   "initiator": 117,
+   "duelist": 37
+  },
+  "2333": {
+   "controller": 313,
+   "duelist": 52,
+   "sentinel": 41,
+   "initiator": 27
+  },
+  "2334": {
+   "initiator": 390,
+   "sentinel": 49,
+   "controller": 4,
+   "duelist": 2
+  },
+  "2335": {
+   "sentinel": 204,
+   "duelist": 35,
+   "initiator": 10,
+   "controller": 10
+  },
+  "2348": {
+   "duelist": 336,
+   "initiator": 60,
+   "sentinel": 22,
+   "controller": 4
+  },
+  "2408": {
+   "controller": 191,
+   "duelist": 179,
+   "sentinel": 55,
+   "initiator": 12
+  },
+  "2442": {
+   "controller": 124,
+   "sentinel": 35,
+   "duelist": 15,
+   "initiator": 5
+  },
+  "2452": {
+   "duelist": 104,
+   "initiator": 13,
+   "controller": 14,
+   "sentinel": 9
+  },
+  "2462": {
+   "duelist": 384,
+   "initiator": 31,
+   "sentinel": 16,
+   "controller": 8
+  },
+  "2468": {
+   "controller": 335,
+   "sentinel": 13,
+   "initiator": 5
+  },
+  "2489": {
+   "controller": 238,
+   "initiator": 125,
+   "sentinel": 129,
+   "duelist": 58
+  },
+  "2567": {
+   "duelist": 212,
+   "controller": 73,
+   "initiator": 52,
+   "sentinel": 61
+  },
+  "2610": {
+   "initiator": 166,
+   "sentinel": 103,
+   "controller": 57,
+   "duelist": 5
+  },
+  "2625": {
+   "controller": 384,
+   "initiator": 80,
+   "sentinel": 11,
+   "duelist": 13
+  },
+  "2670": {
+   "sentinel": 205,
+   "initiator": 90,
+   "controller": 62,
+   "duelist": 2
+  },
+  "2679": {
+   "duelist": 276,
+   "controller": 38,
+   "sentinel": 49,
+   "initiator": 16
+  },
+  "2690": {
+   "sentinel": 147,
+   "initiator": 335,
+   "duelist": 106,
+   "controller": 67
+  },
+  "2764": {
+   "duelist": 131,
+   "sentinel": 49,
+   "controller": 28,
+   "initiator": 18
+  },
+  "2858": {
+   "sentinel": 350,
+   "controller": 194,
+   "initiator": 18,
+   "duelist": 8
+  },
+  "2894": {
+   "sentinel": 352,
+   "controller": 170,
+   "duelist": 49,
+   "initiator": 31
+  },
+  "3017": {
+   "initiator": 574,
+   "sentinel": 31,
+   "controller": 37,
+   "duelist": 22
+  },
+  "3021": {
+   "initiator": 239,
+   "sentinel": 19,
+   "controller": 36,
+   "duelist": 19
+  },
+  "3024": {
+   "controller": 144,
+   "initiator": 63,
+   "sentinel": 40,
+   "duelist": 5
+  },
+  "3028": {
+   "duelist": 536,
+   "sentinel": 22,
+   "initiator": 10,
+   "controller": 6
+  },
+  "3045": {
+   "controller": 462,
+   "sentinel": 4
+  },
+  "3070": {
+   "duelist": 201,
+   "initiator": 67,
+   "sentinel": 58,
+   "controller": 10
+  },
+  "3157": {
+   "duelist": 145,
+   "initiator": 177,
+   "controller": 16,
+   "sentinel": 16
+  },
+  "3342": {
+   "sentinel": 356,
+   "controller": 85,
+   "duelist": 52,
+   "initiator": 44
+  },
+  "3401": {
+   "duelist": 151,
+   "initiator": 168,
+   "controller": 178,
+   "sentinel": 190
+  },
+  "3519": {
+   "controller": 150,
+   "duelist": 93,
+   "initiator": 51,
+   "sentinel": 42
+  },
+  "3520": {
+   "duelist": 543,
+   "sentinel": 112,
+   "initiator": 13,
+   "controller": 6
+  },
+  "3582": {
+   "duelist": 330,
+   "sentinel": 38,
+   "initiator": 11,
+   "controller": 5
+  },
+  "3604": {
+   "sentinel": 331,
+   "controller": 85,
+   "duelist": 12,
+   "initiator": 7
+  },
+  "3672": {
+   "controller": 200,
+   "initiator": 88,
+   "sentinel": 10,
+   "duelist": 3
+  },
+  "3722": {
+   "duelist": 575,
+   "controller": 118,
+   "sentinel": 108,
+   "initiator": 14
+  },
+  "3741": {
+   "sentinel": 349,
+   "duelist": 134,
+   "controller": 85,
+   "initiator": 23
+  },
+  "3826": {
+   "initiator": 354,
+   "controller": 70,
+   "duelist": 28,
+   "sentinel": 21
+  },
+  "3828": {
+   "duelist": 371,
+   "sentinel": 81,
+   "initiator": 26,
+   "controller": 13
+  },
+  "3880": {
+   "controller": 559,
+   "initiator": 98,
+   "duelist": 72,
+   "sentinel": 8
+  },
+  "3885": {
+   "controller": 834,
+   "sentinel": 15,
+   "initiator": 11,
+   "duelist": 6
+  },
+  "3977": {
+   "initiator": 277,
+   "controller": 131,
+   "sentinel": 59,
+   "duelist": 10
+  },
+  "3980": {
+   "initiator": 531,
+   "duelist": 531,
+   "sentinel": 53,
+   "controller": 25
+  },
+  "3993": {
+   "duelist": 539,
+   "controller": 74,
+   "initiator": 45,
+   "sentinel": 32
+  },
+  "4004": {
+   "duelist": 505,
+   "initiator": 195,
+   "controller": 24,
+   "sentinel": 17
+  },
+  "4056": {
+   "controller": 300,
+   "duelist": 32,
+   "sentinel": 6,
+   "initiator": 16
+  },
+  "4147": {
+   "duelist": 251,
+   "initiator": 190,
+   "sentinel": 209,
+   "controller": 62
+  },
+  "4164": {
+   "controller": 248,
+   "duelist": 203,
+   "sentinel": 46,
+   "initiator": 35
+  },
+  "4181": {
+   "initiator": 416,
+   "duelist": 60,
+   "sentinel": 26,
+   "controller": 16
+  },
+  "4321": {
+   "initiator": 88,
+   "controller": 148,
+   "sentinel": 173,
+   "duelist": 3
+  },
+  "4375": {
+   "controller": 90,
+   "sentinel": 43,
+   "duelist": 63,
+   "initiator": 1
+  },
+  "4376": {
+   "sentinel": 273,
+   "controller": 73,
+   "duelist": 37,
+   "initiator": 10
+  },
+  "4377": {
+   "duelist": 399,
+   "initiator": 53,
+   "sentinel": 39,
+   "controller": 12
+  },
+  "4378": {
+   "initiator": 306,
+   "duelist": 51,
+   "controller": 11,
+   "sentinel": 4
+  },
+  "4382": {
+   "controller": 419,
+   "duelist": 10,
+   "sentinel": 6,
+   "initiator": 2
+  },
+  "4428": {
+   "duelist": 207,
+   "sentinel": 47,
+   "controller": 12,
+   "initiator": 13
+  },
+  "4462": {
+   "controller": 521,
+   "duelist": 64,
+   "sentinel": 12,
+   "initiator": 1
+  },
+  "4545": {
+   "duelist": 297,
+   "controller": 61,
+   "sentinel": 25,
+   "initiator": 7
+  },
+  "4558": {
+   "duelist": 219,
+   "sentinel": 31,
+   "initiator": 6
+  },
+  "4559": {
+   "duelist": 77,
+   "initiator": 76,
+   "sentinel": 31,
+   "controller": 4
+  },
+  "4560": {
+   "controller": 127
+  },
+  "4562": {
+   "initiator": 57,
+   "sentinel": 70
+  },
+  "4581": {
+   "initiator": 464,
+   "controller": 90,
+   "duelist": 60,
+   "sentinel": 65
+  },
+  "4663": {
+   "initiator": 322,
+   "duelist": 26,
+   "controller": 50,
+   "sentinel": 11
+  },
+  "4678": {
+   "initiator": 226,
+   "duelist": 94,
+   "controller": 19,
+   "sentinel": 31
+  },
+  "4705": {
+   "controller": 337,
+   "initiator": 4,
+   "sentinel": 1
+  },
+  "4712": {
+   "duelist": 152,
+   "controller": 69,
+   "initiator": 110,
+   "sentinel": 52
+  },
+  "4720": {
+   "controller": 392,
+   "sentinel": 66,
+   "initiator": 100,
+   "duelist": 10
+  },
+  "4742": {
+   "duelist": 212,
+   "controller": 236,
+   "sentinel": 54,
+   "initiator": 112
+  },
+  "4770": {
+   "duelist": 244,
+   "sentinel": 115,
+   "initiator": 92,
+   "controller": 12
+  },
+  "4774": {
+   "initiator": 374,
+   "sentinel": 126,
+   "controller": 30,
+   "duelist": 19
+  },
+  "4866": {
+   "initiator": 409,
+   "controller": 23,
+   "sentinel": 44,
+   "duelist": 19
+  },
+  "4871": {
+   "controller": 232,
+   "sentinel": 155,
+   "initiator": 97,
+   "duelist": 77
+  },
+  "4874": {
+   "duelist": 292,
+   "sentinel": 189,
+   "controller": 33,
+   "initiator": 38
+  },
+  "4880": {
+   "controller": 157,
+   "initiator": 50,
+   "sentinel": 25,
+   "duelist": 16
+  },
+  "4885": {
+   "duelist": 537,
+   "sentinel": 32,
+   "controller": 3,
+   "initiator": 3
+  },
+  "5022": {
+   "duelist": 542,
+   "sentinel": 59,
+   "initiator": 24,
+   "controller": 8
+  },
+  "5129": {
+   "duelist": 322,
+   "initiator": 94,
+   "sentinel": 109,
+   "controller": 50
+  },
+  "5132": {
+   "duelist": 609,
+   "initiator": 136,
+   "controller": 23,
+   "sentinel": 23
+  },
+  "5244": {
+   "controller": 169,
+   "initiator": 21,
+   "duelist": 7,
+   "sentinel": 9
+  },
+  "5283": {
+   "duelist": 163,
+   "initiator": 10,
+   "controller": 1,
+   "sentinel": 1
+  },
+  "5395": {
+   "controller": 277,
+   "sentinel": 130,
+   "duelist": 20,
+   "initiator": 22
+  },
+  "5550": {
+   "controller": 309,
+   "initiator": 199,
+   "sentinel": 71,
+   "duelist": 7
+  },
+  "5554": {
+   "controller": 391,
+   "sentinel": 50,
+   "initiator": 3,
+   "duelist": 5
+  },
+  "5565": {
+   "initiator": 448,
+   "controller": 14,
+   "sentinel": 7,
+   "duelist": 1
+  },
+  "5568": {
+   "duelist": 349,
+   "controller": 127,
+   "initiator": 131,
+   "sentinel": 38
+  },
+  "5654": {
+   "duelist": 248,
+   "initiator": 257,
+   "controller": 65,
+   "sentinel": 56
+  },
+  "5796": {
+   "initiator": 223,
+   "duelist": 59,
+   "sentinel": 89,
+   "controller": 8
+  },
+  "5957": {
+   "duelist": 117,
+   "initiator": 86,
+   "controller": 92,
+   "sentinel": 72
+  },
+  "6022": {
+   "sentinel": 260,
+   "controller": 135,
+   "duelist": 98,
+   "initiator": 7
+  },
+  "6193": {
+   "initiator": 294,
+   "sentinel": 13,
+   "duelist": 3
+  },
+  "6510": {
+   "controller": 382,
+   "initiator": 14,
+   "sentinel": 7,
+   "duelist": 1
+  },
+  "6582": {
+   "sentinel": 407,
+   "controller": 172,
+   "initiator": 62,
+   "duelist": 27
+  },
+  "6668": {
+   "controller": 329,
+   "duelist": 1,
+   "sentinel": 1
+  },
+  "6674": {
+   "controller": 87,
+   "sentinel": 32,
+   "initiator": 3
+  },
+  "6723": {
+   "initiator": 437,
+   "duelist": 45,
+   "sentinel": 26,
+   "controller": 4
+  },
+  "6959": {
+   "initiator": 238,
+   "duelist": 91,
+   "controller": 54,
+   "sentinel": 34
+  },
+  "7045": {
+   "duelist": 138,
+   "initiator": 114,
+   "sentinel": 70,
+   "controller": 32
+  },
+  "7135": {
+   "initiator": 165,
+   "duelist": 101,
+   "sentinel": 65,
+   "controller": 13
+  },
+  "7378": {
+   "duelist": 541,
+   "sentinel": 70,
+   "controller": 56,
+   "initiator": 7
+  },
+  "7426": {
+   "duelist": 412,
+   "controller": 40,
+   "initiator": 12,
+   "sentinel": 12
+  },
+  "7603": {
+   "controller": 199,
+   "sentinel": 73,
+   "initiator": 171,
+   "duelist": 36
+  },
+  "7716": {
+   "duelist": 472,
+   "sentinel": 46,
+   "initiator": 35,
+   "controller": 14
+  },
+  "7718": {
+   "initiator": 86,
+   "duelist": 67,
+   "sentinel": 20,
+   "controller": 15
+  },
+  "7754": {
+   "initiator": 196,
+   "duelist": 84,
+   "sentinel": 117,
+   "controller": 72
+  },
+  "7841": {
+   "duelist": 264,
+   "initiator": 3,
+   "sentinel": 2
+  },
+  "7849": {
+   "initiator": 258,
+   "duelist": 116,
+   "controller": 41,
+   "sentinel": 18
+  },
+  "7857": {
+   "initiator": 240,
+   "controller": 205,
+   "duelist": 75,
+   "sentinel": 16
+  },
+  "7870": {
+   "controller": 303,
+   "initiator": 51,
+   "sentinel": 11,
+   "duelist": 3
+  },
+  "7871": {
+   "initiator": 278,
+   "duelist": 118,
+   "sentinel": 48,
+   "controller": 16
+  },
+  "7873": {
+   "controller": 187,
+   "duelist": 241,
+   "sentinel": 181,
+   "initiator": 44
+  },
+  "7888": {
+   "controller": 283,
+   "initiator": 24,
+   "sentinel": 19
+  },
+  "8041": {
+   "controller": 315,
+   "sentinel": 41,
+   "duelist": 67,
+   "initiator": 90
+  },
+  "8044": {
+   "initiator": 331,
+   "controller": 118,
+   "sentinel": 22,
+   "duelist": 10
+  },
+  "8286": {
+   "controller": 599,
+   "initiator": 460,
+   "sentinel": 179,
+   "duelist": 41
+  },
+  "8369": {
+   "sentinel": 331,
+   "controller": 97,
+   "duelist": 16,
+   "initiator": 4
+  },
+  "8402": {
+   "sentinel": 500,
+   "duelist": 240,
+   "controller": 155,
+   "initiator": 70
+  },
+  "8447": {
+   "controller": 179,
+   "sentinel": 196,
+   "duelist": 17
+  },
+  "8480": {
+   "duelist": 518,
+   "sentinel": 6
+  },
+  "8497": {
+   "controller": 165,
+   "duelist": 268,
+   "initiator": 4,
+   "sentinel": 4
+  },
+  "8504": {
+   "initiator": 352,
+   "controller": 29,
+   "sentinel": 32,
+   "duelist": 19
+  },
+  "8549": {
+   "controller": 305,
+   "duelist": 119,
+   "initiator": 58,
+   "sentinel": 31
+  },
+  "8673": {
+   "duelist": 211,
+   "sentinel": 87,
+   "initiator": 51,
+   "controller": 22
+  },
+  "8872": {
+   "initiator": 163,
+   "controller": 138,
+   "duelist": 53,
+   "sentinel": 27
+  },
+  "8873": {
+   "duelist": 376,
+   "sentinel": 22,
+   "initiator": 5
+  },
+  "9196": {
+   "duelist": 448,
+   "sentinel": 44,
+   "initiator": 1,
+   "controller": 1
+  },
+  "9554": {
+   "duelist": 464,
+   "controller": 31,
+   "initiator": 15,
+   "sentinel": 12
+  },
+  "9780": {
+   "duelist": 143,
+   "initiator": 271,
+   "sentinel": 66,
+   "controller": 44
+  },
+  "9800": {
+   "controller": 485,
+   "sentinel": 23,
+   "initiator": 6,
+   "duelist": 6
+  },
+  "9801": {
+   "duelist": 290,
+   "controller": 189,
+   "initiator": 177,
+   "sentinel": 83
+  },
+  "9802": {
+   "sentinel": 187,
+   "initiator": 110,
+   "controller": 53,
+   "duelist": 3
+  },
+  "9803": {
+   "initiator": 228,
+   "controller": 144,
+   "duelist": 106,
+   "sentinel": 251
+  },
+  "9810": {
+   "sentinel": 339,
+   "duelist": 155,
+   "controller": 35,
+   "initiator": 21
+  },
+  "10125": {
+   "duelist": 363,
+   "sentinel": 32,
+   "initiator": 16,
+   "controller": 2
+  },
+  "10160": {
+   "duelist": 529,
+   "sentinel": 79,
+   "initiator": 3,
+   "controller": 1
+  },
+  "10307": {
+   "duelist": 346,
+   "initiator": 30,
+   "sentinel": 26,
+   "controller": 23
+  },
+  "10486": {
+   "initiator": 226,
+   "controller": 42,
+   "sentinel": 22,
+   "duelist": 2
+  },
+  "10557": {
+   "initiator": 152,
+   "controller": 108,
+   "sentinel": 37,
+   "duelist": 26
+  },
+  "10698": {
+   "initiator": 266,
+   "controller": 101,
+   "sentinel": 22,
+   "duelist": 24
+  },
+  "10703": {
+   "initiator": 216,
+   "sentinel": 34,
+   "duelist": 8,
+   "controller": 12
+  },
+  "10782": {
+   "initiator": 180,
+   "duelist": 58,
+   "sentinel": 25,
+   "controller": 9
+  },
+  "10816": {
+   "sentinel": 41,
+   "duelist": 33,
+   "controller": 31,
+   "initiator": 3
+  },
+  "10885": {
+   "initiator": 341,
+   "controller": 95,
+   "sentinel": 41,
+   "duelist": 29
+  },
+  "10971": {
+   "initiator": 417,
+   "duelist": 37,
+   "sentinel": 52,
+   "controller": 18
+  },
+  "11118": {
+   "controller": 642,
+   "sentinel": 116,
+   "initiator": 4,
+   "duelist": 5
+  },
+  "11134": {
+   "initiator": 261,
+   "controller": 101,
+   "sentinel": 37,
+   "duelist": 28
+  },
+  "11218": {
+   "duelist": 166,
+   "sentinel": 198,
+   "initiator": 102,
+   "controller": 67
+  },
+  "11225": {
+   "initiator": 359,
+   "controller": 87,
+   "sentinel": 54,
+   "duelist": 29
+  },
+  "11332": {
+   "duelist": 335,
+   "initiator": 18,
+   "sentinel": 14
+  },
+  "11494": {
+   "duelist": 247,
+   "controller": 136,
+   "sentinel": 78,
+   "initiator": 1
+  },
+  "11524": {
+   "initiator": 295,
+   "controller": 88,
+   "duelist": 11,
+   "sentinel": 2
+  },
+  "11527": {
+   "duelist": 171,
+   "sentinel": 40,
+   "initiator": 23,
+   "controller": 6
+  },
+  "11600": {
+   "sentinel": 144,
+   "duelist": 100,
+   "controller": 25,
+   "initiator": 39
+  },
+  "12365": {
+   "initiator": 201,
+   "controller": 94,
+   "sentinel": 58,
+   "duelist": 24
+  },
+  "12793": {
+   "duelist": 369,
+   "sentinel": 13,
+   "controller": 1
+  },
+  "12795": {
+   "sentinel": 407,
+   "controller": 77,
+   "initiator": 5,
+   "duelist": 2
+  },
+  "13039": {
+   "duelist": 222,
+   "sentinel": 243,
+   "controller": 49,
+   "initiator": 2
+  },
+  "13744": {
+   "initiator": 191,
+   "controller": 102,
+   "sentinel": 54,
+   "duelist": 63
+  },
+  "13768": {
+   "initiator": 194,
+   "controller": 58,
+   "duelist": 45,
+   "sentinel": 22
+  },
+  "13784": {
+   "duelist": 118,
+   "initiator": 192,
+   "sentinel": 58,
+   "controller": 15
+  },
+  "13788": {
+   "sentinel": 135,
+   "controller": 114,
+   "duelist": 52,
+   "initiator": 18
+  },
+  "14125": {
+   "duelist": 308,
+   "controller": 130,
+   "initiator": 38,
+   "sentinel": 16
+  },
+  "14431": {
+   "sentinel": 100,
+   "controller": 101,
+   "initiator": 130
+  },
+  "14669": {
+   "controller": 62,
+   "sentinel": 55,
+   "initiator": 21
+  },
+  "14681": {
+   "duelist": 328,
+   "sentinel": 23,
+   "initiator": 17,
+   "controller": 7
+  },
+  "15500": {
+   "initiator": 543,
+   "controller": 65,
+   "duelist": 21,
+   "sentinel": 6
+  },
+  "15559": {
+   "controller": 302,
+   "sentinel": 315,
+   "duelist": 12,
+   "initiator": 7
+  },
+  "15735": {
+   "initiator": 238,
+   "duelist": 89,
+   "sentinel": 47,
+   "controller": 20
+  },
+  "16215": {
+   "controller": 154,
+   "duelist": 54,
+   "sentinel": 33,
+   "initiator": 4
+  },
+  "17086": {
+   "duelist": 411,
+   "initiator": 84,
+   "controller": 11,
+   "sentinel": 7
+  },
+  "18350": {
+   "duelist": 414,
+   "initiator": 24,
+   "sentinel": 14,
+   "controller": 4
+  },
+  "18400": {
+   "duelist": 307,
+   "initiator": 40,
+   "sentinel": 32,
+   "controller": 11
+  },
+  "19530": {
+   "initiator": 276,
+   "sentinel": 117,
+   "controller": 50,
+   "duelist": 28
+  },
+  "19691": {
+   "duelist": 241,
+   "controller": 58,
+   "sentinel": 50,
+   "initiator": 18
+  },
+  "20140": {
+   "initiator": 418,
+   "controller": 55,
+   "sentinel": 14,
+   "duelist": 2
+  },
+  "20144": {
+   "duelist": 321,
+   "sentinel": 24,
+   "initiator": 5
+  },
+  "20240": {
+   "controller": 216,
+   "sentinel": 66,
+   "duelist": 62
+  },
+  "21216": {
+   "duelist": 259,
+   "sentinel": 30,
+   "initiator": 8,
+   "controller": 3
+  },
+  "21251": {
+   "initiator": 234,
+   "duelist": 33,
+   "controller": 8,
+   "sentinel": 2
+  },
+  "21328": {
+   "duelist": 192,
+   "controller": 92,
+   "initiator": 108,
+   "sentinel": 25
+  },
+  "21610": {
+   "duelist": 279,
+   "sentinel": 92,
+   "initiator": 66,
+   "controller": 15
+  },
+  "21659": {
+   "duelist": 403,
+   "sentinel": 13,
+   "controller": 11
+  },
+  "21661": {
+   "duelist": 134,
+   "initiator": 62,
+   "controller": 32,
+   "sentinel": 12
+  },
+  "21668": {
+   "initiator": 572,
+   "sentinel": 98,
+   "controller": 25,
+   "duelist": 6
+  },
+  "22047": {
+   "duelist": 276,
+   "sentinel": 44,
+   "initiator": 1
+  },
+  "23062": {
+   "duelist": 96,
+   "controller": 62,
+   "sentinel": 164,
+   "initiator": 24
+  },
+  "23169": {
+   "sentinel": 242,
+   "controller": 127,
+   "initiator": 71,
+   "duelist": 49
+  },
+  "23365": {
+   "duelist": 192,
+   "controller": 34,
+   "sentinel": 18,
+   "initiator": 17
+  },
+  "24007": {
+   "sentinel": 195,
+   "controller": 39,
+   "initiator": 48,
+   "duelist": 12
+  },
+  "24308": {
+   "initiator": 116,
+   "sentinel": 23,
+   "controller": 36,
+   "duelist": 1
+  },
+  "24344": {
+   "controller": 333,
+   "initiator": 10,
+   "duelist": 3,
+   "sentinel": 4
+  },
+  "24895": {
+   "duelist": 305,
+   "sentinel": 42,
+   "controller": 7,
+   "initiator": 5
+  },
+  "25017": {
+   "duelist": 177,
+   "initiator": 71,
+   "controller": 32,
+   "sentinel": 1
+  },
+  "25255": {
+   "duelist": 115,
+   "sentinel": 40,
+   "controller": 6,
+   "initiator": 2
+  },
+  "25494": {
+   "initiator": 201,
+   "duelist": 12,
+   "sentinel": 5,
+   "controller": 2
+  },
+  "25949": {
+   "controller": 173,
+   "initiator": 34,
+   "sentinel": 7,
+   "duelist": 7
+  },
+  "26171": {
+   "sentinel": 186,
+   "duelist": 122,
+   "controller": 46
+  },
+  "27254": {
+   "controller": 275,
+   "initiator": 40,
+   "sentinel": 36,
+   "duelist": 17
+  },
+  "28400": {
+   "duelist": 256,
+   "controller": 4,
+   "sentinel": 3,
+   "initiator": 4
+  },
+  "28716": {
+   "controller": 199,
+   "sentinel": 101,
+   "duelist": 13,
+   "initiator": 2
+  },
+  "29242": {
+   "controller": 120,
+   "sentinel": 32,
+   "initiator": 70,
+   "duelist": 22
+  },
+  "29243": {
+   "duelist": 179,
+   "sentinel": 50,
+   "controller": 32,
+   "initiator": 2
+  },
+  "29833": {
+   "duelist": 152,
+   "initiator": 98,
+   "controller": 48,
+   "sentinel": 42
+  },
+  "29867": {
+   "sentinel": 127,
+   "controller": 37,
+   "duelist": 66,
+   "initiator": 67
+  },
+  "29873": {
+   "sentinel": 304,
+   "controller": 54,
+   "duelist": 37,
+   "initiator": 4
+  },
+  "29893": {
+   "duelist": 624,
+   "initiator": 49,
+   "controller": 19,
+   "sentinel": 7
+  },
+  "31207": {
+   "initiator": 90,
+   "controller": 34,
+   "sentinel": 3,
+   "duelist": 1
+  },
+  "31305": {
+   "initiator": 159,
+   "duelist": 145,
+   "sentinel": 21,
+   "controller": 9
+  },
+  "31753": {
+   "duelist": 194,
+   "initiator": 29,
+   "controller": 4,
+   "sentinel": 5
+  },
+  "31827": {
+   "duelist": 272,
+   "sentinel": 13,
+   "controller": 7,
+   "initiator": 2
+  },
+  "31828": {
+   "duelist": 138,
+   "initiator": 131,
+   "sentinel": 11,
+   "controller": 21
+  },
+  "31829": {
+   "controller": 73,
+   "sentinel": 141,
+   "initiator": 79,
+   "duelist": 8
+  },
+  "33902": {
+   "initiator": 115,
+   "controller": 22,
+   "duelist": 46,
+   "sentinel": 10
+  },
+  "34684": {
+   "sentinel": 202,
+   "duelist": 65,
+   "controller": 40,
+   "initiator": 14
+  },
+  "34974": {
+   "controller": 280,
+   "sentinel": 31,
+   "duelist": 12,
+   "initiator": 10
+  },
+  "35013": {
+   "sentinel": 111,
+   "duelist": 57,
+   "controller": 33,
+   "initiator": 7
+  },
+  "36169": {
+   "initiator": 99,
+   "duelist": 84,
+   "controller": 13,
+   "sentinel": 12
+  },
+  "36245": {
+   "initiator": 143,
+   "duelist": 113,
+   "sentinel": 40,
+   "controller": 11
+  },
+  "36415": {
+   "initiator": 188,
+   "duelist": 46,
+   "controller": 47,
+   "sentinel": 12
+  },
+  "36685": {
+   "duelist": 209,
+   "initiator": 3,
+   "sentinel": 1
+  },
+  "37489": {
+   "controller": 202,
+   "sentinel": 187,
+   "duelist": 2
+  },
+  "37494": {
+   "duelist": 209,
+   "sentinel": 98,
+   "controller": 9,
+   "initiator": 3
+  },
+  "37927": {
+   "controller": 130,
+   "sentinel": 141,
+   "duelist": 26
+  },
+  "39357": {
+   "duelist": 230,
+   "sentinel": 12,
+   "initiator": 2
+  },
+  "39485": {
+   "controller": 80,
+   "sentinel": 65,
+   "initiator": 20,
+   "duelist": 3
+  },
+  "40845": {
+   "sentinel": 104,
+   "controller": 38,
+   "initiator": 5
+  },
+  "40935": {
+   "duelist": 241,
+   "sentinel": 5,
+   "initiator": 2,
+   "controller": 4
+  },
+  "41224": {
+   "duelist": 234,
+   "initiator": 9,
+   "sentinel": 2
+  },
+  "41739": {
+   "duelist": 54,
+   "initiator": 51,
+   "controller": 40,
+   "sentinel": 26
+  },
+  "41774": {
+   "initiator": 25,
+   "controller": 30,
+   "sentinel": 7,
+   "duelist": 7
+  },
+  "42772": {
+   "initiator": 97,
+   "duelist": 79,
+   "controller": 36,
+   "sentinel": 31
+  },
+  "46748": {
+   "controller": 103,
+   "duelist": 54,
+   "sentinel": 22,
+   "initiator": 1
+  },
+  "48025": {
+   "duelist": 403,
+   "controller": 3,
+   "sentinel": 2,
+   "initiator": 1
+  },
+  "48878": {
+   "controller": 176,
+   "sentinel": 26,
+   "duelist": 10
+  },
+  "49476": {
+   "duelist": 102,
+   "controller": 12,
+   "sentinel": 7,
+   "initiator": 6
+  },
+  "50813": {
+   "duelist": 85,
+   "initiator": 90,
+   "sentinel": 37,
+   "controller": 8
+  },
+  "51244": {
+   "initiator": 47,
+   "controller": 31,
+   "duelist": 36,
+   "sentinel": 18
+  },
+  "52904": {
+   "duelist": 96,
+   "controller": 12,
+   "initiator": 3,
+   "sentinel": 3
+  },
+  "55038": {
+   "controller": 15,
+   "sentinel": 8
+  },
+  "55085": {
+   "controller": 66,
+   "duelist": 31,
+   "initiator": 27
+  },
+  "58959": {
+   "controller": 78,
+   "duelist": 24,
+   "initiator": 5,
+   "sentinel": 4
+  },
+  "64969": {
+   "controller": 32,
+   "duelist": 12
+  }
  }
 }

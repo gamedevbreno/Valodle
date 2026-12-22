@@ -3,7 +3,13 @@ import { TEAMS } from '../data/teams'
 import currentData from '../data/current.json'
 import type { CurrentTeam, Player, Region, Role, TeamSeason } from './types'
 
-const CURRENT = currentData as unknown as { updated: string; players: Record<string, CurrentTeam | null>; past: Record<string, string[]>; agents?: Record<string, [string, number][]> }
+const CURRENT = currentData as unknown as {
+  updated: string
+  players: Record<string, CurrentTeam | null>
+  past: Record<string, string[]>
+  agents?: Record<string, [string, number][]>
+  careerRoles?: Record<string, Partial<Record<Role, number>>>
+}
 
 /** Região mais recente de cada time da base, pra situar os times antigos do perfil */
 const TEAM_REGION = new Map(TEAMS.map((t) => [t.team, t.region]))
@@ -54,8 +60,12 @@ function build(): ProPlayer[] {
       const rounds = player.stats?.rounds ?? 1
       player.stats?.agents.forEach((a, i) => agentRounds.set(a, (agentRounds.get(a) ?? 0) + rounds / (i + 1)))
     }
-    // a função mais repetida; no empate, a mais recente
-    const mainRole = [...roleCount].sort((a, b) => b[1] - a[1] || (a[0] === latest.player.role ? -1 : b[0] === latest.player.role ? 1 : 0))[0][0]
+    // Sem perfil, mantém a função mais frequente nas temporadas internacionais.
+    const historicalRole = [...roleCount].sort((a, b) => b[1] - a[1] || (a[0] === latest.player.role ? -1 : b[0] === latest.player.role ? 1 : 0))[0][0]
+    const careerRoles = Object.entries(CURRENT.careerRoles?.[key] ?? {}) as [Role, number][]
+    const mainRole = careerRoles.sort(([a, mapsA], [b, mapsB]) =>
+      mapsB - mapsA || Number(b === historicalRole) - Number(a === historicalRole),
+    )[0]?.[0] ?? historicalRole
     const current = CURRENT.players[key] ?? null
     const region = current?.region ?? latest.team.region
     const past = CURRENT.past[key] ?? []
@@ -70,7 +80,7 @@ function build(): ProPlayer[] {
       current,
       region,
       mainRole,
-      roles: new Set(roleCount.keys()),
+      roles: new Set([mainRole, ...roleCount.keys()]),
       regions: new Set([...seasons.map((s) => s.team.region), region, ...allTeams.flatMap((t) => TEAM_REGION.get(t) ?? [])]),
       teams: new Set(allTeams),
       agents: CURRENT.agents?.[key]?.map(([a]) => a) ?? [...agentRounds].sort((a, b) => b[1] - a[1]).map(([a]) => a),

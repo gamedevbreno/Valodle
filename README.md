@@ -11,6 +11,7 @@ Jogos diários de adivinhação de Valorant, no estilo dos "-dle".
 - **Adivinhe o Pro** ✅ — adivinhe o pro-player do dia (o mesmo pra todo mundo na data). Cada palpite compara país, região, função, time, agente, ano de estreia e títulos: verde = igual, amarelo = parcial, vermelho = diferente, setas nos números. Tem modo treino com jogador aleatório.
   - O jogador do dia sai de quem tem pelo menos duas temporadas na base.
   - Dicas: com 5 erros, o primeiro time em evento internacional; com 10, a inicial e o tamanho do nick; com 15, a foto borrada.
+  - Função é a classe com mais mapas na carreira, somando todos os agentes da classe. Sem dados do perfil, vale a função mais frequente nas temporadas internacionais.
   - Agente é o mais jogado na carreira toda (perfil do vlr.gg com timespan=all); amarelo = está no top 3 da carreira do jogador secreto.
   - Time e Região são os de hoje, lidos do perfil de cada jogador no vlr.gg (`src/data/current.json`). Só mudam quando os perfis são baixados de novo (`npm run data:players`).
 - **Adivinhe o Agente** ✅ — o agente do dia, com pistas de função, gênero, país, kit, lançamento e quantos pros da base jogam com ele. Também tem treino e dicas (3, 5 e 7 erros).
@@ -48,11 +49,11 @@ Champions de 2021 a 2026.
 ```bash
 npm run data           # regera usando o cache local (scripts/.cache)
 npm run data:refresh   # baixa as páginas de novo (~1,5 s entre requisições)
-npm run data:players   # baixa de novo só os perfis dos jogadores, pra atualizar o time atual (~10 min)
+npm run data:players   # baixa de novo só os perfis dos jogadores, pra atualizar times e uso de agentes na carreira (~10 min)
 ```
 
 - **Elenco**: os 5 jogadores com mais rounds pelo time naquele ano (Masters + Champions somados).
-- **Função**: pelos agentes jogados (≥ 60% numa função; senão vira Flex).
+- **Função no Champions Draft**: pelos agentes jogados nos eventos internacionais do time naquele ano (≥ 60% numa função; senão vira Flex).
 - **Rating 0–100**: rating do vlr ajustado pelo tamanho da amostra e normalizado dentro da função.
 - **Títulos**: vencedor da Grande Final de cada evento.
 - **Fotos e logos**: miniaturas WebP em `public/img` (96 px fotos, 64 px logos). Foto é a atual do jogador no vlr.gg; logos só existem para times que aparecem na página do evento. Use `--no-images` para pular os downloads.

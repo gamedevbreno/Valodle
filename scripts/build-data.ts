@@ -59,16 +59,10 @@ const EVENTS: EventDef[] = [
   { id: 2766, slug: 'valorant-champions-2026', name: 'Champions 2026', year: 2026 },
 ]
 
-const AGENT_ROLE: Record<string, Exclude<Role, 'flex'>> = {
-  jett: 'duelist', raze: 'duelist', reyna: 'duelist', phoenix: 'duelist', yoru: 'duelist',
-  neon: 'duelist', iso: 'duelist', waylay: 'duelist',
-  sova: 'initiator', breach: 'initiator', skye: 'initiator', kayo: 'initiator', fade: 'initiator',
-  gekko: 'initiator', tejo: 'initiator',
-  brimstone: 'controller', omen: 'controller', viper: 'controller', astra: 'controller',
-  harbor: 'controller', clove: 'controller',
-  sage: 'sentinel', cypher: 'sentinel', killjoy: 'sentinel', chamber: 'sentinel',
-  deadlock: 'sentinel', vyse: 'sentinel', veto: 'sentinel',
-}
+const AGENT_ROLE = Object.fromEntries(
+  (JSON.parse(readFileSync(join(ROOT, 'src', 'data', 'agents.json'), 'utf8')) as { id: string; role: Exclude<Role, 'flex'> }[])
+    .map(({ id, role }) => [id, role]),
+) as Partial<Record<string, Exclude<Role, 'flex'>>>
 
 const COUNTRY_REGION: Record<string, Region> = {
   us: 'Americas', ca: 'Americas', br: 'Americas', cl: 'Americas', ar: 'Americas', mx: 'Americas',
@@ -93,7 +87,7 @@ async function get(url: string, refresh = REFRESH): Promise<string> {
   if (wait > 0) await sleep(wait)
   lastFetch = Date.now()
   process.stdout.write(`  GET ${url}\n`)
-  const res = await fetch(url, { headers: { 'User-Agent': UA } })
+  const res = await fetch(url, { headers: { 'User-Agent': UA }, signal: AbortSignal.timeout(30000) })
   if (!res.ok) throw new Error(`${res.status} em ${url}`)
   const html = await res.text()
   mkdirSync(CACHE, { recursive: true })
@@ -185,11 +179,15 @@ function parsePastTeams(html: string): string[] {
   return [...block.matchAll(/<a class="wf-module-item[\s\S]*?font-weight: 500;">\s*([^<]+?)\s*<\/div>/g)].map((m) => decode(m[1]))
 }
 
-/** Agentes da carreira (perfil com timespan=all): [agente, % dos mapas], do mais jogado pro menos. */
-function parseAgentUsage(html: string): [string, number][] {
-  return [...html.matchAll(/<td class="mod-agent">\s*<img[^>]*alt="([^"]+)"[^>]*>\s*<\/td>\s*<td class="mod-use">\(\d+\)\s*(\d+)%/g)]
-    .map((m) => [m[1].toLowerCase().replace(/[^a-z0-9]/g, ''), Number(m[2])] as [string, number])
-    .sort((a, b) => b[1] - a[1])
+/** Uso de agentes na carreira, do mais jogado pro menos. */
+function parseAgentUsage(html: string) {
+  return [...html.matchAll(/<td class="mod-agent">\s*<img[^>]*alt="([^"]+)"[^>]*>\s*<\/td>\s*<td class="mod-use">\((\d+)\)\s*(\d+)%/g)]
+    .map(([, name, maps, percent]) => ({
+      agent: name.toLowerCase().replace(/[^a-z0-9]/g, ''),
+      maps: Number(maps),
+      percent: Number(percent),
+    }))
+    .sort((a, b) => b.maps - a.maps)
 }
 
 function parsePlayerPhoto(html: string): string | undefined {
@@ -554,19 +552,36 @@ async function main() {
     const players: Record<string, { team: string; region?: Region; logo?: string; status?: TeamStatus } | null> = {}
     const past: Record<string, string[]> = {}
     const agents: Record<string, [string, number][]> = {}
+    const careerRoles: Record<string, Partial<Record<Role, number>>> = {}
     let oldest = Date.now()
+    let failed = 0
     for (const id of ids) {
       const url = `https://www.vlr.gg/player/${id}`
       try {
-        const html = await get(url, REFRESH_PLAYERS)
+        // O perfil de carreira inclui os mesmos times do perfil padrão.
+        // Reutiliza o slug em cache para baixar uma página por jogador.
+        const cached = cacheFile(url)
+        const profile = existsSync(cached) ? readFileSync(cached, 'utf8') : await get(url)
+        const nick = profile.match(new RegExp(`href="/player/${id}/([^/"]+)/\\?timespan=all"`))?.[1]
+        const careerUrl = `${url}/${nick ? nick + '/' : ''}?timespan=all`
+        const html = await get(careerUrl, REFRESH_PLAYERS)
+        if (!html.includes('Past Teams') && !html.includes('Current Teams') && !html.includes('Event Placements')) {
+          throw new Error('perfil incompleto')
+        }
         const cur = parseCurrentTeam(html)
         const pastNames = [...new Set(parsePastTeams(html).map((n) => known.get(norm(n))?.team ?? n))]
         if (pastNames.length) past[id] = pastNames
-        // a página padrão mostra só os últimos 60 dias; os agentes da carreira vêm do timespan=all
-        const nick = html.match(new RegExp(`href="/player/${id}/([^/"]+)/\\?timespan=all"`))?.[1]
-        const usage = parseAgentUsage(await get(`https://www.vlr.gg/player/${id}/${nick ? nick + '/' : ''}?timespan=all`, REFRESH_PLAYERS))
-        if (usage.length) agents[id] = usage.slice(0, 5)
-        oldest = Math.min(oldest, statSync(cacheFile(url)).mtimeMs)
+        const usage = parseAgentUsage(html)
+        if (usage.length) {
+          agents[id] = usage.slice(0, 5).map(({ agent, percent }) => [agent, percent])
+          const roles: Partial<Record<Role, number>> = {}
+          for (const { agent, maps } of usage) {
+            const role = AGENT_ROLE[agent]
+            if (role) roles[role] = (roles[role] ?? 0) + maps
+          }
+          if (Object.keys(roles).length) careerRoles[id] = roles
+        }
+        oldest = Math.min(oldest, statSync(cacheFile(careerUrl)).mtimeMs)
         if (!cur) { players[id] = null; continue }
         const match = known.get(norm(cur.name))
         let logo = match?.logo
@@ -576,13 +591,20 @@ async function main() {
         }
         players[id] = { team: match?.team ?? cur.name, ...(match ? { region: match.region } : {}), ...(logo ? { logo } : {}), ...(cur.status ? { status: cur.status } : {}) }
       } catch (e) {
+        failed++
         warnings.push(`time atual do jogador ${id}: ${(e as Error).message}`)
       }
     }
     const updated = new Date(oldest).toISOString().slice(0, 10)
-    writeFileSync(OUT_CURRENT, JSON.stringify({ updated, players, past, agents }, null, 1) + '\n')
+    if (!failed) {
+      writeFileSync(OUT_CURRENT, JSON.stringify({ updated, players, past, agents, careerRoles }, null, 1) + '\n')
+    }
     const withTeam = Object.values(players).filter(Boolean).length
-    console.log(`✔ ${withTeam} com time, ${ids.length - withTeam} sem time (perfis de ${updated}) em ${OUT_CURRENT}`)
+    if (!failed) console.log(`✔ ${withTeam} com time, ${ids.length - withTeam} sem time (perfis de ${updated}) em ${OUT_CURRENT}`)
+    else {
+      console.error(`Perfis incompletos (${failed}/${ids.length}). Base anterior preservada em ${OUT_CURRENT}.`)
+      process.exitCode = 1
+    }
   }
   console.log(`\n✔ ${teams.length} times-temporada gravados em ${OUT}`)
   if (warnings.length) {
