@@ -1,3 +1,4 @@
+import { dailyCatalog } from './dailyCatalog'
 import { TEAMS } from '../data/teams'
 import currentData from '../data/current.json'
 import type { CurrentTeam, Player, Region, Role, TeamSeason } from './types'
@@ -114,37 +115,12 @@ export function compare(guess: ProPlayer, answer: ProPlayer) {
   }
 }
 
-/** Data local no formato AAAA-MM-DD. */
-export function today(d = new Date()) {
-  return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`
-}
+const SCHEDULED_PROS = dailyCatalog('pro', PRO_PLAYERS, (p) => p.key)
 
 /** O jogador do dia: o mesmo pra todo mundo na mesma data. */
 export function dailyPlayer(date: string): ProPlayer {
   let h = 2166136261
   for (const c of `valodle:${date}`) h = Math.imul(h ^ c.charCodeAt(0), 16777619)
-  return DAILY_POOL[(h >>> 0) % DAILY_POOL.length]
+  const pool = SCHEDULED_PROS(date)
+  return pool[(h >>> 0) % pool.length]
 }
-
-const regionNames = (() => {
-  try {
-    return new Intl.DisplayNames(['pt-BR'], { type: 'region' })
-  } catch {
-    return null
-  }
-})()
-
-export function countryName(code?: string) {
-  if (!code) return '?'
-  const up = code.toUpperCase()
-  try {
-    return regionNames?.of(up) ?? up
-  } catch {
-    return up
-  }
-}
-
-export const normalize = (s: string) => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase()
-
-const AGENT_NAMES: Record<string, string> = { kayo: 'KAY/O' }
-export const agentName = (a: string) => AGENT_NAMES[a] ?? a[0].toUpperCase() + a.slice(1)

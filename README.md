@@ -27,6 +27,18 @@ npm install
 npm run dev
 ```
 
+## Calendário diário
+
+Os desafios viram à meia-noite do horário local do jogador. O arquivo
+`src/data/daily-pools.json` fixa os IDs e a ordem dos itens usados em cada modo.
+Para colocar conteúdo novo no diário, acrescente uma lista completa ao modo com
+`from` em uma data futura. Preserve as listas anteriores e os itens que elas
+referenciam. O treino usa o catálogo atual diretamente. Nas falas, mantenha o ID
+ao corrigir o texto ou a tradução.
+
+Rode `npm test` para conferir a estabilidade do calendário e as regras de
+progresso na virada do dia.
+
 ## Dados dos pro-players
 
 A base (`src/data/teams.json`) é gerada a partir das páginas públicas de estatísticas

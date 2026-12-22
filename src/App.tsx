@@ -1,11 +1,14 @@
-import { useState } from 'react'
-import Mayhem from './modes/mayhem/Mayhem'
-import Classic from './modes/classic/Classic'
-import AgentGuess from './modes/agent/AgentGuess'
-import { AbilityGuess, EmojiGuess, QuoteGuess } from './modes/puzzle/modes'
+import { lazy, Suspense, useState } from 'react'
 import RoleIcon from './components/RoleIcon'
 import type { Role } from './game/types'
 import { trackMode } from './game/analytics'
+
+const Mayhem = lazy(() => import('./modes/mayhem/Mayhem'))
+const Classic = lazy(() => import('./modes/classic/Classic'))
+const AgentGuess = lazy(() => import('./modes/agent/AgentGuess'))
+const AbilityGuess = lazy(() => import('./modes/puzzle/AbilityGuess'))
+const QuoteGuess = lazy(() => import('./modes/puzzle/QuoteGuess'))
+const EmojiGuess = lazy(() => import('./modes/puzzle/EmojiGuess'))
 
 type Mode = 'mayhem' | 'classic' | 'agent' | 'ability' | 'quote' | 'emoji'
 
@@ -88,12 +91,14 @@ export default function App() {
             </div>
           </div>
         )}
-        {mode === 'mayhem' && <Mayhem />}
-        {mode === 'classic' && <Classic />}
-        {mode === 'agent' && <AgentGuess />}
-        {mode === 'ability' && <AbilityGuess />}
-        {mode === 'quote' && <QuoteGuess />}
-        {mode === 'emoji' && <EmojiGuess />}
+        <Suspense fallback={<p className="hint center" role="status">Carregando modo...</p>}>
+          {mode === 'mayhem' && <Mayhem />}
+          {mode === 'classic' && <Classic />}
+          {mode === 'agent' && <AgentGuess />}
+          {mode === 'ability' && <AbilityGuess />}
+          {mode === 'quote' && <QuoteGuess />}
+          {mode === 'emoji' && <EmojiGuess />}
+        </Suspense>
       </main>
 
       <footer>

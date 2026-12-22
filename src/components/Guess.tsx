@@ -1,10 +1,11 @@
-import { useEffect, useMemo, useRef, useState } from 'react'
+import { useEffect, useId, useMemo, useRef, useState } from 'react'
 import type { ReactNode } from 'react'
-import { normalize } from '../game/players'
+import { nextMidnight } from '../game/date'
 import type { Clue } from '../game/players'
 import { shareText } from '../game/share'
 
 /* Peças comuns dos modos de adivinhar. */
+const normalize = (s: string) => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase()
 
 /** Título, placar e abas Do dia / Treino. */
 export function GuessHead({ eyebrow, title, desc, save, practice, onDaily, onPractice }: {
@@ -23,8 +24,8 @@ export function GuessHead({ eyebrow, title, desc, save, practice, onDaily, onPra
         <div><b>{save.best}</b><span>Recorde</span></div>
       </div>
       <div className="tabs classic-tabs">
-        <button className={!practice ? 'on' : ''} onClick={onDaily}>Do dia</button>
-        <button className={practice ? 'on' : ''} onClick={onPractice}>Treino</button>
+        <button className={!practice ? 'on' : ''} aria-pressed={!practice} onClick={onDaily}>Do dia</button>
+        <button className={practice ? 'on' : ''} aria-pressed={practice} onClick={onPractice}>Treino</button>
       </div>
     </div>
   )
@@ -69,6 +70,9 @@ export function GuessInput<T extends { key: string; name: string }>({ items, exc
 }) {
   const [text, setText] = useState('')
   const [active, setActive] = useState(0)
+  const [focused, setFocused] = useState(false)
+  const listId = useId()
+  const activeOption = useRef<HTMLLIElement>(null)
   const input = useRef<HTMLInputElement>(null)
 
   const options = useMemo(() => {
@@ -86,6 +90,13 @@ export function GuessInput<T extends { key: string; name: string }>({ items, exc
     return [...starts, ...has].slice(0, 8)
   }, [text, exclude, items])
 
+  const selected = Math.min(active, options.length - 1)
+  const expanded = focused && options.length > 0
+
+  useEffect(() => {
+    if (expanded && selected > 0) activeOption.current?.scrollIntoView({ block: 'nearest' })
+  }, [expanded, selected])
+
   function pick(x: T) {
     onGuess(x)
     setText('')
@@ -102,32 +113,43 @@ export function GuessInput<T extends { key: string; name: string }>({ items, exc
           value={text}
           placeholder={`Digite o nome de um ${noun}…`}
           aria-label={`Nome do ${noun}`}
+          role="combobox"
+          autoComplete="off"
+          aria-autocomplete="list"
+          aria-expanded={expanded}
+          aria-controls={expanded ? listId : undefined}
+          aria-activedescendant={expanded ? `${listId}-${selected}` : undefined}
+          onFocus={() => setFocused(true)}
+          onBlur={() => setFocused(false)}
           onChange={(e) => { setText(e.target.value); setActive(0) }}
           onKeyDown={(e) => {
-            if (e.key === 'ArrowDown') { e.preventDefault(); setActive((i) => Math.min(i + 1, options.length - 1)) }
-            if (e.key === 'ArrowUp') { e.preventDefault(); setActive((i) => Math.max(i - 1, 0)) }
-            if (e.key === 'Enter' && options[active]) pick(options[active])
+            if (e.key === 'ArrowDown' && expanded) { e.preventDefault(); setActive((i) => Math.min(i + 1, options.length - 1)) }
+            if (e.key === 'ArrowUp' && expanded) { e.preventDefault(); setActive((i) => Math.max(i - 1, 0)) }
+            if (e.key === 'Enter' && expanded) pick(options[selected])
             if (e.key === 'Escape') setText('')
           }}
         />
-        <button className="btn primary" disabled={!options.length} onClick={() => options[active] && pick(options[active])}>
+        <button className="btn primary" disabled={!options.length} onClick={() => options[selected] && pick(options[selected])}>
           Chutar
         </button>
       </div>
-      {options.length > 0 && (
-        <ul className="suggestions" role="listbox">
+      {expanded && (
+        <ul className="suggestions" id={listId} role="listbox" aria-label="Sugestões de palpite">
           {options.map((x, i) => (
-            <li key={x.key}>
-              <button
-                className={i === active ? 'active' : ''}
-                onMouseEnter={() => setActive(i)}
-                onMouseDown={(e) => e.preventDefault()}
-                onClick={() => pick(x)}
-              >
-                {renderIcon(x)}
-                <span className="sugg-name">{x.name}</span>
-                <span className="sugg-team">{renderNote(x)}</span>
-              </button>
+            <li
+              key={x.key}
+              id={`${listId}-${i}`}
+              ref={i === selected ? activeOption : undefined}
+              role="option"
+              aria-selected={i === selected}
+              className={i === selected ? 'active' : ''}
+              onMouseEnter={() => setActive(i)}
+              onMouseDown={(e) => e.preventDefault()}
+              onClick={() => pick(x)}
+            >
+              {renderIcon(x)}
+              <span className="sugg-name">{x.name}</span>
+              <span className="sugg-team">{renderNote(x)}</span>
             </li>
           ))}
         </ul>
@@ -138,10 +160,12 @@ export function GuessInput<T extends { key: string; name: string }>({ items, exc
   )
 }
 
+const VERDICT_LABEL = { hit: 'Igual', close: 'Parcial', miss: 'Diferente' } as const
+
 export function Cell({ clue, children, delay }: { clue: Clue; children: ReactNode; delay: number }) {
   return (
     <div className={`cell ${clue.verdict}`} style={{ animationDelay: `${delay * 0.18}s` }}>
-      <span className="cell-in">{children}</span>
+      <span className="cell-in">{children}<span className="cell-verdict">{VERDICT_LABEL[clue.verdict]}</span></span>
       {clue.arrow && <span className={`arrow ${clue.arrow}`} aria-label={clue.arrow === 'up' ? 'maior' : 'menor'}>{clue.arrow === 'up' ? '▲' : '▼'}</span>}
     </div>
   )
@@ -209,7 +233,7 @@ function Countdown() {
   useEffect(() => {
     const tick = () => {
       const now = new Date()
-      const next = new Date(now.getFullYear(), now.getMonth(), now.getDate() + 1)
+      const next = nextMidnight(now)
       const s = Math.max(0, Math.floor((next.getTime() - now.getTime()) / 1000))
       setLeft([s / 3600, (s % 3600) / 60, s % 60].map((n) => String(Math.floor(n)).padStart(2, '0')).join(':'))
     }

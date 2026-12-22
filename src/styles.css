@@ -479,10 +479,10 @@ footer { margin-top: 56px; padding-top: 20px; border-top: 1px solid var(--line);
   position: absolute; z-index: 20; left: 0; right: 0; top: calc(100% - 2px); margin: 0; padding: 0; list-style: none;
   background: var(--panel); border: 1px solid var(--line2); box-shadow: 0 12px 30px #0009; max-height: 400px; overflow-y: auto;
 }
-.suggestions button {
+.suggestions [role="option"] {
   width: 100%; display: flex; align-items: center; gap: 10px; padding: 6px 10px; border: 0; background: none; cursor: pointer; text-align: left;
 }
-.suggestions button.active { background: var(--panel2); box-shadow: inset 3px 0 0 var(--red); }
+.suggestions [role="option"].active { background: var(--panel2); box-shadow: inset 3px 0 0 var(--red); }
 .sugg-name { font-family: var(--display); font-weight: 800; font-size: 19px; letter-spacing: .5px; }
 .sugg-team { margin-left: auto; color: var(--muted); font-size: 13px; }
 .give-up { display: block; margin: 10px auto 0; background: none; border: 0; cursor: pointer; color: var(--muted); font-size: 13px; text-decoration: underline; }
@@ -501,6 +501,8 @@ footer { margin-top: 56px; padding-top: 20px; border-top: 1px solid var(--line);
   border: 1px solid #0006; animation: flip .45s ease both;
 }
 .cell-in { display: inline-flex; flex-direction: column; align-items: center; gap: 3px; }
+.cell-verdict { font-size: 10px; font-weight: 600; }
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 .cell-in .team-logo.small, .cell-in .tag.small { margin: 0; }
 .cell.hit { background: #1f8a5b; }
 .cell.close { background: #b8861b; }

@@ -1,12 +1,10 @@
-/** Endereço do site (no GitHub Pages inclui o /Valodle/). */
-export const SITE_URL = new URL(import.meta.env.BASE_URL, window.location.origin).href
-
 /**
  * No celular abre o menu de compartilhar do sistema; no computador (ou se o menu
  * não existir) copia o texto. Devolve 'copied' quando copiou.
  */
 export async function shareText(text: string): Promise<'shared' | 'copied' | 'failed'> {
-  const full = `${text}\n${SITE_URL}`
+  const siteUrl = new URL(import.meta.env.BASE_URL, window.location.origin).href
+  const full = `${text}\n${siteUrl}`
   const touch = window.matchMedia('(pointer: coarse)').matches
   if (touch && navigator.share) {
     try {

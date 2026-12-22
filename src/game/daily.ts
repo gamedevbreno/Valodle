@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react'
-import { today } from './players'
+import { nextMidnight, today } from './date'
 
 interface Save {
   date: string
@@ -15,16 +15,29 @@ function load(saveKey: string): Save {
   const empty: Save = { date: today(), guesses: [], wins: 0, streak: 0, best: 0 }
   try {
     const s = { ...empty, ...JSON.parse(localStorage.getItem(saveKey) ?? '{}') } as Save
-    return s.date === today() ? s : { ...s, date: today(), guesses: [] }
+    return rollDailySave(s, empty.date)
   } catch {
     return empty
   }
 }
 
-const yesterday = () => {
-  const d = new Date()
-  d.setDate(d.getDate() - 1)
-  return today(d)
+function previousDay(date: string) {
+  const [y, m, d] = date.split('-').map(Number)
+  return today(new Date(y, m - 1, d - 1))
+}
+
+export function rollDailySave(save: Save, date: string): Save {
+  if (save.date === date) return save
+  const streak = save.lastWin === previousDay(date) ? save.streak : 0
+  return { ...save, date, guesses: [], streak }
+}
+
+export function recordDailyGuess(save: Save, date: string, key: string, answer: string): Save {
+  if (save.date !== date || save.guesses.includes(key) || save.guesses.includes(answer)) return save
+  const next = { ...save, guesses: [...save.guesses, key] }
+  if (key !== answer) return next
+  const streak = save.lastWin === previousDay(date) ? save.streak + 1 : 1
+  return { ...next, wins: save.wins + 1, streak, best: Math.max(save.best, streak), lastWin: date }
 }
 
 /** Número do desafio: `launch` (AAAA-MM-DD) é o dia 1. */
@@ -80,7 +93,29 @@ export function useDaily<T extends { key: string }, A extends T = T>({ saveKey, 
   const [practice, setPractice] = useState<{ answer: A; guesses: string[]; gaveUp?: boolean } | null>(null)
 
   useEffect(() => {
-    localStorage.setItem(saveKey, JSON.stringify(save))
+    let timer: number
+    function refreshDate() {
+      const now = new Date()
+      setSave((s) => rollDailySave(s, today(now)))
+      window.clearTimeout(timer)
+      timer = window.setTimeout(refreshDate, nextMidnight(now).getTime() - now.getTime())
+    }
+    refreshDate()
+    window.addEventListener('focus', refreshDate)
+    document.addEventListener('visibilitychange', refreshDate)
+    return () => {
+      window.clearTimeout(timer)
+      window.removeEventListener('focus', refreshDate)
+      document.removeEventListener('visibilitychange', refreshDate)
+    }
+  }, [])
+
+  useEffect(() => {
+    try {
+      localStorage.setItem(saveKey, JSON.stringify(save))
+    } catch {
+      // O desafio continua jogável quando o armazenamento local está indisponível.
+    }
   }, [saveKey, save])
 
   const answer = practice?.answer ?? daily(save.date)
@@ -93,12 +128,10 @@ export function useDaily<T extends { key: string }, A extends T = T>({ saveKey, 
       setPractice({ ...practice, guesses: [...practice.guesses, x.key] })
       return
     }
-    setSave((s) => {
-      const next = { ...s, guesses: [...s.guesses, x.key] }
-      if (x.key !== answer.key) return next
-      const streak = s.lastWin === yesterday() ? s.streak + 1 : 1
-      return { ...next, wins: s.wins + 1, streak, best: Math.max(s.best, streak), lastWin: s.date }
-    })
+    const date = today()
+    setSave((s) => date === save.date
+      ? recordDailyGuess(s, date, x.key, answer.key)
+      : rollDailySave(s, date))
   }
 
   return {

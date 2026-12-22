@@ -9,7 +9,7 @@ import type { Placement, TournamentResult } from '../../game/simulate'
 import RoleIcon from '../../components/RoleIcon'
 import { Avatar, TeamBadge } from '../../components/Media'
 import Tournament from './Tournament'
-import { agentName } from '../../game/players'
+import { agentName } from '../../game/labels'
 
 const MAX_REROLLS = 3
 const ROLL_MS = 650

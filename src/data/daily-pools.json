@@ -1,0 +1,85 @@
+{
+  "pro": [
+    {
+      "from": "0000-01-01",
+      "ids": [
+        "19530", "9810", "109", "98", "5957", "8480", "601", "6510",
+        "872", "1507", "5129", "3880", "29873", "9802", "7857", "4678",
+        "3021", "438", "1144", "604", "2172", "804", "619", "31207",
+        "6193", "15559", "458", "4181", "573", "4", "1000", "3977",
+        "4147", "9803", "2468", "26171", "424", "5022", "1533", "796",
+        "11225", "9801", "4770", "817", "35013", "4705", "11600", "6723",
+        "4720", "37927", "8673", "4712", "2690", "29833", "9780", "3993",
+        "7378", "13788", "1265", "4581", "37494", "14681", "34974", "11494",
+        "2462", "1711", "11134", "8549", "2610", "4774", "339", "773",
+        "999", "7873", "1380", "8447", "3028", "3045", "37489", "5132",
+        "2173", "4462", "10307", "263", "8872", "7603", "1311", "13039",
+        "9800", "18350", "1457", "93", "8497", "8044", "2489", "36245",
+        "1294", "457", "10698", "11524", "4880", "3017", "11527", "3070",
+        "725", "13744", "25255", "1575", "1139", "22047", "488", "1427",
+        "10971", "4164", "13768", "727", "659", "4545", "312", "92",
+        "384", "24007", "7849", "11118", "4742", "17086", "101", "31753",
+        "4382", "565", "485", "733", "6668", "3342", "2858", "9196",
+        "1395", "9", "15500", "2168", "2408", "3885", "7870", "261",
+        "3741", "4885", "21328", "681", "7871", "474", "4871", "881",
+        "8369", "6022", "11218", "4004", "729", "772", "3520", "11"
+      ]
+    }
+  ],
+  "agente": [
+    {
+      "from": "0000-01-01",
+      "ids": [
+        "astra", "breach", "brimstone", "chamber", "clove", "cypher", "deadlock", "fade",
+        "gekko", "harbor", "hush", "iso", "jett", "kayo", "killjoy", "miks",
+        "neon", "omen", "phoenix", "raze", "reyna", "sage", "skye", "sova",
+        "tejo", "veto", "viper", "vyse", "waylay", "yoru"
+      ]
+    }
+  ],
+  "ability": [
+    {
+      "from": "0000-01-01",
+      "ids": [
+        "astra-c", "astra-q", "astra-e", "astra-x", "breach-c", "breach-q", "breach-e", "breach-x",
+        "brimstone-c", "brimstone-q", "brimstone-e", "brimstone-x", "chamber-c", "chamber-q", "chamber-e", "chamber-x",
+        "clove-c", "clove-q", "clove-e", "clove-x", "cypher-c", "cypher-q", "cypher-e", "cypher-x",
+        "deadlock-c", "deadlock-q", "deadlock-e", "deadlock-x", "fade-c", "fade-q", "fade-e", "fade-x",
+        "gekko-c", "gekko-q", "gekko-e", "gekko-x", "harbor-c", "harbor-q", "harbor-e", "harbor-x",
+        "hush-c", "hush-q", "hush-e", "hush-x", "iso-c", "iso-q", "iso-e", "iso-x",
+        "jett-c", "jett-q", "jett-e", "jett-x", "kayo-c", "kayo-q", "kayo-e", "kayo-x",
+        "killjoy-c", "killjoy-q", "killjoy-e", "killjoy-x", "miks-c", "miks-q", "miks-e", "miks-x",
+        "neon-c", "neon-q", "neon-e", "neon-x", "omen-c", "omen-q", "omen-e", "omen-x",
+        "phoenix-c", "phoenix-q", "phoenix-e", "phoenix-x", "raze-c", "raze-q", "raze-e", "raze-x",
+        "reyna-c", "reyna-q", "reyna-e", "reyna-x", "sage-c", "sage-q", "sage-e", "sage-x",
+        "skye-c", "skye-q", "skye-e", "skye-x", "sova-c", "sova-q", "sova-e", "sova-x",
+        "tejo-c", "tejo-q", "tejo-e", "tejo-x", "veto-c", "veto-q", "veto-e", "veto-x",
+        "viper-c", "viper-q", "viper-e", "viper-x", "vyse-c", "vyse-q", "vyse-e", "vyse-x",
+        "waylay-c", "waylay-q", "waylay-e", "waylay-x", "yoru-c", "yoru-q", "yoru-e", "yoru-x"
+      ]
+    }
+  ],
+  "quote": [
+    {
+      "from": "0000-01-01",
+      "ids": [
+        "jett-1", "sage-1", "sage-2", "phoenix-1", "raze-1", "raze-2", "reyna-1", "reyna-2",
+        "sova-1", "sova-2", "viper-1", "viper-2", "omen-1", "cypher-1", "cypher-2", "brimstone-1",
+        "brimstone-2", "breach-1", "killjoy-1", "killjoy-2", "skye-1", "skye-2", "yoru-1", "yoru-2",
+        "astra-1", "kayo-1", "kayo-2", "chamber-1", "chamber-2", "fade-1", "fade-2", "harbor-1",
+        "gekko-1", "deadlock-1"
+      ]
+    }
+  ],
+  "emoji": [
+    {
+      "from": "0000-01-01",
+      "ids": [
+        "astra", "breach", "brimstone", "chamber", "clove", "cypher", "deadlock", "fade",
+        "gekko", "harbor", "hush", "iso", "jett", "kayo", "killjoy", "miks",
+        "neon", "omen", "phoenix", "raze", "reyna", "sage", "skye", "sova",
+        "tejo", "veto", "viper", "vyse", "waylay", "yoru"
+      ]
+    }
+  ]
+}

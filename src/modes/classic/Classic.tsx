@@ -1,7 +1,8 @@
+import { agentName, countryName } from '../../game/labels'
 import { ROLE_LABEL } from '../../game/types'
 import type { CurrentTeam } from '../../game/types'
 import {
-  PRO_PLAYERS, DAILY_POOL, CURRENT_UPDATED, agentName, compare, countryName, dailyPlayer,
+  PRO_PLAYERS, DAILY_POOL, CURRENT_UPDATED, compare, dailyPlayer,
 } from '../../game/players'
 import type { ProPlayer } from '../../game/players'
 import { dayNumber, useDaily } from '../../game/daily'
@@ -55,8 +56,9 @@ export default function Classic() {
         />
       ) : (
         <>
-          <Hints key={`${practice}-${answer.key}`} hints={hintsFor(answer)} misses={guesses.length} />
+          <Hints key={`${practice ? 'practice' : game.save.date}-${answer.key}`} hints={hintsFor(answer)} misses={guesses.length} />
           <GuessInput
+            key={practice ? 'practice' : game.save.date}
             items={PRO_PLAYERS}
             exclude={new Set(guesses.map((g) => g.key))}
             noun="pro-player"

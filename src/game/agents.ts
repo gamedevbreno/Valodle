@@ -1,6 +1,7 @@
+import { dailyCatalog } from './dailyCatalog'
 import data from '../data/agents.json'
 import profiles from '../data/current.json'
-import { countryName } from './players'
+import { countryName } from './labels'
 import type { Clue } from './players'
 import { dailyPick, dayNumber, randomPick } from './daily'
 import type { Role } from './types'
@@ -90,5 +91,7 @@ export function compareAgents(guess: Agent, answer: Agent) {
 /** Dia 1 do agente do dia */
 export const AGENT_LAUNCH = '2026-12-15'
 
-export const dailyAgent = (date: string) => dailyPick(AGENTS, 'agente', dayNumber(date, AGENT_LAUNCH))
+const scheduledAgents = dailyCatalog('agente', AGENTS, (a) => a.key)
+
+export const dailyAgent = (date: string) => dailyPick(scheduledAgents(date), 'agente', dayNumber(date, AGENT_LAUNCH))
 export const randomAgent = (not?: Agent) => randomPick(AGENTS, not)

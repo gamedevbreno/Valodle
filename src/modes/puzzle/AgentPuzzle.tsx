@@ -32,6 +32,7 @@ interface Props<P> {
   eyebrow: string
   title: ReactNode
   desc: string
+  calendar: (date: string) => Puzzle<P>[]
   puzzles: Puzzle<P>[]
   clue: (puzzle: P, misses: number, done: boolean) => ReactNode
   hints: (answer: Puzzle<P>) => { at: number; label: string; body: ReactNode }[]
@@ -39,11 +40,11 @@ interface Props<P> {
   note?: (puzzle: P) => ReactNode
 }
 
-export default function AgentPuzzle<P>({ id, mode, eyebrow, title, desc, puzzles, clue, hints, note }: Props<P>) {
+export default function AgentPuzzle<P>({ id, mode, eyebrow, title, desc, calendar, puzzles, clue, hints, note }: Props<P>) {
   const game = useDaily<Agent, Puzzle<P>>({
     saveKey: `valodle.${id}`,
     items: BY_KEY,
-    daily: (date) => dailyPick(puzzles, id, dayNumber(date, LAUNCH)),
+    daily: (date) => dailyPick(calendar(date), id, dayNumber(date, LAUNCH)),
     random: (not) => randomPick(puzzles, not),
   })
   const { answer, guesses, won, practice } = game
@@ -87,8 +88,9 @@ export default function AgentPuzzle<P>({ id, mode, eyebrow, title, desc, puzzles
         </div>
       ) : (
         <>
-          <Hints key={`${practice}-${puzzles.indexOf(answer)}`} misses={guesses.length} hints={hints(answer)} />
+          <Hints key={`${practice ? 'practice' : game.save.date}-${puzzles.indexOf(answer)}`} misses={guesses.length} hints={hints(answer)} />
           <GuessInput
+            key={practice ? 'practice' : game.save.date}
             items={AGENTS}
             exclude={new Set(guesses.map((g) => g.key))}
             noun="agente"
@@ -105,7 +107,7 @@ export default function AgentPuzzle<P>({ id, mode, eyebrow, title, desc, puzzles
           {[...guesses].reverse().map((g) => (
             <li key={g.key} className={g.key === answer.key ? 'hit' : 'miss'}>
               <img className="agent-face sm" src={asset(g.icon)} alt="" />
-              {g.name}
+              {g.name}<span className="sr-only">, {g.key === answer.key ? 'Correto' : 'Incorreto'}</span>
             </li>
           ))}
         </ul>

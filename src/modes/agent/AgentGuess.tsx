@@ -66,7 +66,7 @@ export default function AgentGuess() {
       ) : (
         <>
           <Hints
-            key={`${practice}-${answer.key}`}
+            key={`${practice ? 'practice' : game.save.date}-${answer.key}`}
             misses={guesses.length}
             hints={[
               { at: 3, label: 'Habilidade', body: <img className="skill-hint" src={asset(answer.abilities[0].icon)} alt="Ícone de uma habilidade do agente" /> },
@@ -75,6 +75,7 @@ export default function AgentGuess() {
             ]}
           />
           <GuessInput
+            key={practice ? 'practice' : game.save.date}
             items={AGENTS}
             exclude={new Set(guesses.map((g) => g.key))}
             noun="agente"
